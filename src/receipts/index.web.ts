@@ -30,25 +30,48 @@ async function recognizeReceipt(uri: string) {
 
 function openWebCamera(): Promise<ImagePicker.ImagePickerResult> {
   return new Promise((resolve, reject) => {
-    const input = document.createElement('input');
-    input.type = 'file';
-    input.accept = 'image/*';
-    input.setAttribute('capture', 'environment');
-    input.style.position = 'fixed';
-    input.style.left = '-10000px';
-    input.onchange = () => {
-      const file = input.files?.[0];
-      input.remove();
-      if (!file) { resolve({ canceled: true, assets: null }); return; }
-      resolve({ canceled: false, assets: [{
-        uri: URL.createObjectURL(file), width: 0, height: 0,
-        fileName: file.name, fileSize: file.size, mimeType: file.type,
-        type: 'image', file,
-      }] });
+    if (!navigator.mediaDevices?.getUserMedia) { reject(new Error('CAMERA_NOT_SUPPORTED')); return; }
+    const overlay = document.createElement('div');
+    Object.assign(overlay.style, {
+      position: 'fixed', inset: '0', zIndex: '2147483647', background: '#11131d',
+      display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', padding: '18px',
+    });
+    const title = document.createElement('div');
+    title.textContent = 'Fotografía la boleta';
+    Object.assign(title.style, { color: '#fff', font: '700 20px system-ui', marginBottom: '12px' });
+    const video = document.createElement('video');
+    video.autoplay = true; video.playsInline = true; video.muted = true;
+    Object.assign(video.style, { width: 'min(100%, 560px)', maxHeight: '72vh', objectFit: 'contain', borderRadius: '18px', background: '#000' });
+    const actions = document.createElement('div');
+    Object.assign(actions.style, { display: 'flex', gap: '12px', marginTop: '16px' });
+    const cancel = document.createElement('button'); cancel.type = 'button'; cancel.textContent = 'Cancelar';
+    const take = document.createElement('button'); take.type = 'button'; take.textContent = 'Tomar foto';
+    for (const button of [cancel, take]) Object.assign(button.style, { border: '0', borderRadius: '14px', padding: '13px 20px', font: '700 16px system-ui', cursor: 'pointer' });
+    Object.assign(cancel.style, { background: '#ececf4', color: '#252638' });
+    Object.assign(take.style, { background: '#6558e8', color: '#fff' });
+    actions.append(cancel, take); overlay.append(title, video, actions); document.body.appendChild(overlay);
+    let stream: MediaStream | null = null;
+    const close = () => { stream?.getTracks().forEach(track => track.stop()); overlay.remove(); };
+    cancel.onclick = () => { close(); resolve({ canceled: true, assets: null }); };
+    take.onclick = () => {
+      if (!video.videoWidth || !video.videoHeight) return;
+      const canvas = document.createElement('canvas');
+      canvas.width = video.videoWidth; canvas.height = video.videoHeight;
+      canvas.getContext('2d')?.drawImage(video, 0, 0, canvas.width, canvas.height);
+      canvas.toBlob(blob => {
+        if (!blob) { close(); reject(new Error('CAMERA_CAPTURE_FAILED')); return; }
+        const uri = URL.createObjectURL(blob);
+        close();
+        resolve({ canceled: false, assets: [{
+          uri, width: canvas.width, height: canvas.height,
+          fileName: `boleta-${Date.now()}.jpg`, fileSize: blob.size, mimeType: blob.type,
+          type: 'image', file: new File([blob], `boleta-${Date.now()}.jpg`, { type: blob.type }),
+        }] });
+      }, 'image/jpeg', .92);
     };
-    input.onerror = () => { input.remove(); reject(new Error('CAMERA_PICKER_FAILED')); };
-    document.body.appendChild(input);
-    input.click();
+    navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: 'environment' } }, audio: false })
+      .then(camera => { stream = camera; video.srcObject = camera; return video.play(); })
+      .catch(error => { close(); reject(error); });
   });
 }
 
