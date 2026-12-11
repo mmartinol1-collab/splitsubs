@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "SplitSubs",
+  "short_name": "SplitSubs",
+  "description": "Tus suscripciones y salidas, con cuentas claras para cada persona.",
+  "lang": "es-PE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F7FF",
+  "theme_color": "#6558E8",
+  "categories": ["finance", "utilities"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

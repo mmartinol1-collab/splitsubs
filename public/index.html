@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Organiza suscripciones, divide cuentas y lleva los pagos de cada persona con SplitSubs." />
+    <meta name="theme-color" content="#6558E8" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="SplitSubs" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>SplitSubs · Cuentas claras</title>
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <style id="expo-reset">
+      html, body { height: 100%; margin: 0; background: #F7F7FF; }
+      body { height: 100dvh; overflow: hidden; display: flex; flex-direction: column; font-family: system-ui, -apple-system, sans-serif; }
+      #root { display: flex; flex: 1; min-height: 0; }
+      #pwa-help { box-sizing: border-box; width: 100%; max-width: 600px; align-self: center; flex-shrink: 0; padding: 6px 16px max(6px, env(safe-area-inset-bottom)); background: #F0EFF8; color: #4338B8; font-size: 12px; border-top: 1px solid #dedbf3; }
+      #pwa-help summary { cursor: pointer; padding: 2px 0; font-weight: 600; }
+      #pwa-help p { margin: 7px 0; line-height: 1.45; }
+      #pwa-status { margin: 2px 0 0; color: #4338B8; }
+      #pwa-install { border: 0; border-radius: 8px; color: white; background: #6558E8; padding: 9px 14px; font: inherit; cursor: pointer; }
+      [hidden] { display: none !important; }
+      @media (prefers-color-scheme: dark) {
+        html, body { background: #10111B; }
+        #pwa-help { color: #C5BBFF; background: #1B1D2C; border-color: #353149; }
+        #pwa-status { color: #C5BBFF; }
+      }
+      @media (display-mode: standalone) { #pwa-install-help { display: none; } }
+    </style>
+  </head>
+  <body>
+    <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+    <noscript>Activa JavaScript para abrir SplitSubs. Tus datos se guardan en este navegador.</noscript>
+    <div id="root"></div>
+    <aside id="pwa-help" aria-label="Instalación y conexión">
+      <details id="pwa-install-help">
+        <summary>Instalar SplitSubs sin Expo Go</summary>
+        <p><strong>iPhone:</strong> abre este enlace en Safari → Compartir → Añadir a pantalla de inicio.</p>
+        <p><strong>Android o computadora:</strong> usa «Instalar aplicación» en el menú del navegador.</p>
+        <button id="pwa-install" type="button" hidden>Instalar SplitSubs</button>
+        <p>Ábrela una vez con internet y espera el aviso «Lista para usar sin conexión». Los datos de este navegador no se sincronizan con otros dispositivos ni con Expo Go. Guarda copias de seguridad; borrar los datos del navegador puede eliminarlos.</p>
+      </details>
+      <p id="pwa-status" role="status" aria-live="polite" hidden></p>
+    </aside>
+    <script>
+      (function () {
+        // Only the production build enables caching; development stays live.
+        var production = false; /* SPLITSUBS_PWA_PRODUCTION */
+        var status = document.getElementById('pwa-status');
+        var help = document.getElementById('pwa-install-help');
+        var footer = document.getElementById('pwa-help');
+        var install = document.getElementById('pwa-install');
+        var standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+        var ready = false;
+        var updateAvailable = false;
+        var installPrompt;
+        if (standalone) help.hidden = true;
+        function renderStatus() {
+          var message = updateAvailable
+            ? 'Hay una actualización lista. Guarda tus cambios y cierra todas las pestañas de SplitSubs; al volver a abrirla usarás la nueva versión.'
+            : !navigator.onLine
+              ? 'Sin conexión · Sigue trabajando con los datos guardados en este navegador.'
+              : ready ? 'Lista para usar sin conexión.' : '';
+          status.textContent = message;
+          status.hidden = !message;
+          footer.hidden = standalone && !message;
+        }
+        renderStatus();
+        window.addEventListener('online', renderStatus);
+        window.addEventListener('offline', renderStatus);
+        window.addEventListener('beforeinstallprompt', function (event) {
+          event.preventDefault();
+          installPrompt = event;
+          install.hidden = false;
+        });
+        install.addEventListener('click', async function () {
+          if (!installPrompt) return;
+          await installPrompt.prompt();
+          await installPrompt.userChoice;
+          installPrompt = null;
+          install.hidden = true;
+        });
+        window.addEventListener('appinstalled', function () {
+          help.hidden = true;
+          install.hidden = true;
+        });
+        if (production && 'serviceWorker' in navigator && window.isSecureContext) {
+          window.addEventListener('load', function () {
+            navigator.serviceWorker.register('./sw.js', { scope: './', updateViaCache: 'none' }).then(function (registration) {
+              function inspectWorker() {
+                ready = Boolean(registration.active);
+                updateAvailable = Boolean(registration.waiting && registration.active);
+                renderStatus();
+              }
+              inspectWorker();
+              navigator.serviceWorker.ready.then(function () { ready = true; renderStatus(); });
+              registration.addEventListener('updatefound', function () {
+                if (registration.installing) registration.installing.addEventListener('statechange', inspectWorker);
+              });
+              window.addEventListener('focus', function () {
+                if (navigator.onLine) registration.update().catch(function () {});
+              });
+            }).catch(function () {
+              status.textContent = 'No se pudo preparar el modo sin conexión. Vuelve a abrir SplitSubs con internet.';
+              status.hidden = false;
+              footer.hidden = false;
+            });
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

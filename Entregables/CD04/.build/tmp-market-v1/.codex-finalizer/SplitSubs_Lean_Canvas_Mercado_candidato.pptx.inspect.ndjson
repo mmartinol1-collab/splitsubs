@@ -1,0 +1,703 @@
+{"kind":"deck","id":"pr/c69f1t","name":"Deck"}
+{"kind":"layout","layoutId":"4ab750c3-acd5-4826-b6ec-b7abadc42ef2","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"ff3654ff-c444-4054-8179-73804cbc19bc","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/0ipol1","slide":1,"title":"CD04 · PRÁCTICA 04","textShapes":14}
+{"kind":"shape","id":"sh/18jmd47u","slide":1,"bbox":[72,64,190,30]}
+{"kind":"textbox","id":"sh/el83ip83","slide":1,"text":"CD04 · PRÁCTICA 04","textPreview":"CD04 · PRÁCTICA 04","textChars":18,"textLines":1,"bbox":[80,68,174,22]}
+{"kind":"textbox","id":"sh/f614bupo","slide":1,"text":"SplitSubs:\nde la idea a la evidencia","textPreview":"SplitSubs: | de la idea a la evidencia","textChars":36,"textLines":2,"bbox":[72,126,720,174]}
+{"kind":"textbox","id":"sh/sjqlgfqd","slide":1,"text":"Mapa de supuestos, priorización y diseño de experimentos de negocio","textPreview":"Mapa de supuestos, priorización y diseño de experimentos de negocio","textChars":67,"textLines":1,"bbox":[74,318,650,68]}
+{"kind":"shape","id":"sh/tkzm9k7y","slide":1,"bbox":[72,468,650,92]}
+{"kind":"shape","id":"sh/6h83e587","slide":1,"bbox":[72,468,10,92]}
+{"kind":"textbox","id":"sh/rihk7aps","slide":1,"text":"Cada persona, su monto y su fecha.","textPreview":"Cada persona, su monto y su fecha.","textChars":34,"textLines":1,"bbox":[104,492,585,40]}
+{"kind":"textbox","id":"sh/4fqlcfq1","slide":1,"text":"Plan de validación · Sin resultados inventados","textPreview":"Plan de validación · Sin resultados inventados","textChars":46,"textLines":1,"bbox":[74,586,650,24]}
+{"kind":"shape","id":"sh/5gz25k7m","slide":1,"bbox":[858,48,354,608]}
+{"kind":"textbox","id":"sh/0j29gfql","slide":1,"text":"VALIDAR ANTES DE ESCALAR","textPreview":"VALIDAR ANTES DE ESCALAR","textChars":24,"textLines":1,"bbox":[902,324,268,28]}
+{"kind":"shape","id":"sh/zi9snap0","slide":1,"bbox":[902,378,266,56]}
+{"kind":"shape","id":"sh/yh0re58v","slide":1,"bbox":[916,388,36,36]}
+{"kind":"textbox","id":"sh/dgral07a","slide":1,"text":"D","textPreview":"D","textChars":1,"textLines":1,"bbox":[916,389,36,34]}
+{"kind":"textbox","id":"sh/cfi9cfqp","slide":1,"text":"Deseabilidad","textPreview":"Deseabilidad","textChars":12,"textLines":1,"bbox":[968,390,180,30]}
+{"kind":"shape","id":"sh/be9sja94","slide":1,"bbox":[902,450,266,56]}
+{"kind":"shape","id":"sh/qd0ra58j","slide":1,"bbox":[916,460,36,36]}
+{"kind":"textbox","id":"sh/psrah0ry","slide":1,"text":"F","textPreview":"F","textChars":1,"textLines":1,"bbox":[916,461,36,34]}
+{"kind":"textbox","id":"sh/ory98vqd","slide":1,"text":"Factibilidad","textPreview":"Factibilidad","textChars":12,"textLines":1,"bbox":[968,462,180,30]}
+{"kind":"shape","id":"sh/gv294vy9","slide":1,"bbox":[902,522,266,56]}
+{"kind":"shape","id":"sh/hwbax0zu","slide":1,"bbox":[916,532,36,36]}
+{"kind":"textbox","id":"sh/utkr25gj","slide":1,"text":"V","textPreview":"V","textChars":1,"textLines":1,"bbox":[916,533,36,34]}
+{"kind":"textbox","id":"sh/futsvqho","slide":1,"text":"Viabilidad","textPreview":"Viabilidad","textChars":10,"textLines":1,"bbox":[968,534,180,30]}
+{"kind":"shape","id":"sh/s7290vyd","slide":1,"bbox":[64,672,1152,0]}
+{"kind":"textbox","id":"sh/tsbat0zy","slide":1,"text":"SplitSubs · CD04 · Diseño de experimentos","textPreview":"SplitSubs · CD04 · Diseño de experimentos","textChars":41,"textLines":1,"bbox":[64,680,420,18]}
+{"kind":"textbox","id":"sh/65krylg7","slide":1,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[1175,680,40,18]}
+{"kind":"image","id":"im/yhkbq54j","slide":1,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[936,104,198,198]}
+{"kind":"notes","id":"nt/0ipol1","slide":1,"text":"Portada de la Práctica 04. Esta presentación convierte el Lean Canvas final de SplitSubs en hipótesis y planes de prueba; no presenta resultados como si ya hubieran sido obtenidos. Fuentes marco: MT_CD04_IS_2026_20-1, pp. 3–8; MT_CD04_IS_2026_20-2, p. 2."}
+{"kind":"slide","id":"sl/vxz2uq","slide":2,"title":"Lean Canvas de SplitSubs","textShapes":28}
+{"kind":"textbox","id":"sh/21kvmtwr","slide":2,"text":"Lean Canvas de SplitSubs","textPreview":"Lean Canvas de SplitSubs","textChars":24,"textLines":1,"bbox":[64,38,920,50]}
+{"kind":"textbox","id":"sh/povex8v2","slide":2,"text":"SplitSubs","textPreview":"SplitSubs","textChars":9,"textLines":1,"bbox":[1070,39,112,26]}
+{"kind":"shape","id":"sh/fytcryd0","slide":2,"bbox":[64,672,1152,0]}
+{"kind":"textbox","id":"sh/uxkvitwf","slide":2,"text":"SplitSubs · CD04 · Diseño de experimentos","textPreview":"SplitSubs · CD04 · Diseño de experimentos","textChars":41,"textLines":1,"bbox":[64,680,420,18]}
+{"kind":"textbox","id":"sh/h0bet8v6","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1175,680,40,18]}
+{"kind":"textbox","id":"sh/gz2dk3el","slide":2,"text":"Lectura visual por tipo de riesgo","textPreview":"Lectura visual por tipo de riesgo","textChars":33,"textLines":1,"bbox":[66,91,420,24]}
+{"kind":"shape","id":"sh/zuxw3idk","slide":2,"bbox":[610,91,18,18]}
+{"kind":"shape","id":"sh/et4vudwz","slide":2,"bbox":[610,92,18,16]}
+{"kind":"textbox","id":"sh/cna1wne5","slide":2,"text":"Deseabilidad","textPreview":"Deseabilidad","textChars":12,"textLines":1,"bbox":[638,88,150,26]}
+{"kind":"shape","id":"sh/doj258fq","slide":2,"bbox":[800,91,18,18]}
+{"kind":"shape","id":"sh/qlsjudwf","slide":2,"bbox":[800,92,18,16]}
+{"kind":"textbox","id":"sh/bm1k3ix0","slide":2,"text":"Factibilidad","textPreview":"Factibilidad","textChars":12,"textLines":1,"bbox":[828,88,150,26]}
+{"kind":"shape","id":"sh/ojq1s3e9","slide":2,"bbox":[990,91,18,18]}
+{"kind":"shape","id":"sh/pkj218fu","slide":2,"bbox":[990,92,18,16]}
+{"kind":"textbox","id":"sh/2h8jqtw3","slide":2,"text":"Viabilidad","textPreview":"Viabilidad","textChars":10,"textLines":1,"bbox":[1018,88,150,26]}
+{"kind":"shape","id":"sh/3ihkzyxo","slide":2,"bbox":[64,130,206,386]}
+{"kind":"textbox","id":"sh/gfq1o3ex","slide":2,"text":"1. PROBLEMA","textPreview":"1. PROBLEMA","textChars":11,"textLines":1,"bbox":[77,140,180,24]}
+{"kind":"textbox","id":"sh/1gz2xofi","slide":2,"text":"• Fechas distintas: quién debe, cuánto y cuándo.\n• Dividir boletas por plato o consumo compartido genera errores.\n• WhatsApp, Yape/Plin y Excel fragmentan el cobro.\n\nALTERNATIVAS\nCalculadora, notas, Excel y apps genéricas.","textPreview":"• Fechas distintas: quién debe, cuánto y cuándo. | • Dividir boletas por plato o consumo compartido genera errores. | • WhatsApp, Yape/Pl...","textChars":222,"textLines":6,"bbox":[77,172,180,333]}
+{"kind":"shape","id":"sh/hcrilk7m","slide":2,"bbox":[278,130,202,188]}
+{"kind":"textbox","id":"sh/wbihsfq1","slide":2,"text":"4. SOLUCIÓN","textPreview":"4. SOLUCIÓN","textChars":11,"textLines":1,"bbox":[291,140,176,24]}
+{"kind":"textbox","id":"sh/va90japg","slide":2,"text":"• Grupos para cuentas y salidas.\n• Foto de boleta y lectura de productos.\n• Reparto igual o por consumo.\n• Calendario y recordatorios.","textPreview":"• Grupos para cuentas y salidas. | • Foto de boleta y lectura de productos. | • Reparto igual o por consumo. | • Calendario y recordatorios.","textChars":134,"textLines":4,"bbox":[291,172,176,135]}
+{"kind":"shape","id":"sh/u90zqp8v","slide":2,"bbox":[278,326,202,190]}
+{"kind":"textbox","id":"sh/987ihk7a","slide":2,"text":"8. MÉTRICAS CLAVE","textPreview":"8. MÉTRICAS CLAVE","textChars":17,"textLines":1,"bbox":[291,336,176,24]}
+{"kind":"textbox","id":"sh/87yhofqp","slide":2,"text":"• Primer reparto completado.\n• Organizadores activos/mes.\n• Pagos a tiempo.\n• Conversión y retención Premium.","textPreview":"• Primer reparto completado. | • Organizadores activos/mes. | • Pagos a tiempo. | • Conversión y retención Premium.","textChars":109,"textLines":4,"bbox":[291,368,176,137]}
+{"kind":"shape","id":"sh/7mpgfapk","slide":2,"bbox":[488,130,222,386]}
+{"kind":"textbox","id":"sh/mlgzm58z","slide":2,"text":"3. PROPUESTA ÚNICA DE VALOR","textPreview":"3. PROPUESTA ÚNICA DE VALOR","textChars":27,"textLines":1,"bbox":[502,140,194,40]}
+{"kind":"textbox","id":"sh/d4bit47u","slide":2,"text":"Cada persona,\nsu monto y su fecha.","textPreview":"Cada persona, | su monto y su fecha.","textChars":34,"textLines":2,"bbox":[506,198,184,88]}
+{"kind":"textbox","id":"sh/s32h0z69","slide":2,"text":"De la boleta al cobro, SplitSubs reúne suscripciones y salidas sin perseguir pagos.\n\nResultado\nCada integrante sabe qué debe y cuándo pagará.","textPreview":"De la boleta al cobro, SplitSubs reúne suscripciones y salidas sin perseguir pagos. |  | Resultado | Cada integrante sabe qué debe y cuán...","textChars":141,"textLines":4,"bbox":[506,306,184,174]}
+{"kind":"shape","id":"sh/apcfu1or","slide":2,"bbox":[718,130,202,188]}
+{"kind":"textbox","id":"sh/bq5wn65c","slide":2,"text":"9. VENTAJA ESPECIAL","textPreview":"9. VENTAJA ESPECIAL","textChars":19,"textLines":1,"bbox":[731,140,176,24]}
+{"kind":"textbox","id":"sh/crexwb6h","slide":2,"text":"• Nace del flujo de quien paga primero y cobra.\n• Un historial une cuentas y salidas.\n• Las fechas del grupo afinan recordatorios.","textPreview":"• Nace del flujo de quien paga primero y cobra. | • Un historial une cuentas y salidas. | • Las fechas del grupo afinan recordatorios.","textChars":130,"textLines":3,"bbox":[731,172,176,135]}
+{"kind":"shape","id":"sh/xsnepgn2","slide":2,"bbox":[718,326,202,190]}
+{"kind":"textbox","id":"sh/2lcfq1of","slide":2,"text":"5. CANALES","textPreview":"5. CANALES","textChars":10,"textLines":1,"bbox":[731,336,176,24]}
+{"kind":"textbox","id":"sh/nmlwjm50","slide":2,"text":"• Embajadores y grupos universitarios.\n• TikTok e Instagram.\n• Referidos por WhatsApp.\n• Web y tiendas de apps.","textPreview":"• Embajadores y grupos universitarios. | • TikTok e Instagram. | • Referidos por WhatsApp. | • Web y tiendas de apps.","textChars":111,"textLines":4,"bbox":[731,368,176,137]}
+{"kind":"shape","id":"sh/onuxsr6l","slide":2,"bbox":[928,130,288,386]}
+{"kind":"textbox","id":"sh/po3elwn6","slide":2,"text":"2. SEGMENTOS","textPreview":"2. SEGMENTOS","textChars":12,"textLines":1,"bbox":[941,140,262,24]}
+{"kind":"textbox","id":"sh/mhgf2loz","slide":2,"text":"USUARIO\nIntegrantes que comparten gastos.\n\nCLIENTE\nOrganizador que paga primero y cobra.\n\nEARLY ADOPTERS\nTrujillanos que coordinan ≥2 gastos/mes con WhatsApp + Yape/Plin.\n\nMERCADO\nTAM 7.87 M · SAM ≈285 mil\nSOM meta 2,000 / 12 meses.","textPreview":"USUARIO | Integrantes que comparten gastos. |  | CLIENTE | Organizador que paga primero y cobra. |  | EARLY ADOPTERS | Trujillanos que co...","textChars":232,"textLines":12,"bbox":[941,172,262,333]}
+{"kind":"shape","id":"sh/7ipwvq54","slide":2,"bbox":[64,526,570,118]}
+{"kind":"textbox","id":"sh/ralsri9k","slide":2,"text":"7. ESTRUCTURA DE COSTOS","textPreview":"7. ESTRUCTURA DE COSTOS","textChars":23,"textLines":1,"bbox":[77,536,544,24]}
+{"kind":"textbox","id":"sh/69cbyxsz","slide":2,"text":"Desarrollo y mantenimiento · OCR · almacenamiento · notificaciones · adquisición, soporte y comisiones.","textPreview":"Desarrollo y mantenimiento · OCR · almacenamiento · notificaciones · adquisición, soporte y comisiones.","textChars":103,"textLines":1,"bbox":[77,568,544,65]}
+{"kind":"shape","id":"sh/tcnatsrq","slide":2,"bbox":[646,526,570,118]}
+{"kind":"textbox","id":"sh/sbet0nq5","slide":2,"text":"6. FLUJOS DE INGRESOS","textPreview":"6. FLUJOS DE INGRESOS","textChars":21,"textLines":1,"bbox":[659,536,544,24]}
+{"kind":"textbox","id":"sh/j6lsni9o","slide":2,"text":"Gratis: 3 cuentas compartidas + 1 escaneo/día.  Premium: S/ 5.90/mes, cuentas y escaneos ilimitados.","textPreview":"Gratis: 3 cuentas compartidas + 1 escaneo/día.  Premium: S/ 5.90/mes, cuentas y escaneos ilimitados.","textChars":100,"textLines":1,"bbox":[659,568,544,65]}
+{"kind":"textbox","id":"sh/i5cbuds3","slide":2,"text":"TAM/SAM = estimaciones demográficas · SOM = meta interna, no resultado observado","textPreview":"TAM/SAM = estimaciones demográficas · SOM = meta interna, no resultado observado","textChars":80,"textLines":1,"bbox":[66,649,1148,17]}
+{"kind":"image","id":"im/lofmlkfa","slide":2,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[1190,32,38,38]}
+{"kind":"notes","id":"nt/vxz2uq","slide":2,"text":"Lean Canvas mejorado a partir del modelo final de SplitSubs. Convención de color: Deseabilidad (azul) = Problema, Propuesta de valor, Canales y Segmentos; Factibilidad (verde) = Solución y Ventaja especial; Viabilidad (dorado) = Métricas, Estructura de costos y Flujos de ingresos. Fuentes del tamaño de mercado y metodología: INEI, población joven 2023, https://m.inei.gob.pe/prensa/noticias/poblacion-peruana-alcanzo-los-33-millones-726-mil-personas-en-el-ano-2023-14470/ ; INEI, Compendio Estadístico La Libertad 2025, https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/CompDptal2025/LaLibertad2025.pdf . El SOM es una meta interna de validación, no un dato oficial."}
+{"kind":"slide","id":"sl/nrc9rg","slide":3,"title":"Tamaño de mercado y adoptantes tempranos","textShapes":33}
+{"kind":"textbox","id":"sh/fmx0zmp4","slide":3,"text":"Tamaño de mercado y adoptantes tempranos","textPreview":"Tamaño de mercado y adoptantes tempranos","textChars":40,"textLines":1,"bbox":[64,38,920,50]}
+{"kind":"textbox","id":"sh/gn6hs76p","slide":3,"text":"Empezamos por quien ya organiza y cobra; las cifras son una estimación inicial.","textPreview":"Empezamos por quien ya organiza y cobra; las cifras son una estimación inicial.","textChars":79,"textLines":1,"bbox":[66,88,980,28]}
+{"kind":"textbox","id":"sh/hozi1c7a","slide":3,"text":"SplitSubs","textPreview":"SplitSubs","textChars":9,"textLines":1,"bbox":[1070,39,112,26]}
+{"kind":"shape","id":"sh/7ixgv2p8","slide":3,"bbox":[64,672,1152,0]}
+{"kind":"textbox","id":"sh/sj6ho7qd","slide":3,"text":"SplitSubs · CD04 · Diseño de experimentos","textPreview":"SplitSubs · CD04 · Diseño de experimentos","textChars":41,"textLines":1,"bbox":[64,680,420,18]}
+{"kind":"textbox","id":"sh/tkfixc7y","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1175,680,40,18]}
+{"kind":"shape","id":"sh/qd8zy1or","slide":3,"bbox":[64,154,650,104]}
+{"kind":"textbox","id":"sh/reh076pc","slide":3,"text":"TAM DEMOGRÁFICO","textPreview":"TAM DEMOGRÁFICO","textChars":15,"textLines":1,"bbox":[86,170,210,18]}
+{"kind":"textbox","id":"sh/nu587ulo","slide":3,"text":"7.87 M","textPreview":"7.87 M","textChars":6,"textLines":1,"bbox":[86,192,200,44]}
+{"kind":"textbox","id":"sh/mtw7y943","slide":3,"text":"jóvenes de 15–29 años en Perú\nUniverso potencial · INEI 2023","textPreview":"jóvenes de 15–29 años en Perú | Universo potencial · INEI 2023","textChars":60,"textLines":2,"bbox":[314,180,376,56]}
+{"kind":"shape","id":"sh/9w7q943u","slide":3,"bbox":[110,278,604,104]}
+{"kind":"textbox","id":"sh/8vep0zm9","slide":3,"text":"SAM GEOGRÁFICO","textPreview":"SAM GEOGRÁFICO","textChars":14,"textLines":1,"bbox":[132,294,210,18]}
+{"kind":"textbox","id":"sh/vyp8belk","slide":3,"text":"≈285 mil","textPreview":"≈285 mil","textChars":8,"textLines":1,"bbox":[132,316,200,44]}
+{"kind":"textbox","id":"sh/axg7294z","slide":3,"text":"jóvenes de 15–29 en la provincia de Trujillo\nEstimación: 1,223,977 × 23.3%","textPreview":"jóvenes de 15–29 en la provincia de Trujillo | Estimación: 1,223,977 × 23.3%","textChars":74,"textLines":2,"bbox":[360,304,330,56]}
+{"kind":"shape","id":"sh/xk7qdo3q","slide":3,"bbox":[156,402,558,104]}
+{"kind":"textbox","id":"sh/wjyp4jm5","slide":3,"text":"SOM · META 12 MESES","textPreview":"SOM · META 12 MESES","textChars":19,"textLines":1,"bbox":[178,418,210,18]}
+{"kind":"textbox","id":"sh/jmp8fylw","slide":3,"text":"2,000","textPreview":"2,000","textChars":5,"textLines":1,"bbox":[178,440,200,44]}
+{"kind":"textbox","id":"sh/ilg76t4b","slide":3,"text":"organizadores activos alcanzables\nMeta interna: 300 Premium (15%)","textPreview":"organizadores activos alcanzables | Meta interna: 300 Premium (15%)","textChars":65,"textLines":2,"bbox":[406,428,284,56]}
+{"kind":"textbox","id":"sh/uhkbyxoj","slide":3,"text":"SAM top-down: población 2025 de la provincia de Trujillo × participación nacional de jóvenes 2023.","textPreview":"SAM top-down: población 2025 de la provincia de Trujillo × participación nacional de jóvenes 2023.","textChars":98,"textLines":1,"bbox":[82,526,614,40]}
+{"kind":"shape","id":"sh/fits7i54","slide":3,"bbox":[82,574,614,54]}
+{"kind":"textbox","id":"sh/gj2t0n6p","slide":3,"text":"Potencial anual del SOM: 300 × S/ 5.90 × 12 = S/ 21,240","textPreview":"Potencial anual del SOM: 300 × S/ 5.90 × 12 = S/ 21,240","textChars":55,"textLines":1,"bbox":[104,588,570,26]}
+{"kind":"shape","id":"sh/hkba9snu","slide":3,"bbox":[758,154,458,474]}
+{"kind":"shape","id":"sh/6d0rado7","slide":3,"bbox":[758,154,458,66]}
+{"kind":"textbox","id":"sh/7e9s3i5s","slide":3,"text":"EARLY ADOPTER","textPreview":"EARLY ADOPTER","textChars":13,"textLines":1,"bbox":[782,170,168,20]}
+{"kind":"textbox","id":"sh/sf29wn6d","slide":3,"text":"El organizador recurrente","textPreview":"El organizador recurrente","textChars":25,"textLines":1,"bbox":[782,190,390,22]}
+{"kind":"shape","id":"sh/tgba5sny","slide":3,"bbox":[788,244,28,28]}
+{"kind":"textbox","id":"sh/q94b6h4r","slide":3,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[788,245,28,26]}
+{"kind":"textbox","id":"sh/radsf25c","slide":3,"text":"Estudia o trabaja en Trujillo.","textPreview":"Estudia o trabaja en Trujillo.","textChars":30,"textLines":1,"bbox":[830,242,350,32]}
+{"kind":"shape","id":"sh/l4fe5g7e","slide":3,"bbox":[788,290,28,28]}
+{"kind":"textbox","id":"sh/036dcbqt","slide":3,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[788,291,28,26]}
+{"kind":"textbox","id":"sh/z2xc36p8","slide":3,"text":"Paga primero o centraliza la cuenta.","textPreview":"Paga primero o centraliza la cuenta.","textChars":36,"textLines":1,"bbox":[830,288,350,32]}
+{"kind":"shape","id":"sh/yhova18n","slide":3,"bbox":[788,336,28,28]}
+{"kind":"textbox","id":"sh/dgfu1w72","slide":3,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[788,337,28,26]}
+{"kind":"textbox","id":"sh/cf6d8rqx","slide":3,"text":"Coordina ≥2 gastos al mes con 3–8 personas.","textPreview":"Coordina ≥2 gastos al mes con 3–8 personas.","textChars":43,"textLines":1,"bbox":[830,334,350,32]}
+{"kind":"shape","id":"sh/bexczmpc","slide":3,"bbox":[788,382,28,28]}
+{"kind":"textbox","id":"sh/qd4v6h8r","slide":3,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[788,383,28,26]}
+{"kind":"textbox","id":"sh/xczed07m","slide":3,"text":"Usa WhatsApp + Yape/Plin + notas o Excel.","textPreview":"Usa WhatsApp + Yape/Plin + notas o Excel.","textChars":41,"textLines":1,"bbox":[830,380,350,32]}
+{"kind":"shape","id":"sh/wbqdkv61","slide":3,"bbox":[788,428,28,28]}
+{"kind":"textbox","id":"sh/4fel4v6h","slide":3,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[788,429,28,26]}
+{"kind":"textbox","id":"sh/pgnmd072","slide":3,"text":"Ya sufrió retrasos, fechas distintas o reclamos.","textPreview":"Ya sufrió retrasos, fechas distintas o reclamos.","textChars":48,"textLines":1,"bbox":[830,426,350,32]}
+{"kind":"shape","id":"sh/2dw32l8r","slide":3,"bbox":[782,478,410,60]}
+{"kind":"textbox","id":"sh/3e54bqpc","slide":3,"text":"MOMENTO DETONANTE","textPreview":"MOMENTO DETONANTE","textChars":17,"textLines":1,"bbox":[798,488,160,14]}
+{"kind":"textbox","id":"sh/cjyl8v6t","slide":3,"text":"Vence una suscripción o termina una salida.","textPreview":"Vence una suscripción o termina una salida.","textChars":43,"textLines":1,"bbox":[798,508,374,20]}
+{"kind":"shape","id":"sh/dk7mh07e","slide":3,"bbox":[782,550,410,56]}
+{"kind":"textbox","id":"sh/qhg365on","slide":3,"text":"TRABAJO QUE QUIERE RESOLVER","textPreview":"TRABAJO QUE QUIERE RESOLVER","textChars":27,"textLines":1,"bbox":[798,559,220,14]}
+{"kind":"textbox","id":"sh/rip4fqp8","slide":3,"text":"Cobrar lo correcto, a tiempo y sin perseguir.","textPreview":"Cobrar lo correcto, a tiempo y sin perseguir.","textChars":45,"textLines":1,"bbox":[798,578,374,18]}
+{"kind":"textbox","id":"sh/07ylcf6p","slide":3,"text":"Fuentes: INEI 2023 y Compendio La Libertad 2025 · 95.6% de jóvenes de 19–24 usó Internet en el 1.er trimestre de 2025.","textPreview":"Fuentes: INEI 2023 y Compendio La Libertad 2025 · 95.6% de jóvenes de 19–24 usó Internet en el 1.er trimestre de 2025.","textChars":118,"textLines":1,"bbox":[64,648,1152,18]}
+{"kind":"image","id":"im/f2psfupg","slide":3,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[1190,32,38,38]}
+{"kind":"notes","id":"nt/nrc9rg","slide":3,"text":"TAM: 7 millones 867 mil personas de 15 a 29 años en Perú en 2023 (23.3% de la población), fuente oficial INEI: https://m.inei.gob.pe/prensa/noticias/poblacion-peruana-alcanzo-los-33-millones-726-mil-personas-en-el-ano-2023-14470/ . SAM: estimación top-down de 285,187 jóvenes, calculada como la población proyectada 2025 de la provincia de Trujillo (1,223,977) multiplicada por la participación nacional de jóvenes 2023 (23.3%). Fuente de población provincial: INEI, Compendio Estadístico La Libertad 2025, tabla 3.17: https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/CompDptal2025/LaLibertad2025.pdf . SOM: meta interna de 2,000 organizadores activos en 12 meses, con 300 Premium (15%); no es un dato observado. Potencial anual: 300 × S/ 5.90 × 12 = S/ 21,240. Madurez digital: 95.6% de la población de 19 a 24 años usó Internet en el primer trimestre de 2025, INEI: https://www1.inei.gob.pe/media/MenuRecursivo/boletines/informe-tecnico_tecnologiasdelainformacion_ene_feb_mar2025.pdf . Las cifras de mercado deben validarse con investigación primaria del segmento."}
+{"kind":"slide","id":"sl/l0sa5y","slide":4,"title":"Del modelo al experimento","textShapes":28}
+{"kind":"textbox","id":"sh/87mpwvet","slide":4,"text":"Del modelo al experimento","textPreview":"Del modelo al experimento","textChars":25,"textLines":1,"bbox":[64,38,920,50]}
+{"kind":"textbox","id":"sh/76donqd8","slide":4,"text":"La validación reduce incertidumbre en una secuencia simple y repetible.","textPreview":"La validación reduce incertidumbre en una secuencia simple y repetible.","textChars":71,"textLines":1,"bbox":[66,88,980,28]}
+{"kind":"textbox","id":"sh/m54nulwn","slide":4,"text":"SplitSubs","textPreview":"SplitSubs","textChars":9,"textLines":1,"bbox":[1070,39,112,26]}
+{"kind":"shape","id":"sh/wb6p0vep","slide":4,"bbox":[64,672,1152,0]}
+{"kind":"textbox","id":"sh/vaxorqd4","slide":4,"text":"SplitSubs · CD04 · Diseño de experimentos","textPreview":"SplitSubs · CD04 · Diseño de experimentos","textChars":41,"textLines":1,"bbox":[64,680,420,18]}
+{"kind":"textbox","id":"sh/u9o7y5wj","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1175,680,40,18]}
+{"kind":"shape","id":"sh/50f6xkv6","slide":4,"bbox":[64,162,244,240]}
+{"kind":"shape","id":"sh/4z6p4fu1","slide":4,"bbox":[64,162,244,10]}
+{"kind":"shape","id":"sh/mlcjytsv","slide":4,"bbox":[84,194,48,48]}
+{"kind":"textbox","id":"sh/nmlkryt0","slide":4,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[84,195,48,46]}
+{"kind":"textbox","id":"sh/one103al","slide":4,"text":"Identificar","textPreview":"Identificar","textChars":11,"textLines":1,"bbox":[86,258,200,34]}
+{"kind":"textbox","id":"sh/9on2tob6","slide":4,"text":"Extraer supuestos del Lean Canvas.","textPreview":"Extraer supuestos del Lean Canvas.","textChars":34,"textLines":1,"bbox":[86,310,200,70]}
+{"kind":"shape","id":"sh/a9wj2tsr","slide":4,"bbox":[313,260,30,30]}
+{"kind":"shape","id":"sh/ba5kvytc","slide":4,"bbox":[352,162,244,240]}
+{"kind":"shape","id":"sh/wbe143ax","slide":4,"bbox":[352,162,244,10]}
+{"kind":"shape","id":"sh/xcn2x8bi","slide":4,"bbox":[372,194,48,48]}
+{"kind":"textbox","id":"sh/qdsjq9sn","slide":4,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[372,195,48,46]}
+{"kind":"textbox","id":"sh/re10jet8","slide":4,"text":"Mapear","textPreview":"Mapear","textChars":6,"textLines":1,"bbox":[374,258,200,34]}
+{"kind":"textbox","id":"sh/vyhgra90","slide":4,"text":"Clasificar riesgos D / F / V.","textPreview":"Clasificar riesgos D / F / V.","textChars":29,"textLines":1,"bbox":[374,310,200,70]}
+{"kind":"shape","id":"sh/ux8zy58f","slide":4,"bbox":[601,260,30,30]}
+{"kind":"shape","id":"sh/hkzytkrq","slide":4,"bbox":[640,162,244,240]}
+{"kind":"shape","id":"sh/gzqh0fq5","slide":4,"bbox":[640,162,244,10]}
+{"kind":"shape","id":"sh/7uxgnq9o","slide":4,"bbox":[660,194,48,48]}
+{"kind":"textbox","id":"sh/6toful83","slide":4,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[660,195,48,46]}
+{"kind":"textbox","id":"sh/twzyp0ru","slide":4,"text":"Priorizar","textPreview":"Priorizar","textChars":9,"textLines":1,"bbox":[662,258,200,34]}
+{"kind":"textbox","id":"sh/8v6hwvq9","slide":4,"text":"Importancia alta + poca evidencia.","textPreview":"Importancia alta + poca evidencia.","textChars":34,"textLines":1,"bbox":[662,310,200,70]}
+{"kind":"shape","id":"sh/rq1gzu9s","slide":4,"bbox":[889,260,30,30]}
+{"kind":"shape","id":"sh/qpsz6p8n","slide":4,"bbox":[928,162,244,240]}
+{"kind":"shape","id":"sh/ov2dkr6p","slide":4,"bbox":[928,162,244,10]}
+{"kind":"shape","id":"sh/9wbetw7a","slide":4,"bbox":[948,194,48,48]}
+{"kind":"textbox","id":"sh/m9kvihoz","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[948,195,48,46]}
+{"kind":"textbox","id":"sh/nutwrmpk","slide":4,"text":"Diseñar","textPreview":"Diseñar","textChars":7,"textLines":1,"bbox":[950,258,200,34]}
+{"kind":"textbox","id":"sh/wzmdor61","slide":4,"text":"Prueba, métrica y criterio previo.","textPreview":"Prueba, métrica y criterio previo.","textChars":34,"textLines":1,"bbox":[950,310,200,70]}
+{"kind":"shape","id":"sh/x0vexw7m","slide":4,"bbox":[64,444,1152,148]}
+{"kind":"textbox","id":"sh/ax4vm1ov","slide":4,"text":"UNA PRUEBA CONECTA UN SUPUESTO CON UNA DECISIÓN","textPreview":"UNA PRUEBA CONECTA UN SUPUESTO CON UNA DECISIÓN","textChars":47,"textLines":1,"bbox":[92,466,1096,26]}
+{"kind":"shape","id":"sh/bydwvmpg","slide":4,"bbox":[110,508,326,60]}
+{"kind":"shape","id":"sh/k3mdsb6x","slide":4,"bbox":[124,520,34,34]}
+{"kind":"textbox","id":"sh/l4ve1g7i","slide":4,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[124,521,34,32]}
+{"kind":"textbox","id":"sh/503mlc7m","slide":4,"text":"CONTINUAR","textPreview":"CONTINUAR","textChars":9,"textLines":1,"bbox":[170,516,238,20]}
+{"kind":"textbox","id":"sh/kzu5s761","slide":4,"text":"El criterio se alcanza","textPreview":"El criterio se alcanza","textChars":22,"textLines":1,"bbox":[170,537,238,18]}
+{"kind":"shape","id":"sh/jyl4j2pg","slide":4,"bbox":[466,508,326,60]}
+{"kind":"shape","id":"sh/ixcnqxov","slide":4,"bbox":[480,520,34,34]}
+{"kind":"textbox","id":"sh/xw3mhs7a","slide":4,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[480,521,34,32]}
+{"kind":"textbox","id":"sh/wvu5on65","slide":4,"text":"AJUSTAR","textPreview":"AJUSTAR","textChars":7,"textLines":1,"bbox":[526,516,238,20]}
+{"kind":"textbox","id":"sh/vul4fipk","slide":4,"text":"La señal es parcial","textPreview":"La señal es parcial","textChars":19,"textLines":1,"bbox":[526,537,238,18]}
+{"kind":"shape","id":"sh/atsnmdoz","slide":4,"bbox":[822,508,326,60]}
+{"kind":"shape","id":"sh/hsn6tw7u","slide":4,"bbox":[836,520,34,34]}
+{"kind":"textbox","id":"sh/gre50r69","slide":4,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[836,521,34,32]}
+{"kind":"textbox","id":"sh/yx8jut4r","slide":4,"text":"DESCARTAR / PIVOTAR","textPreview":"DESCARTAR / PIVOTAR","textChars":19,"textLines":1,"bbox":[882,516,238,20]}
+{"kind":"textbox","id":"sh/zyhkne5c","slide":4,"text":"El supuesto falla","textPreview":"El supuesto falla","textChars":17,"textLines":1,"bbox":[882,537,238,18]}
+{"kind":"shape","id":"sh/0zqlwjmx","slide":4,"bbox":[360,618,560,30]}
+{"kind":"textbox","id":"sh/l0z2pon2","slide":4,"text":"1 hipótesis · 1 prueba · 1 criterio definido antes de medir","textPreview":"1 hipótesis · 1 prueba · 1 criterio definido antes de medir","textChars":59,"textLines":1,"bbox":[368,622,544,22]}
+{"kind":"image","id":"im/s7i587ut","slide":4,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[1190,32,38,38]}
+{"kind":"notes","id":"nt/l0sa5y","slide":4,"text":"Fuentes: MP_CD04_IS_2026_20-1, pp. 4–8; MT_CD04_IS_2026_20-1, pp. 16–22; MT_CD04_IS_2026_20-2, pp. 6–11. El umbral se fija antes de observar resultados para evitar sesgo de confirmación."}
+{"kind":"slide","id":"sl/06bs12","slide":5,"title":"Inventario de supuestos","textShapes":29}
+{"kind":"textbox","id":"sh/czilcr2h","slide":5,"text":"Inventario de supuestos","textPreview":"Inventario de supuestos","textChars":23,"textLines":1,"bbox":[64,38,920,50]}
+{"kind":"textbox","id":"sh/by9kjmlc","slide":5,"text":"Una nota = una hipótesis. Ninguna afirmación se presenta todavía como validada.","textPreview":"Una nota = una hipótesis. Ninguna afirmación se presenta todavía como validada.","textChars":79,"textLines":1,"bbox":[66,88,980,28]}
+{"kind":"textbox","id":"sh/qxg3ahkr","slide":5,"text":"SplitSubs","textPreview":"SplitSubs","textChars":9,"textLines":1,"bbox":[1070,39,112,26]}
+{"kind":"shape","id":"sh/0nilgr2t","slide":5,"bbox":[64,672,1152,0]}
+{"kind":"textbox","id":"sh/zm9knml8","slide":5,"text":"SplitSubs · CD04 · Diseño de experimentos","textPreview":"SplitSubs · CD04 · Diseño de experimentos","textChars":41,"textLines":1,"bbox":[64,680,420,18]}
+{"kind":"textbox","id":"sh/y103ehkn","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1175,680,40,18]}
+{"kind":"shape","id":"sh/1s72ds3u","slide":5,"bbox":[64,136,368,500]}
+{"kind":"shape","id":"sh/gryl47mp","slide":5,"bbox":[64,136,368,66]}
+{"kind":"textbox","id":"sh/exczi5sf","slide":5,"text":"DESEABILIDAD","textPreview":"DESEABILIDAD","textChars":12,"textLines":1,"bbox":[84,149,220,22]}
+{"kind":"textbox","id":"sh/zyl0batk","slide":5,"text":"¿Lo quieren?","textPreview":"¿Lo quieren?","textChars":12,"textLines":1,"bbox":[302,149,110,22]}
+{"kind":"shape","id":"sh/0zehkfa5","slide":5,"bbox":[82,222,332,112]}
+{"kind":"shape","id":"sh/10nidkbq","slide":5,"bbox":[96,240,48,48]}
+{"kind":"textbox","id":"sh/mlwjm5sb","slide":5,"text":"D1","textPreview":"D1","textChars":2,"textLines":1,"bbox":[96,241,48,46]}
+{"kind":"textbox","id":"sh/nm50fatw","slide":5,"text":"Existe confusión recurrente para saber quién debe, cuánto y cuándo.","textPreview":"Existe confusión recurrente para saber quién debe, cuánto y cuándo.","textChars":67,"textLines":1,"bbox":[158,239,238,78]}
+{"kind":"shape","id":"sh/one1ofah","slide":5,"bbox":[82,354,332,112]}
+{"kind":"shape","id":"sh/9onihkb2","slide":5,"bbox":[96,372,48,48]}
+{"kind":"textbox","id":"sh/apwjqps7","slide":5,"text":"D2","textPreview":"D2","textChars":2,"textLines":1,"bbox":[96,373,48,46]}
+{"kind":"textbox","id":"sh/bqp0juts","slide":5,"text":"Fechas individuales y recordatorios reducen el seguimiento manual.","textPreview":"Fechas individuales y recordatorios reducen el seguimiento manual.","textChars":66,"textLines":1,"bbox":[158,371,238,78]}
+{"kind":"shape","id":"sh/7up07up0","slide":5,"bbox":[82,486,332,112]}
+{"kind":"shape","id":"sh/6tgzep8f","slide":5,"bbox":[96,504,48,48]}
+{"kind":"textbox","id":"sh/tw7i9476","slide":5,"text":"D3","textPreview":"D3","textChars":2,"textLines":1,"bbox":[96,505,48,46]}
+{"kind":"textbox","id":"sh/8vyhgzql","slide":5,"text":"Escanear la boleta y asignar platos aporta más valor que dividir a mano.","textPreview":"Escanear la boleta y asignar platos aporta más valor que dividir a mano.","textChars":72,"textLines":1,"bbox":[158,503,238,78]}
+{"kind":"shape","id":"sh/jqpg3ap4","slide":5,"bbox":[456,136,368,500]}
+{"kind":"shape","id":"sh/ypwzap8j","slide":5,"bbox":[456,136,368,66]}
+{"kind":"textbox","id":"sh/ls7y5k7u","slide":5,"text":"FACTIBILIDAD","textPreview":"FACTIBILIDAD","textChars":12,"textLines":1,"bbox":[476,149,220,22]}
+{"kind":"textbox","id":"sh/kryhcfq9","slide":5,"text":"¿Podemos hacerlo?","textPreview":"¿Podemos hacerlo?","textChars":17,"textLines":1,"bbox":[694,149,110,22]}
+{"kind":"shape","id":"sh/bm5gzaps","slide":5,"bbox":[474,222,332,112]}
+{"kind":"shape","id":"sh/a1wz6587","slide":5,"bbox":[488,240,48,48]}
+{"kind":"textbox","id":"sh/07ux0b65","slide":5,"text":"F1","textPreview":"F1","textChars":2,"textLines":1,"bbox":[488,241,48,46]}
+{"kind":"textbox","id":"sh/1s3e9gnq","slide":5,"text":"OCR y edición manual convierten boletas reales en repartos correctos.","textPreview":"OCR y edición manual convierten boletas reales en repartos correctos.","textChars":69,"textLines":1,"bbox":[550,239,238,78]}
+{"kind":"shape","id":"sh/e5svy1oz","slide":5,"bbox":[474,354,332,112]}
+{"kind":"shape","id":"sh/z61w765k","slide":5,"bbox":[488,372,48,48]}
+{"kind":"textbox","id":"sh/ovux4b61","slide":5,"text":"F2","textPreview":"F2","textChars":2,"textLines":1,"bbox":[488,373,48,46]}
+{"kind":"textbox","id":"sh/9w3edgnm","slide":5,"text":"Calendario y avisos gestionan fechas individuales de forma confiable.","textPreview":"Calendario y avisos gestionan fechas individuales de forma confiable.","textChars":69,"textLines":1,"bbox":[550,371,238,78]}
+{"kind":"shape","id":"sh/mtcf2lob","slide":5,"bbox":[474,486,332,112]}
+{"kind":"shape","id":"sh/nulwbq5w","slide":5,"bbox":[488,504,48,48]}
+{"kind":"textbox","id":"sh/4zadsr6x","slide":5,"text":"F3","textPreview":"F3","textChars":2,"textLines":1,"bbox":[488,505,48,46]}
+{"kind":"textbox","id":"sh/p0je1w7i","slide":5,"text":"El flujo principal puede completarse desde el celular sin asistencia.","textPreview":"El flujo principal puede completarse desde el celular sin asistencia.","textChars":69,"textLines":1,"bbox":[550,503,238,78]}
+{"kind":"shape","id":"sh/xwv61wnm","slide":5,"bbox":[848,136,368,500]}
+{"kind":"shape","id":"sh/wvm58r6h","slide":5,"bbox":[848,136,368,66]}
+{"kind":"textbox","id":"sh/vutozm5w","slide":5,"text":"VIABILIDAD","textPreview":"VIABILIDAD","textChars":10,"textLines":1,"bbox":[868,149,220,22]}
+{"kind":"textbox","id":"sh/atkn6hob","slide":5,"text":"¿Puede sostenerse?","textPreview":"¿Puede sostenerse?","textChars":18,"textLines":1,"bbox":[1086,149,110,22]}
+{"kind":"shape","id":"sh/9sb6xc7q","slide":5,"bbox":[866,222,332,112]}
+{"kind":"shape","id":"sh/8r254765","slide":5,"bbox":[880,240,48,48]}
+{"kind":"textbox","id":"sh/nqtov2pk","slide":5,"text":"V1","textPreview":"V1","textChars":2,"textLines":1,"bbox":[880,241,48,46]}
+{"kind":"textbox","id":"sh/mpkn2hoz","slide":5,"text":"Organizadores muestran compromiso real de pago por S/ 5.90 al mes.","textPreview":"Organizadores muestran compromiso real de pago por S/ 5.90 al mes.","textChars":66,"textLines":1,"bbox":[942,239,238,78]}
+{"kind":"shape","id":"sh/l4b6tc7u","slide":5,"bbox":[866,354,332,112]}
+{"kind":"shape","id":"sh/03i50769","slide":5,"bbox":[880,372,48,48]}
+{"kind":"textbox","id":"sh/q9g3ad4r","slide":5,"text":"V2","textPreview":"V2","textChars":2,"textLines":1,"bbox":[880,373,48,46]}
+{"kind":"textbox","id":"sh/bapk3ilc","slide":5,"text":"Los límites del plan Gratis impulsan la conversión a Premium.","textPreview":"Los límites del plan Gratis impulsan la conversión a Premium.","textChars":61,"textLines":1,"bbox":[942,371,238,78]}
+{"kind":"shape","id":"sh/cvylc3mx","slide":5,"bbox":[866,486,332,112]}
+{"kind":"shape","id":"sh/dwr2583i","slide":5,"bbox":[880,504,48,48]}
+{"kind":"textbox","id":"sh/25g36t4v","slide":5,"text":"V3","textPreview":"V3","textChars":2,"textLines":1,"bbox":[880,505,48,46]}
+{"kind":"textbox","id":"sh/36pkzy5g","slide":5,"text":"El precio cubre OCR, almacenamiento, avisos y operación.","textPreview":"El precio cubre OCR, almacenamiento, avisos y operación.","textChars":56,"textLines":1,"bbox":[942,503,238,78]}
+{"kind":"image","id":"im/8z2lwnex","slide":5,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[1190,32,38,38]}
+{"kind":"notes","id":"nt/06bs12","slide":5,"text":"Fuente metodológica: MP_CD04_IS_2026_20-2, p. 14; MT_CD04_IS_2026_20-2, p. 3. Supuestos construidos a partir del Lean Canvas final de SplitSubs. D = clientes, problemas y valor; F = capacidades y operación; V = ingresos, costes y sostenibilidad."}
+{"kind":"slide","id":"sl/7uib8z","slide":6,"title":"Mapa de supuestos: ¿qué probamos primero?","textShapes":30}
+{"kind":"textbox","id":"sh/tsvi5wzm","slide":6,"text":"Mapa de supuestos: ¿qué probamos primero?","textPreview":"Mapa de supuestos: ¿qué probamos primero?","textChars":41,"textLines":1,"bbox":[64,38,920,50]}
+{"kind":"textbox","id":"sh/6p4za10v","slide":6,"text":"Eje Y: importancia. Eje X: evidencia disponible, de mayor a menor.","textPreview":"Eje Y: importancia. Eje X: evidencia disponible, de mayor a menor.","textChars":66,"textLines":1,"bbox":[66,88,980,28]}
+{"kind":"textbox","id":"sh/7qdg36hg","slide":6,"text":"SplitSubs","textPreview":"SplitSubs","textChars":9,"textLines":1,"bbox":[1070,39,112,26]}
+{"kind":"shape","id":"sh/5ovy1wzq","slide":6,"bbox":[64,672,1152,0]}
+{"kind":"textbox","id":"sh/i1kz6h0z","slide":6,"text":"SplitSubs · CD04 · Diseño de experimentos","textPreview":"SplitSubs · CD04 · Diseño de experimentos","textChars":41,"textLines":1,"bbox":[64,680,420,18]}
+{"kind":"textbox","id":"sh/j2tgzmhk","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1175,680,40,18]}
+{"kind":"shape","id":"sh/wz2h47it","slide":6,"bbox":[92,164,385,215]}
+{"kind":"shape","id":"sh/x0byxcze","slide":6,"bbox":[477,164,385,215]}
+{"kind":"shape","id":"sh/xgfe90ne","slide":6,"bbox":[92,379,385,215]}
+{"kind":"shape","id":"sh/wv6xgv6t","slide":6,"bbox":[477,379,385,215]}
+{"kind":"shape","id":"sh/vuxw7q5o","slide":6,"bbox":[92,164,770,430]}
+{"kind":"shape","id":"sh/at4velo3","slide":6,"bbox":[477,164,0,430]}
+{"kind":"shape","id":"sh/9sve5gni","slide":6,"bbox":[92,379,770,0]}
+{"kind":"textbox","id":"sh/8rmdcv6x","slide":6,"text":"COMPARTIR EVIDENCIA","textPreview":"COMPARTIR EVIDENCIA","textChars":19,"textLines":1,"bbox":[110,176,220,24]}
+{"kind":"textbox","id":"sh/nqdw3q5c","slide":6,"text":"EXPERIMENTAR PRIMERO","textPreview":"EXPERIMENTAR PRIMERO","textChars":20,"textLines":1,"bbox":[495,176,240,24]}
+{"kind":"textbox","id":"sh/mp4valor","slide":6,"text":"MENOR PRIORIDAD","textPreview":"MENOR PRIORIDAD","textChars":15,"textLines":1,"bbox":[110,391,180,24]}
+{"kind":"textbox","id":"sh/love1gn6","slide":6,"text":"PLANIFICAR DESPUÉS","textPreview":"PLANIFICAR DESPUÉS","textChars":18,"textLines":1,"bbox":[495,391,220,24]}
+{"kind":"textbox","id":"sh/0nmd8b6l","slide":6,"text":"MÁS IMPORTANTE","textPreview":"MÁS IMPORTANTE","textChars":14,"textLines":1,"bbox":[372,134,210,24]}
+{"kind":"textbox","id":"sh/c76xobeh","slide":6,"text":"MENOS IMPORTANTE","textPreview":"MENOS IMPORTANTE","textChars":16,"textLines":1,"bbox":[372,599,210,24]}
+{"kind":"textbox","id":"sh/d8zehgv2","slide":6,"text":"MÁS EVIDENCIA","textPreview":"MÁS EVIDENCIA","textChars":13,"textLines":1,"bbox":[92,622,170,20]}
+{"kind":"textbox","id":"sh/q5ofmlwr","slide":6,"text":"MENOS EVIDENCIA","textPreview":"MENOS EVIDENCIA","textChars":15,"textLines":1,"bbox":[692,622,170,20]}
+{"kind":"shape","id":"sh/r6xwv6dc","slide":6,"bbox":[288,250,54,34]}
+{"kind":"textbox","id":"sh/436dkbel","slide":6,"text":"F2","textPreview":"F2","textChars":2,"textLines":1,"bbox":[288,252,54,28]}
+{"kind":"shape","id":"sh/p4fetgv6","slide":6,"bbox":[382,320,54,34]}
+{"kind":"textbox","id":"sh/21ovi1wf","slide":6,"text":"F3","textPreview":"F3","textChars":2,"textLines":1,"bbox":[382,322,54,28]}
+{"kind":"shape","id":"sh/32xwr6d0","slide":6,"bbox":[705,230,54,34]}
+{"kind":"textbox","id":"sh/ozaxwvep","slide":6,"text":"D1","textPreview":"D1","textChars":2,"textLines":1,"bbox":[705,232,54,28]}
+{"kind":"shape","id":"sh/90jep0va","slide":6,"bbox":[760,300,54,34]}
+{"kind":"textbox","id":"sh/jul0vuxc","slide":6,"text":"F1","textPreview":"F1","textChars":2,"textLines":1,"bbox":[760,302,54,28]}
+{"kind":"shape","id":"sh/ytczmpg7","slide":6,"bbox":[630,280,54,34]}
+{"kind":"textbox","id":"sh/lw3ix4fi","slide":6,"text":"V1","textPreview":"V1","textChars":2,"textLines":1,"bbox":[630,282,54,28]}
+{"kind":"shape","id":"sh/kvuhozyx","slide":6,"bbox":[596,425,54,34]}
+{"kind":"textbox","id":"sh/7y50zexo","slide":6,"text":"D2","textPreview":"D2","textChars":2,"textLines":1,"bbox":[596,427,54,28]}
+{"kind":"shape","id":"sh/6xczq9g3","slide":6,"bbox":[715,468,54,34]}
+{"kind":"textbox","id":"sh/t0ni1ofu","slide":6,"text":"D3","textPreview":"D3","textChars":2,"textLines":1,"bbox":[715,470,54,28]}
+{"kind":"shape","id":"sh/8zehsjy9","slide":6,"bbox":[788,510,54,34]}
+{"kind":"textbox","id":"sh/n21gnaxk","slide":6,"text":"V2","textPreview":"V2","textChars":2,"textLines":1,"bbox":[788,512,54,28]}
+{"kind":"shape","id":"sh/m1sze5gz","slide":6,"bbox":[610,538,54,34]}
+{"kind":"textbox","id":"sh/e5wzupov","slide":6,"text":"V3","textPreview":"V3","textChars":2,"textLines":1,"bbox":[610,540,54,28]}
+{"kind":"shape","id":"sh/f6503u50","slide":6,"bbox":[912,164,304,430]}
+{"kind":"textbox","id":"sh/07ehwf6l","slide":6,"text":"LECTURA INICIAL","textPreview":"LECTURA INICIAL","textChars":15,"textLines":1,"bbox":[934,184,260,22]}
+{"kind":"shape","id":"sh/18ni5kn6","slide":6,"bbox":[932,222,264,104]}
+{"kind":"shape","id":"sh/29wzypor","slide":6,"bbox":[932,222,7,104]}
+{"kind":"textbox","id":"sh/na507u5c","slide":6,"text":"PROBAR PRIMERO","textPreview":"PROBAR PRIMERO","textChars":14,"textLines":1,"bbox":[954,240,220,24]}
+{"kind":"textbox","id":"sh/obeh0z6x","slide":6,"text":"D1 · dolor recurrente\nF1 · OCR útil\nV1 · compromiso de pago","textPreview":"D1 · dolor recurrente | F1 · OCR útil | V1 · compromiso de pago","textChars":59,"textLines":3,"bbox":[954,274,220,36]}
+{"kind":"shape","id":"sh/pc7i94ni","slide":6,"bbox":[932,342,264,92]}
+{"kind":"shape","id":"sh/adgz29on","slide":6,"bbox":[932,342,7,92]}
+{"kind":"textbox","id":"sh/bep0be58","slide":6,"text":"EVIDENCIA INTERNA","textPreview":"EVIDENCIA INTERNA","textChars":17,"textLines":1,"bbox":[954,360,220,24]}
+{"kind":"textbox","id":"sh/5kbuhsbm","slide":6,"text":"F2 y F3: prototipo construido, aún sin prueba externa.","textPreview":"F2 y F3: prototipo construido, aún sin prueba externa.","textChars":54,"textLines":1,"bbox":[954,394,220,24]}
+{"kind":"shape","id":"sh/kj2tonu1","slide":6,"bbox":[932,450,264,96]}
+{"kind":"shape","id":"sh/jitcfitw","slide":6,"bbox":[932,450,7,96]}
+{"kind":"textbox","id":"sh/ihkbmxcb","slide":6,"text":"DESPUÉS","textPreview":"DESPUÉS","textChars":7,"textLines":1,"bbox":[954,468,220,24]}
+{"kind":"textbox","id":"sh/t8vulcby","slide":6,"text":"D2, D3, V2 y V3 se revisan en el piloto.","textPreview":"D2, D3, V2 y V3 se revisan en el piloto.","textChars":40,"textLines":1,"bbox":[954,502,220,28]}
+{"kind":"textbox","id":"sh/s72ts7ud","slide":6,"text":"Ubicación inicial; no equivale a validación.","textPreview":"Ubicación inicial; no equivale a validación.","textChars":44,"textLines":1,"bbox":[932,560,264,20]}
+{"kind":"image","id":"im/58r2l8z2","slide":6,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[1190,32,38,38]}
+{"kind":"notes","id":"nt/7uib8z","slide":6,"text":"Fuentes: MP_CD04_IS_2026_20-2, pp. 15–16; MT_CD04_IS_2026_20-1, pp. 9–15. Lectura correcta del eje X: izquierda = más evidencia; derecha = menos evidencia. El cuadrante superior derecho define los experimentos inmediatos. La ubicación es una priorización inicial del equipo, no un resultado."}
+{"kind":"slide","id":"sl/akctph","slide":7,"title":"Tres supuestos prioritarios","textShapes":21}
+{"kind":"textbox","id":"sh/3u1obyh4","slide":7,"text":"Tres supuestos prioritarios","textPreview":"Tres supuestos prioritarios","textChars":27,"textLines":1,"bbox":[64,38,920,50]}
+{"kind":"textbox","id":"sh/4va5k3y9","slide":7,"text":"Si alguno resulta falso, afecta directamente la demanda, la solución o el negocio.","textPreview":"Si alguno resulta falso, afecta directamente la demanda, la solución o el negocio.","textChars":82,"textLines":1,"bbox":[66,88,980,28]}
+{"kind":"textbox","id":"sh/pwj6d8zu","slide":7,"text":"SplitSubs","textPreview":"SplitSubs","textChars":9,"textLines":1,"bbox":[1070,39,112,26]}
+{"kind":"shape","id":"sh/ry1ofyh0","slide":7,"bbox":[64,672,1152,0]}
+{"kind":"textbox","id":"sh/czu5o3yl","slide":7,"text":"SplitSubs · CD04 · Diseño de experimentos","textPreview":"SplitSubs · CD04 · Diseño de experimentos","textChars":41,"textLines":1,"bbox":[64,680,420,18]}
+{"kind":"textbox","id":"sh/dk36h8z6","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1175,680,40,18]}
+{"kind":"shape","id":"sh/618na9gb","slide":7,"bbox":[866,92,330,30]}
+{"kind":"textbox","id":"sh/72h43ehw","slide":7,"text":"ORDEN PROPUESTO · AÚN SIN RESULTADOS","textPreview":"ORDEN PROPUESTO · AÚN SIN RESULTADOS","textChars":36,"textLines":1,"bbox":[874,96,314,22]}
+{"kind":"shape","id":"sh/va1cji5c","slide":7,"bbox":[64,150,1152,134]}
+{"kind":"shape","id":"sh/a9sbad4r","slide":7,"bbox":[64,150,10,134]}
+{"kind":"textbox","id":"sh/xc3ulsn2","slide":7,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[92,175,72,64]}
+{"kind":"shape","id":"sh/wbatcnmx","slide":7,"bbox":[180,186,56,56]}
+{"kind":"textbox","id":"sh/n61cfi50","slide":7,"text":"D1","textPreview":"D1","textChars":2,"textLines":1,"bbox":[180,187,56,54]}
+{"kind":"textbox","id":"sh/m5sb6d4f","slide":7,"text":"El problema es frecuente y relevante","textPreview":"El problema es frecuente y relevante","textChars":36,"textLines":1,"bbox":[260,172,610,34]}
+{"kind":"textbox","id":"sh/98juhsn6","slide":7,"text":"Si falla: no existe un dolor suficiente para cambiar de hábito.","textPreview":"Si falla: no existe un dolor suficiente para cambiar de hábito.","textChars":63,"textLines":1,"bbox":[260,216,650,44]}
+{"kind":"shape","id":"sh/87at8nml","slide":7,"bbox":[918,198,266,30]}
+{"kind":"textbox","id":"sh/zihsby54","slide":7,"text":"PRIMERA PRUEBA · ENTREVISTAS","textPreview":"PRIMERA PRUEBA · ENTREVISTAS","textChars":28,"textLines":1,"bbox":[926,202,250,22]}
+{"kind":"shape","id":"sh/eh8b2t4j","slide":7,"bbox":[64,308,1152,134]}
+{"kind":"shape","id":"sh/2dovutob","slide":7,"bbox":[64,308,10,134]}
+{"kind":"textbox","id":"sh/3ehcnypw","slide":7,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[92,333,72,64]}
+{"kind":"shape","id":"sh/4fqdw36h","slide":7,"bbox":[180,344,56,56]}
+{"kind":"textbox","id":"sh/pgzup872","slide":7,"text":"F1","textPreview":"F1","textChars":2,"textLines":1,"bbox":[180,345,56,54]}
+{"kind":"textbox","id":"sh/qh8vydon","slide":7,"text":"La lectura de boletas funciona en condiciones reales","textPreview":"La lectura de boletas funciona en condiciones reales","textChars":52,"textLines":1,"bbox":[260,330,610,34]}
+{"kind":"textbox","id":"sh/rihcrips","slide":7,"text":"Si falla: la función diferenciadora agrega retrabajo en vez de reducirlo.","textPreview":"Si falla: la función diferenciadora agrega retrabajo en vez de reducirlo.","textChars":73,"textLines":1,"bbox":[260,374,650,44]}
+{"kind":"shape","id":"sh/c3qd036d","slide":7,"bbox":[918,356,266,30]}
+{"kind":"textbox","id":"sh/d4zut87y","slide":7,"text":"SEGUNDA PRUEBA · BENCHMARK OCR","textPreview":"SEGUNDA PRUEBA · BENCHMARK OCR","textChars":30,"textLines":1,"bbox":[926,360,250,22]}
+{"kind":"shape","id":"sh/e5sv2doj","slide":7,"bbox":[64,466,1152,134]}
+{"kind":"shape","id":"sh/z61cvip4","slide":7,"bbox":[64,466,10,134]}
+{"kind":"textbox","id":"sh/9cn6hgvi","slide":7,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[92,491,72,64]}
+{"kind":"shape","id":"sh/8bep8bux","slide":7,"bbox":[180,502,56,56]}
+{"kind":"textbox","id":"sh/7a5of6dc","slide":7,"text":"V1","textPreview":"V1","textChars":2,"textLines":1,"bbox":[180,503,56,54]}
+{"kind":"textbox","id":"sh/m9cn61cr","slide":7,"text":"Existe compromiso real de pago por Premium","textPreview":"Existe compromiso real de pago por Premium","textChars":42,"textLines":1,"bbox":[260,488,610,34]}
+{"kind":"textbox","id":"sh/hgn6lgve","slide":7,"text":"Si falla: el modelo de ingresos y el precio requieren revisión.","textPreview":"Si falla: el modelo de ingresos y el precio requieren revisión.","textChars":63,"textLines":1,"bbox":[260,532,650,44]}
+{"kind":"shape","id":"sh/wfepcbu9","slide":7,"bbox":[918,514,266,30]}
+{"kind":"textbox","id":"sh/ve5ojqdo","slide":7,"text":"TERCERA PRUEBA · OFERTA REAL","textPreview":"TERCERA PRUEBA · OFERTA REAL","textChars":28,"textLines":1,"bbox":[926,518,250,22]}
+{"kind":"image","id":"im/baxsb2p0","slide":7,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[1190,32,38,38]}
+{"kind":"notes","id":"nt/akctph","slide":7,"text":"Selección propuesta para cubrir la Trinidad del Riesgo: D1 deseabilidad, F1 factibilidad y V1 viabilidad. El profesor no exige exactamente tres pruebas, pero la actividad habla de hipótesis críticas en plural y recomienda priorizar los ‘asesinos de negocio’."}
+{"kind":"slide","id":"sl/8u15nn","slide":8,"title":"Diseño de las pruebas: quién, dónde y qué","textShapes":18}
+{"kind":"textbox","id":"sh/p4f6dsny","slide":8,"text":"Diseño de las pruebas: quién, dónde y qué","textPreview":"Diseño de las pruebas: quién, dónde y qué","textChars":41,"textLines":1,"bbox":[64,38,920,50]}
+{"kind":"textbox","id":"sh/21o7ido7","slide":8,"text":"La precisión permite que otra persona repita el experimento y compare los datos.","textPreview":"La precisión permite que otra persona repita el experimento y compare los datos.","textChars":80,"textLines":1,"bbox":[66,88,980,28]}
+{"kind":"textbox","id":"sh/n2xobi5s","slide":8,"text":"SplitSubs","textPreview":"SplitSubs","textChars":9,"textLines":1,"bbox":[1070,39,112,26]}
+{"kind":"shape","id":"sh/x8z6hcnu","slide":8,"bbox":[64,672,1152,0]}
+{"kind":"textbox","id":"sh/a5876xoj","slide":8,"text":"SplitSubs · CD04 · Diseño de experimentos","textPreview":"SplitSubs · CD04 · Diseño de experimentos","textChars":41,"textLines":1,"bbox":[64,680,420,18]}
+{"kind":"textbox","id":"sh/b6hof25o","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1175,680,40,18]}
+{"kind":"shape","id":"sh/sbm5c365","slide":8,"bbox":[64,154,360,350]}
+{"kind":"shape","id":"sh/dcv658nq","slide":8,"bbox":[64,154,360,72]}
+{"kind":"shape","id":"sh/9c3et4jq","slide":8,"bbox":[86,172,42,42]}
+{"kind":"textbox","id":"sh/8bud0z25","slide":8,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[86,173,42,40]}
+{"kind":"textbox","id":"sh/na1wru1k","slide":8,"text":"QUIÉN","textPreview":"QUIÉN","textChars":5,"textLines":1,"bbox":[146,174,244,38]}
+{"kind":"textbox","id":"sh/m9svypkz","slide":8,"text":"Estudiantes y jóvenes trabajadores de Trujillo que hayan organizado un gasto grupal en los últimos 60 días.\n\nUnidades técnicas: 20 boletas reales anonimizadas.","textPreview":"Estudiantes y jóvenes trabajadores de Trujillo que hayan organizado un gasto grupal en los últimos 60 días. |  | Unidades técnicas: 20 bo...","textChars":159,"textLines":3,"bbox":[92,258,304,214]}
+{"kind":"shape","id":"sh/xg3ex4jm","slide":8,"bbox":[456,154,360,350]}
+{"kind":"shape","id":"sh/wfud4z21","slide":8,"bbox":[456,154,360,72]}
+{"kind":"shape","id":"sh/velwvu1g","slide":8,"bbox":[478,172,42,42]}
+{"kind":"textbox","id":"sh/adcv2pkb","slide":8,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[478,173,42,40]}
+{"kind":"textbox","id":"sh/54ne1ojy","slide":8,"text":"DÓNDE","textPreview":"DÓNDE","textChars":5,"textLines":1,"bbox":[538,174,244,38]}
+{"kind":"textbox","id":"sh/kjed8j2d","slide":8,"text":"Entrevistas en UPAO o por videollamada.\n\nPrueba OCR en un celular y entorno controlado.\n\nOferta Premium en campus y canales digitales.","textPreview":"Entrevistas en UPAO o por videollamada. |  | Prueba OCR en un celular y entorno controlado. |  | Oferta Premium en campus y canales digit...","textChars":134,"textLines":5,"bbox":[484,258,304,214]}
+{"kind":"shape","id":"sh/4nmx4na9","slide":8,"bbox":[848,154,360,350]}
+{"kind":"shape","id":"sh/5ovyxsru","slide":8,"bbox":[848,154,360,72]}
+{"kind":"shape","id":"sh/ilkf2dsj","slide":8,"bbox":[870,172,42,42]}
+{"kind":"textbox","id":"sh/3mdgvi94","slide":8,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[870,173,42,40]}
+{"kind":"textbox","id":"sh/sbmx8nal","slide":8,"text":"QUÉ","textPreview":"QUÉ","textChars":3,"textLines":1,"bbox":[930,174,244,38]}
+{"kind":"textbox","id":"sh/dcvy1sr6","slide":8,"text":"D1 · episodio y método actual.\n\nF1 · lectura, corrección y total.\n\nV1 · elección del plan y reserva reembolsable.","textPreview":"D1 · episodio y método actual. |  | F1 · lectura, corrección y total. |  | V1 · elección del plan y reserva reembolsable.","textChars":113,"textLines":5,"bbox":[876,258,304,214]}
+{"kind":"shape","id":"sh/qp4f6xsf","slide":8,"bbox":[64,536,1152,90]}
+{"kind":"textbox","id":"sh/rqdgz290","slide":8,"text":"PREGUNTAR POR HECHOS RECIENTES","textPreview":"PREGUNTAR POR HECHOS RECIENTES","textChars":30,"textLines":1,"bbox":[90,558,330,24]}
+{"kind":"textbox","id":"sh/8f2xw3ah","slide":8,"text":"Medir conductas observables","textPreview":"Medir conductas observables","textChars":27,"textLines":1,"bbox":[482,558,300,24]}
+{"kind":"textbox","id":"sh/tgbyp8rm","slide":8,"text":"Fijar el umbral antes de medir","textPreview":"Fijar el umbral antes de medir","textChars":30,"textLines":1,"bbox":[846,558,320,24]}
+{"kind":"textbox","id":"sh/vm1sraxg","slide":8,"text":"No preguntar solo “¿usarías la app?”","textPreview":"No preguntar solo “¿usarías la app?”","textChars":36,"textLines":1,"bbox":[90,587,1076,18]}
+{"kind":"image","id":"im/l4fe1sru","slide":8,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[1190,32,38,38]}
+{"kind":"notes","id":"nt/8u15nn","slide":8,"text":"Fuente: MP_CD04_IS_2026_20-2, pp. 2–3 y 13; MT_CD04_IS_2026_20-2, pp. 11–17. El sujeto, contexto y elemento probado se definen antes de ejecutar. Para problema, se pregunta por episodios reales; para viabilidad, una opinión favorable no reemplaza una conducta de pago."}
+{"kind":"slide","id":"sl/5cbps8","slide":9,"title":"Test Card 01 · ¿De verdad duele?","textShapes":27}
+{"kind":"textbox","id":"sh/po36t0fu","slide":9,"text":"Test Card 01 · ¿De verdad duele?","textPreview":"Test Card 01 · ¿De verdad duele?","textChars":32,"textLines":1,"bbox":[64,38,920,50]}
+{"kind":"textbox","id":"sh/2lcnylg3","slide":9,"text":"Hipótesis crítica D1 · Deseabilidad","textPreview":"Hipótesis crítica D1 · Deseabilidad","textChars":35,"textLines":1,"bbox":[66,88,980,28]}
+{"kind":"textbox","id":"sh/3mlorqxo","slide":9,"text":"SplitSubs","textPreview":"SplitSubs","textChars":9,"textLines":1,"bbox":[1070,39,112,26]}
+{"kind":"shape","id":"sh/dsn6x0fq","slide":9,"bbox":[64,672,1152,0]}
+{"kind":"textbox","id":"sh/qpwn2lgf","slide":9,"text":"SplitSubs · CD04 · Diseño de experimentos","textPreview":"SplitSubs · CD04 · Diseño de experimentos","textChars":41,"textLines":1,"bbox":[64,680,420,18]}
+{"kind":"textbox","id":"sh/bq5ovqx0","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1175,680,40,18]}
+{"kind":"shape","id":"sh/sva5sby1","slide":9,"bbox":[922,88,276,30]}
+{"kind":"textbox","id":"sh/twjmlgzm","slide":9,"text":"DESEABILIDAD · PLAN DE PRUEBA","textPreview":"DESEABILIDAD · PLAN DE PRUEBA","textChars":29,"textLines":1,"bbox":[930,92,260,22]}
+{"kind":"shape","id":"sh/503mdkrq","slide":9,"bbox":[64,126,183.67,46]}
+{"kind":"shape","id":"sh/4zal4fq5","slide":9,"bbox":[64,126,5,46]}
+{"kind":"textbox","id":"sh/jy14ba9k","slide":9,"text":"RESPONSABLE","textPreview":"RESPONSABLE","textChars":11,"textLines":1,"bbox":[78,132,161.67,12]}
+{"kind":"textbox","id":"sh/ixs3258z","slide":9,"text":"Investigación","textPreview":"Investigación","textChars":13,"textLines":1,"bbox":[78,146,161.67,19]}
+{"kind":"shape","id":"sh/to3mhkrm","slide":9,"bbox":[257.67,126,183.67,46]}
+{"kind":"shape","id":"sh/snul8fq1","slide":9,"bbox":[257.67,126,5,46]}
+{"kind":"textbox","id":"sh/r2l4fu9g","slide":9,"text":"FECHA LÍMITE","textPreview":"FECHA LÍMITE","textChars":12,"textLines":1,"bbox":[271.67,132,161.67,12]}
+{"kind":"textbox","id":"sh/61c36p8b","slide":9,"text":"Fin semana 1","textPreview":"Fin semana 1","textChars":12,"textLines":1,"bbox":[271.67,146,161.67,19]}
+{"kind":"shape","id":"sh/1snml4ry","slide":9,"bbox":[451.33,126,183.67,46]}
+{"kind":"shape","id":"sh/grelczqd","slide":9,"bbox":[451.33,126,5,46]}
+{"kind":"textbox","id":"sh/k7mx472l","slide":9,"text":"DURACIÓN","textPreview":"DURACIÓN","textChars":8,"textLines":1,"bbox":[465.33,132,161.67,12]}
+{"kind":"textbox","id":"sh/l8fexcj6","slide":9,"text":"4 días","textPreview":"4 días","textChars":6,"textLines":1,"bbox":[465.33,146,161.67,19]}
+{"kind":"shape","id":"sh/y54f2xkf","slide":9,"bbox":[645,126,183.67,46]}
+{"kind":"shape","id":"sh/z6dwv210","slide":9,"bbox":[645,126,5,46]}
+{"kind":"textbox","id":"sh/8b6x872x","slide":9,"text":"CRITICIDAD","textPreview":"CRITICIDAD","textChars":10,"textLines":1,"bbox":[659,132,161.67,12]}
+{"kind":"textbox","id":"sh/9cfe1cji","slide":9,"text":"Alta","textPreview":"Alta","textChars":4,"textLines":1,"bbox":[659,146,161.67,19]}
+{"kind":"shape","id":"sh/m9of6xkr","slide":9,"bbox":[838.67,126,183.67,46]}
+{"kind":"shape","id":"sh/7axwz21c","slide":9,"bbox":[838.67,126,5,46]}
+{"kind":"textbox","id":"sh/of2xwn2d","slide":9,"text":"COSTO","textPreview":"COSTO","textChars":5,"textLines":1,"bbox":[852.67,132,161.67,12]}
+{"kind":"textbox","id":"sh/pgbepsjy","slide":9,"text":"Bajo","textPreview":"Bajo","textChars":4,"textLines":1,"bbox":[852.67,146,161.67,19]}
+{"kind":"shape","id":"sh/ra10bqlg","slide":9,"bbox":[1032.33,126,183.67,46]}
+{"kind":"shape","id":"sh/69sz2l4v","slide":9,"bbox":[1032.33,126,5,46]}
+{"kind":"textbox","id":"sh/twjid03m","slide":9,"text":"FIABILIDAD","textPreview":"FIABILIDAD","textChars":10,"textLines":1,"bbox":[1046.33,132,161.67,12]}
+{"kind":"textbox","id":"sh/svah4vm1","slide":9,"text":"Media-alta","textPreview":"Media-alta","textChars":10,"textLines":1,"bbox":[1046.33,146,161.67,19]}
+{"kind":"shape","id":"sh/j6h076lk","slide":9,"bbox":[64,192,562,188]}
+{"kind":"shape","id":"sh/i58zy14z","slide":9,"bbox":[64,192,562,40]}
+{"kind":"textbox","id":"sh/58ji9g3q","slide":9,"text":"1 · CREEMOS QUE…","textPreview":"1 · CREEMOS QUE…","textChars":16,"textLines":1,"bbox":[82,200,526,22]}
+{"kind":"textbox","id":"sh/47ah0bm5","slide":9,"text":"Los organizadores de gastos compartidos enfrentan confusión o retrasos recurrentes porque cada persona paga en una fecha distinta.","textPreview":"Los organizadores de gastos compartidos enfrentan confusión o retrasos recurrentes porque cada persona paga en una fecha distinta.","textChars":130,"textLines":1,"bbox":[84,248,522,112]}
+{"kind":"shape","id":"sh/v2h036l8","slide":9,"bbox":[654,192,562,188]}
+{"kind":"shape","id":"sh/u18zu14n","slide":9,"bbox":[654,192,562,40]}
+{"kind":"textbox","id":"sh/a9s3yp0n","slide":9,"text":"2 · PARA VERIFICARLO…","textPreview":"2 · PARA VERIFICARLO…","textChars":21,"textLines":1,"bbox":[672,200,526,22]}
+{"kind":"textbox","id":"sh/ba147uhs","slide":9,"text":"Entrevistaremos a 12 personas del segmento sobre su último gasto compartido de los últimos 30 días. Registraremos el episodio, los recordatorios enviados y la alternativa utilizada.","textPreview":"Entrevistaremos a 12 personas del segmento sobre su último gasto compartido de los últimos 30 días. Registraremos el episodio, los record...","textChars":181,"textLines":1,"bbox":[674,248,522,112]}
+{"kind":"shape","id":"sh/wbal0zid","slide":9,"bbox":[64,400,562,188]}
+{"kind":"shape","id":"sh/xcjm94zy","slide":9,"bbox":[64,400,562,40]}
+{"kind":"textbox","id":"sh/2l83up0b","slide":9,"text":"3 · Y MEDIREMOS…","textPreview":"3 · Y MEDIREMOS…","textChars":16,"textLines":1,"bbox":[82,408,526,22]}
+{"kind":"textbox","id":"sh/nm143u1w","slide":9,"text":"1. Número con un episodio concreto reciente.\n2. Número que envió 2 o más recordatorios.\n3. Método actual y tiempo invertido.","textPreview":"1. Número con un episodio concreto reciente. | 2. Número que envió 2 o más recordatorios. | 3. Método actual y tiempo invertido.","textChars":124,"textLines":3,"bbox":[84,456,522,112]}
+{"kind":"shape","id":"sh/o7alwzih","slide":9,"bbox":[654,400,562,188]}
+{"kind":"shape","id":"sh/p8jm54z2","slide":9,"bbox":[654,400,562,40]}
+{"kind":"textbox","id":"sh/eh83q50f","slide":9,"text":"4 · TENDREMOS RAZÓN SI…","textPreview":"4 · TENDREMOS RAZÓN SI…","textChars":23,"textLines":1,"bbox":[672,408,526,22]}
+{"kind":"textbox","id":"sh/fihkza10","slide":9,"text":"La hipótesis se apoya si al menos 8 de 12 relatan un episodio concreto y 6 de 12 tuvieron que enviar 2 o más recordatorios.","textPreview":"La hipótesis se apoya si al menos 8 de 12 relatan un episodio concreto y 6 de 12 tuvieron que enviar 2 o más recordatorios.","textChars":123,"textLines":1,"bbox":[674,456,522,112]}
+{"kind":"shape","id":"sh/hcn65sji","slide":9,"bbox":[64,610,1152,40]}
+{"kind":"textbox","id":"sh/gbepwn2x","slide":9,"text":"Criterios definidos antes de ejecutar · No son resultados obtenidos","textPreview":"Criterios definidos antes de ejecutar · No son resultados obtenidos","textChars":67,"textLines":1,"bbox":[84,619,1112,22]}
+{"kind":"image","id":"im/twra5k3e","slide":9,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[1190,32,38,38]}
+{"kind":"notes","id":"nt/5cbps8","slide":9,"text":"Fuente del formato: MP_CD04_IS_2026_20-2, pp. 4–13. Método de exploración: MT_CD04_IS_2026_20-2, p. 16. Los tamaños de muestra y umbrales son criterios propuestos por el equipo para esta primera prueba; deben definirse antes de entrevistar y no son resultados."}
+{"kind":"slide","id":"sl/vn0cgf","slide":10,"title":"Test Card 02 · Boleta sin retrabajo","textShapes":27}
+{"kind":"textbox","id":"sh/a5gzed8z","slide":10,"text":"Test Card 02 · Boleta sin retrabajo","textPreview":"Test Card 02 · Boleta sin retrabajo","textChars":35,"textLines":1,"bbox":[64,38,920,50]}
+{"kind":"textbox","id":"sh/x8ry98rq","slide":10,"text":"Hipótesis crítica F1 · Factibilidad","textPreview":"Hipótesis crítica F1 · Factibilidad","textChars":35,"textLines":1,"bbox":[66,88,980,28]}
+{"kind":"textbox","id":"sh/w7yhg3q5","slide":10,"text":"SplitSubs","textPreview":"SplitSubs","textChars":9,"textLines":1,"bbox":[1070,39,112,26]}
+{"kind":"shape","id":"sh/i90zid8v","slide":10,"bbox":[64,672,1152,0]}
+{"kind":"textbox","id":"sh/5crydsrm","slide":10,"text":"SplitSubs · CD04 · Diseño de experimentos","textPreview":"SplitSubs · CD04 · Diseño de experimentos","textChars":41,"textLines":1,"bbox":[64,680,420,18]}
+{"kind":"textbox","id":"sh/kbihknq1","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1175,680,40,18]}
+{"kind":"shape","id":"sh/7e9gfi9s","slide":10,"bbox":[922,88,276,30]}
+{"kind":"textbox","id":"sh/6d0zmx87","slide":10,"text":"FACTIBILIDAD · PLAN DE PRUEBA","textPreview":"FACTIBILIDAD · PLAN DE PRUEBA","textChars":29,"textLines":1,"bbox":[930,92,260,22]}
+{"kind":"shape","id":"sh/8nydsnit","slide":10,"bbox":[64,126,183.67,46]}
+{"kind":"shape","id":"sh/9o7u1sze","slide":10,"bbox":[64,126,5,46]}
+{"kind":"textbox","id":"sh/m1gvqd0n","slide":10,"text":"RESPONSABLE","textPreview":"RESPONSABLE","textChars":11,"textLines":1,"bbox":[78,132,161.67,12]}
+{"kind":"textbox","id":"sh/nmpczih8","slide":10,"text":"Producto / Dev","textPreview":"Producto / Dev","textChars":14,"textLines":1,"bbox":[78,146,161.67,19]}
+{"kind":"shape","id":"sh/wrydwnip","slide":10,"bbox":[257.67,126,183.67,46]}
+{"kind":"shape","id":"sh/xsre5sza","slide":10,"bbox":[257.67,126,5,46]}
+{"kind":"textbox","id":"sh/apgvud0z","slide":10,"text":"FECHA LÍMITE","textPreview":"FECHA LÍMITE","textChars":12,"textLines":1,"bbox":[271.67,132,161.67,12]}
+{"kind":"textbox","id":"sh/vqpc3ih4","slide":10,"text":"Fin semana 2","textPreview":"Fin semana 2","textChars":12,"textLines":1,"bbox":[271.67,146,161.67,19]}
+{"kind":"shape","id":"sh/kvid07i1","slide":10,"bbox":[451.33,126,183.67,46]}
+{"kind":"shape","id":"sh/5wre9czm","slide":10,"bbox":[451.33,126,5,46]}
+{"kind":"textbox","id":"sh/tcnutsrq","slide":10,"text":"DURACIÓN","textPreview":"DURACIÓN","textChars":8,"textLines":1,"bbox":[465.33,132,161.67,12]}
+{"kind":"textbox","id":"sh/sbedk7a5","slide":10,"text":"3 días","textPreview":"3 días","textChars":6,"textLines":1,"bbox":[465.33,146,161.67,19]}
+{"kind":"shape","id":"sh/ra5cr29k","slide":10,"bbox":[645,126,183.67,46]}
+{"kind":"shape","id":"sh/69wvixsz","slide":10,"bbox":[645,126,5,46]}
+{"kind":"textbox","id":"sh/1g7uxcrm","slide":10,"text":"CRITICIDAD","textPreview":"CRITICIDAD","textChars":10,"textLines":1,"bbox":[659,132,161.67,12]}
+{"kind":"textbox","id":"sh/gfydo7a1","slide":10,"text":"Alta","textPreview":"Alta","textChars":4,"textLines":1,"bbox":[659,146,161.67,19]}
+{"kind":"shape","id":"sh/fepcv29g","slide":10,"bbox":[838.67,126,183.67,46]}
+{"kind":"shape","id":"sh/edwvmxsb","slide":10,"bbox":[838.67,126,5,46]}
+{"kind":"textbox","id":"sh/hk3ul8ri","slide":10,"text":"COSTO","textPreview":"COSTO","textChars":5,"textLines":1,"bbox":[852.67,132,161.67,12]}
+{"kind":"textbox","id":"sh/wjudcnax","slide":10,"text":"Bajo-medio","textPreview":"Bajo-medio","textChars":10,"textLines":1,"bbox":[852.67,146,161.67,19]}
+{"kind":"shape","id":"sh/mpsrm98v","slide":10,"bbox":[1032.33,126,183.67,46]}
+{"kind":"shape","id":"sh/nq1svepg","slide":10,"bbox":[1032.33,126,5,46]}
+{"kind":"textbox","id":"sh/8ra9ojql","slide":10,"text":"FIABILIDAD","textPreview":"FIABILIDAD","textChars":10,"textLines":1,"bbox":[1046.33,132,161.67,12]}
+{"kind":"textbox","id":"sh/9sjaxo76","slide":10,"text":"Alta","textPreview":"Alta","textChars":4,"textLines":1,"bbox":[1046.33,146,161.67,19]}
+{"kind":"shape","id":"sh/adsrqt8r","slide":10,"bbox":[64,192,562,188]}
+{"kind":"shape","id":"sh/ve1szypc","slide":10,"bbox":[64,192,562,40]}
+{"kind":"textbox","id":"sh/wfuts3qx","slide":10,"text":"1 · CREEMOS QUE…","textPreview":"1 · CREEMOS QUE…","textChars":16,"textLines":1,"bbox":[82,200,526,22]}
+{"kind":"textbox","id":"sh/hg3a187i","slide":10,"text":"El OCR, acompañado de edición manual, convierte boletas locales en repartos correctos sin obligar al usuario a reescribir toda la cuenta.","textPreview":"El OCR, acompañado de edición manual, convierte boletas locales en repartos correctos sin obligar al usuario a reescribir toda la cuenta.","textChars":137,"textLines":1,"bbox":[84,248,522,112]}
+{"kind":"shape","id":"sh/qh8rep8n","slide":10,"bbox":[654,192,562,188]}
+{"kind":"shape","id":"sh/bihsnup8","slide":10,"bbox":[654,192,562,40]}
+{"kind":"textbox","id":"sh/r2pgvmxk","slide":10,"text":"2 · PARA VERIFICARLO…","textPreview":"2 · PARA VERIFICARLO…","textChars":21,"textLines":1,"bbox":[672,200,526,22]}
+{"kind":"textbox","id":"sh/61gz21wz","slide":10,"text":"Procesaremos 20 boletas anonimizadas y compararemos la lectura con una transcripción verificada. Luego 5 usuarios corregirán y confirmarán el reparto desde un celular.","textPreview":"Procesaremos 20 boletas anonimizadas y compararemos la lectura con una transcripción verificada. Luego 5 usuarios corregirán y confirmará...","textChars":167,"textLines":1,"bbox":[674,248,522,112]}
+{"kind":"shape","id":"sh/t47yxwfq","slide":10,"bbox":[64,400,562,188]}
+{"kind":"shape","id":"sh/s3yh4re5","slide":10,"bbox":[64,400,562,40]}
+{"kind":"textbox","id":"sh/f69gz6dw","slide":10,"text":"3 · Y MEDIREMOS…","textPreview":"3 · Y MEDIREMOS…","textChars":16,"textLines":1,"bbox":[82,408,526,22]}
+{"kind":"textbox","id":"sh/e5gz61wb","slide":10,"text":"1. Porcentaje de líneas con producto y precio correctos.\n2. Exactitud del total después de corregir.\n3. Tiempo mediano de corrección.","textPreview":"1. Porcentaje de líneas con producto y precio correctos. | 2. Exactitud del total después de corregir. | 3. Tiempo mediano de corrección.","textChars":133,"textLines":3,"bbox":[84,456,522,112]}
+{"kind":"shape","id":"sh/18ry1gvm","slide":10,"bbox":[654,400,562,188]}
+{"kind":"shape","id":"sh/g7ih8be1","slide":10,"bbox":[654,400,562,40]}
+{"kind":"textbox","id":"sh/3a9g36ds","slide":10,"text":"4 · TENDREMOS RAZÓN SI…","textPreview":"4 · TENDREMOS RAZÓN SI…","textChars":23,"textLines":1,"bbox":[672,408,526,22]}
+{"kind":"textbox","id":"sh/290zalw7","slide":10,"text":"Se apoya si alcanza ≥85 % de líneas correctas, 20 de 20 totales exactos tras editar y una mediana de corrección ≤90 segundos.","textPreview":"Se apoya si alcanza ≥85 % de líneas correctas, 20 de 20 totales exactos tras editar y una mediana de corrección ≤90 segundos.","textChars":125,"textLines":1,"bbox":[674,456,522,112]}
+{"kind":"shape","id":"sh/0z2xkbul","slide":10,"bbox":[64,610,1152,40]}
+{"kind":"textbox","id":"sh/l0bytgb6","slide":10,"text":"Criterios definidos antes de ejecutar · No son resultados obtenidos","textPreview":"Criterios definidos antes de ejecutar · No son resultados obtenidos","textChars":67,"textLines":1,"bbox":[84,619,1112,22]}
+{"kind":"image","id":"im/mt4ne94v","slide":10,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[1190,32,38,38]}
+{"kind":"notes","id":"nt/vn0cgf","slide":10,"text":"Fuentes: MP_CD04_IS_2026_20-2, pp. 4–13; MT_CD04_IS_2026_20-2, pp. 18 y 21–22. Las 20 boletas, 5 usuarios y umbrales son criterios previos propuestos, no resultados. Las boletas deben anonimizarse antes de la prueba."}
+{"kind":"slide","id":"sl/ye2y1s","slide":11,"title":"Test Card 03 · ¿Pagarán S/ 5.90?","textShapes":27}
+{"kind":"textbox","id":"sh/be58bqpc","slide":11,"text":"Test Card 03 · ¿Pagarán S/ 5.90?","textPreview":"Test Card 03 · ¿Pagarán S/ 5.90?","textChars":32,"textLines":1,"bbox":[64,38,920,50]}
+{"kind":"textbox","id":"sh/cfe9kvqx","slide":11,"text":"Hipótesis crítica V1 · Viabilidad","textPreview":"Hipótesis crítica V1 · Viabilidad","textChars":33,"textLines":1,"bbox":[66,88,980,28]}
+{"kind":"textbox","id":"sh/dg7qdg7i","slide":11,"text":"SplitSubs","textPreview":"SplitSubs","textChars":9,"textLines":1,"bbox":[1070,39,112,26]}
+{"kind":"shape","id":"sh/zip8fqpo","slide":11,"bbox":[64,672,1152,0]}
+{"kind":"textbox","id":"sh/0jy9ovq9","slide":11,"text":"SplitSubs · CD04 · Diseño de experimentos","textPreview":"SplitSubs · CD04 · Diseño de experimentos","textChars":41,"textLines":1,"bbox":[64,680,420,18]}
+{"kind":"textbox","id":"sh/lk7qh07u","slide":11,"text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1175,680,40,18]}
+{"kind":"shape","id":"sh/elc7a18z","slide":11,"bbox":[922,88,276,30]}
+{"kind":"textbox","id":"sh/fml836p4","slide":11,"text":"VIABILIDAD · PLAN DE PRUEBA","textPreview":"VIABILIDAD · PLAN DE PRUEBA","textChars":27,"textLines":1,"bbox":[930,92,260,22]}
+{"kind":"shape","id":"sh/3q5c3a1c","slide":11,"bbox":[64,126,183.67,46]}
+{"kind":"shape","id":"sh/25wvapkr","slide":11,"bbox":[64,126,5,46]}
+{"kind":"textbox","id":"sh/ps7u5kj2","slide":11,"text":"RESPONSABLE","textPreview":"RESPONSABLE","textChars":11,"textLines":1,"bbox":[78,132,161.67,12]}
+{"kind":"textbox","id":"sh/oredcf2h","slide":11,"text":"Negocio","textPreview":"Negocio","textChars":7,"textLines":1,"bbox":[78,146,161.67,19]}
+{"kind":"shape","id":"sh/f25cza10","slide":11,"bbox":[257.67,126,183.67,46]}
+{"kind":"shape","id":"sh/e1wb65kf","slide":11,"bbox":[257.67,126,5,46]}
+{"kind":"textbox","id":"sh/14nu1kj6","slide":11,"text":"FECHA LÍMITE","textPreview":"FECHA LÍMITE","textChars":12,"textLines":1,"bbox":[271.67,132,161.67,12]}
+{"kind":"textbox","id":"sh/g3ed8f2l","slide":11,"text":"Fin semana 3","textPreview":"Fin semana 3","textChars":12,"textLines":1,"bbox":[271.67,146,161.67,19]}
+{"kind":"shape","id":"sh/rylcvq14","slide":11,"bbox":[451.33,126,183.67,46]}
+{"kind":"shape","id":"sh/6xcb25kj","slide":11,"bbox":[451.33,126,5,46]}
+{"kind":"textbox","id":"sh/utsvel4b","slide":11,"text":"DURACIÓN","textPreview":"DURACIÓN","textChars":8,"textLines":1,"bbox":[465.33,132,161.67,12]}
+{"kind":"textbox","id":"sh/vulwnq5w","slide":11,"text":"5 días","textPreview":"5 días","textChars":6,"textLines":1,"bbox":[465.33,146,161.67,19]}
+{"kind":"shape","id":"sh/wvudgvmh","slide":11,"bbox":[645,126,183.67,46]}
+{"kind":"shape","id":"sh/hw3ep0n2","slide":11,"bbox":[645,126,5,46]}
+{"kind":"textbox","id":"sh/ixcvi547","slide":11,"text":"CRITICIDAD","textPreview":"CRITICIDAD","textChars":10,"textLines":1,"bbox":[659,132,161.67,12]}
+{"kind":"textbox","id":"sh/jylwra5s","slide":11,"text":"Alta","textPreview":"Alta","textChars":4,"textLines":1,"bbox":[659,146,161.67,19]}
+{"kind":"shape","id":"sh/4zudkfmd","slide":11,"bbox":[838.67,126,183.67,46]}
+{"kind":"shape","id":"sh/503etkny","slide":11,"bbox":[838.67,126,5,46]}
+{"kind":"textbox","id":"sh/61wvm54j","slide":11,"text":"COSTO","textPreview":"COSTO","textChars":5,"textLines":1,"bbox":[852.67,132,161.67,12]}
+{"kind":"textbox","id":"sh/r25wva54","slide":11,"text":"Bajo","textPreview":"Bajo","textChars":4,"textLines":1,"bbox":[852.67,146,161.67,19]}
+{"kind":"shape","id":"sh/1w7yl476","slide":11,"bbox":[1032.33,126,183.67,46]}
+{"kind":"shape","id":"sh/gvyxcj6l","slide":11,"bbox":[1032.33,126,5,46]}
+{"kind":"textbox","id":"sh/fupgjep0","slide":11,"text":"FIABILIDAD","textPreview":"FIABILIDAD","textChars":10,"textLines":1,"bbox":[1046.33,132,161.67,12]}
+{"kind":"textbox","id":"sh/etgfa9of","slide":11,"text":"Alta","textPreview":"Alta","textChars":4,"textLines":1,"bbox":[1046.33,146,161.67,19]}
+{"kind":"shape","id":"sh/pkrypo7i","slide":11,"bbox":[64,192,562,188]}
+{"kind":"shape","id":"sh/ojyhgj6x","slide":11,"bbox":[64,192,562,40]}
+{"kind":"textbox","id":"sh/3ipgnepc","slide":11,"text":"1 · CREEMOS QUE…","textPreview":"1 · CREEMOS QUE…","textChars":16,"textLines":1,"bbox":[82,200,526,22]}
+{"kind":"textbox","id":"sh/2xgze9or","slide":11,"text":"Los organizadores mostrarán compromiso real de pago por Premium a S/ 5.90 al mes después de comprender el valor de SplitSubs.","textPreview":"Los organizadores mostrarán compromiso real de pago por Premium a S/ 5.90 al mes después de comprender el valor de SplitSubs.","textChars":125,"textLines":1,"bbox":[84,248,522,112]}
+{"kind":"shape","id":"sh/doryto7e","slide":11,"bbox":[654,192,562,188]}
+{"kind":"shape","id":"sh/cnihk36t","slide":11,"bbox":[654,192,562,40]}
+{"kind":"textbox","id":"sh/8j21c7q1","slide":11,"text":"2 · PARA VERIFICARLO…","textPreview":"2 · PARA VERIFICARLO…","textChars":21,"textLines":1,"bbox":[672,200,526,22]}
+{"kind":"textbox","id":"sh/9kv2lsrm","slide":11,"text":"Mostraremos la demo y una oferta real a 20 organizadores: Gratis = 3 suscripciones + 1 escaneo diario; Premium = cuentas y escaneos ilimitados. CTA: reserva reembolsable de S/ 1.","textPreview":"Mostraremos la demo y una oferta real a 20 organizadores: Gratis = 3 suscripciones + 1 escaneo diario; Premium = cuentas y escaneos ilimi...","textChars":178,"textLines":1,"bbox":[674,248,522,112]}
+{"kind":"shape","id":"sh/mhkjax8v","slide":11,"bbox":[64,400,562,188]}
+{"kind":"shape","id":"sh/nit0j29g","slide":11,"bbox":[64,400,562,40]}
+{"kind":"textbox","id":"sh/0f218nq5","slide":11,"text":"3 · Y MEDIREMOS…","textPreview":"3 · Y MEDIREMOS…","textChars":16,"textLines":1,"bbox":[82,408,526,22]}
+{"kind":"textbox","id":"sh/lgbihsrq","slide":11,"text":"1. Personas que activan “Quiero Premium”.\n2. Reservas efectivamente abonadas.\n3. Objeciones sobre precio y beneficios.","textPreview":"1. Personas que activan “Quiero Premium”. | 2. Reservas efectivamente abonadas. | 3. Objeciones sobre precio y beneficios.","textChars":118,"textLines":3,"bbox":[84,456,522,112]}
+{"kind":"shape","id":"sh/ydkj6d8z","slide":11,"bbox":[654,400,562,188]}
+{"kind":"shape","id":"sh/zet0fi9k","slide":11,"bbox":[654,400,562,40]}
+{"kind":"textbox","id":"sh/4b61krq9","slide":11,"text":"4 · TENDREMOS RAZÓN SI…","textPreview":"4 · TENDREMOS RAZÓN SI…","textChars":23,"textLines":1,"bbox":[672,408,526,22]}
+{"kind":"textbox","id":"sh/5cf2tcru","slide":11,"text":"Se apoya si 5 de 20 activan el CTA y al menos 3 de 20 realizan la reserva reembolsable. Interés declarado ≠ disposición real de pago.","textPreview":"Se apoya si 5 de 20 activan el CTA y al menos 3 de 20 realizan la reserva reembolsable. Interés declarado ≠ disposición real de pago.","textChars":133,"textLines":1,"bbox":[674,456,522,112]}
+{"kind":"shape","id":"sh/fi1wzax8","slide":11,"bbox":[64,610,1152,40]}
+{"kind":"textbox","id":"sh/ehsv65wn","slide":11,"text":"Criterios definidos antes de ejecutar · No son resultados obtenidos","textPreview":"Criterios definidos antes de ejecutar · No son resultados obtenidos","textChars":67,"textLines":1,"bbox":[84,619,1112,22]}
+{"kind":"image","id":"im/ryhk7idc","slide":11,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[1190,32,38,38]}
+{"kind":"notes","id":"nt/ye2y1s","slide":11,"text":"Fuentes: MP_CD04_IS_2026_20-2, p. 10 (llamada a la acción); MT_CD04_IS_2026_20-2, pp. 17–18 y 21. El precio S/ 5.90 y los límites Gratis provienen del Lean Canvas final. La reserva de S/ 1 es una propuesta de experimento reversible; se debe explicar y reembolsar según lo anunciado."}
+{"kind":"slide","id":"sl/2ckuk2","slide":12,"title":"Escalera de evidencia","textShapes":31}
+{"kind":"textbox","id":"sh/0na1sfq9","slide":12,"text":"Escalera de evidencia","textPreview":"Escalera de evidencia","textChars":21,"textLines":1,"bbox":[64,38,920,50]}
+{"kind":"textbox","id":"sh/fm10ja9o","slide":12,"text":"Cada señal demuestra algo distinto; subir un peldaño no valida todo el negocio.","textPreview":"Cada señal demuestra algo distinto; subir un peldaño no valida todo el negocio.","textChars":79,"textLines":1,"bbox":[66,88,980,28]}
+{"kind":"textbox","id":"sh/elsjq583","slide":12,"text":"SplitSubs","textPreview":"SplitSubs","textChars":9,"textLines":1,"bbox":[1070,39,112,26]}
+{"kind":"shape","id":"sh/obu1wfql","slide":12,"bbox":[64,672,1152,0]}
+{"kind":"textbox","id":"sh/na1kna90","slide":12,"text":"SplitSubs · CD04 · Diseño de experimentos","textPreview":"SplitSubs · CD04 · Diseño de experimentos","textChars":41,"textLines":1,"bbox":[64,680,420,18]}
+{"kind":"textbox","id":"sh/29sju58f","slide":12,"text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1175,680,40,18]}
+{"kind":"shape","id":"sh/xg32t472","slide":12,"bbox":[70,396,204,210]}
+{"kind":"shape","id":"sh/cfu10zqh","slide":12,"bbox":[88,412,34,34]}
+{"kind":"textbox","id":"sh/6x83u9wv","slide":12,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[88,413,34,32]}
+{"kind":"shape","id":"sh/ryhknex0","slide":12,"bbox":[212,414,44,30]}
+{"kind":"textbox","id":"sh/szqlwjel","slide":12,"text":"D","textPreview":"D","textChars":1,"textLines":1,"bbox":[220,418,28,22]}
+{"kind":"textbox","id":"sh/t0zmpof6","slide":12,"text":"OPINIÓN","textPreview":"OPINIÓN","textChars":7,"textLines":1,"bbox":[88,458,168,38]}
+{"kind":"textbox","id":"sh/e183ytwr","slide":12,"text":"Sí: Percepción inicial","textPreview":"Sí: Percepción inicial","textChars":22,"textLines":1,"bbox":[88,508,168,34]}
+{"kind":"textbox","id":"sh/f2h4rexc","slide":12,"text":"Aún no: No prueba uso","textPreview":"Aún no: No prueba uso","textChars":21,"textLines":1,"bbox":[88,550,168,38]}
+{"kind":"shape","id":"sh/0nql0jex","slide":12,"bbox":[300,376,204,230]}
+{"kind":"shape","id":"sh/1ojmtofi","slide":12,"bbox":[318,392,34,34]}
+{"kind":"textbox","id":"sh/u5o3mpwn","slide":12,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[318,393,34,32]}
+{"kind":"shape","id":"sh/v6xkfux8","slide":12,"bbox":[442,394,44,30]}
+{"kind":"textbox","id":"sh/zat0nqd0","slide":12,"text":"D","textPreview":"D","textChars":1,"textLines":1,"bbox":[450,398,28,22]}
+{"kind":"textbox","id":"sh/y9kzelcf","slide":12,"text":"REGISTRO","textPreview":"REGISTRO","textChars":8,"textLines":1,"bbox":[318,438,168,38]}
+{"kind":"textbox","id":"sh/lcbip0vq","slide":12,"text":"Sí: Interés","textPreview":"Sí: Interés","textChars":11,"textLines":1,"bbox":[318,488,168,34]}
+{"kind":"textbox","id":"sh/kb2hgvu5","slide":12,"text":"Aún no: No prueba pago","textPreview":"Aún no: No prueba pago","textChars":22,"textLines":1,"bbox":[318,530,168,38]}
+{"kind":"shape","id":"sh/b6t0j6do","slide":12,"bbox":[530,356,204,250]}
+{"kind":"shape","id":"sh/a5kzalc3","slide":12,"bbox":[548,372,34,34]}
+{"kind":"textbox","id":"sh/x8bilgvu","slide":12,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[548,373,34,32]}
+{"kind":"shape","id":"sh/c72hcbu9","slide":12,"bbox":[672,374,44,30]}
+{"kind":"textbox","id":"sh/v2d0vads","slide":12,"text":"F","textPreview":"F","textChars":1,"textLines":1,"bbox":[680,378,28,22]}
+{"kind":"textbox","id":"sh/u14jm5cn","slide":12,"text":"CTA","textPreview":"CTA","textChars":3,"textLines":1,"bbox":[548,418,168,38]}
+{"kind":"textbox","id":"sh/snyxg7ap","slide":12,"text":"Sí: Elección observable","textPreview":"Sí: Elección observable","textChars":23,"textLines":1,"bbox":[548,468,168,34]}
+{"kind":"textbox","id":"sh/d87ypcba","slide":12,"text":"Aún no: No prueba cobro","textPreview":"Aún no: No prueba cobro","textChars":23,"textLines":1,"bbox":[548,510,168,38]}
+{"kind":"shape","id":"sh/qlwfexsz","slide":12,"bbox":[760,336,204,270]}
+{"kind":"shape","id":"sh/rmpwn2tk","slide":12,"bbox":[778,352,34,34]}
+{"kind":"textbox","id":"sh/0byxk7a1","slide":12,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[778,353,34,32]}
+{"kind":"shape","id":"sh/1c7ytcbm","slide":12,"bbox":[902,354,44,30]}
+{"kind":"textbox","id":"sh/e9gfihsv","slide":12,"text":"V","textPreview":"V","textChars":1,"textLines":1,"bbox":[910,358,28,22]}
+{"kind":"textbox","id":"sh/fapgrmtg","slide":12,"text":"RESERVA / PILOTO","textPreview":"RESERVA / PILOTO","textChars":16,"textLines":1,"bbox":[778,398,168,38]}
+{"kind":"textbox","id":"sh/ofixorax","slide":12,"text":"Sí: Compromiso inicial","textPreview":"Sí: Compromiso inicial","textChars":22,"textLines":1,"bbox":[778,448,168,34]}
+{"kind":"textbox","id":"sh/pgryxwbi","slide":12,"text":"Aún no: No prueba margen","textPreview":"Aún no: No prueba margen","textChars":24,"textLines":1,"bbox":[778,490,168,38]}
+{"kind":"shape","id":"sh/9cz6hsbm","slide":12,"bbox":[990,316,204,290]}
+{"kind":"shape","id":"sh/obqpona1","slide":12,"bbox":[1008,332,34,34]}
+{"kind":"textbox","id":"sh/naxofitg","slide":12,"text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[1008,333,34,32]}
+{"kind":"shape","id":"sh/m9o7mdsv","slide":12,"bbox":[1132,334,44,30]}
+{"kind":"textbox","id":"sh/18f6d8ba","slide":12,"text":"D/V","textPreview":"D/V","textChars":3,"textLines":1,"bbox":[1140,338,28,22]}
+{"kind":"textbox","id":"sh/076pk3a5","slide":12,"text":"USO REPETIDO","textPreview":"USO REPETIDO","textChars":12,"textLines":1,"bbox":[1008,378,168,38]}
+{"kind":"textbox","id":"sh/z6xobytk","slide":12,"text":"Sí: Valor sostenido","textPreview":"Sí: Valor sostenido","textChars":19,"textLines":1,"bbox":[1008,428,168,34]}
+{"kind":"textbox","id":"sh/e5o7idsz","slide":12,"text":"Aún no: No prueba escala","textPreview":"Aún no: No prueba escala","textChars":24,"textLines":1,"bbox":[1008,470,168,38]}
+{"kind":"shape","id":"sh/l4jqpcbu","slide":12,"bbox":[70,606,1124,0]}
+{"kind":"textbox","id":"sh/k3apw7a9","slide":12,"text":"MÁS COMPROMISO Y CONFIANZA EN LA EVIDENCIA →","textPreview":"MÁS COMPROMISO Y CONFIANZA EN LA EVIDENCIA →","textChars":44,"textLines":1,"bbox":[70,618,1124,20]}
+{"kind":"image","id":"im/0bap8bux","slide":12,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[1190,32,38,38]}
+{"kind":"notes","id":"nt/2ckuk2","slide":12,"text":"Fuente: MT_CD04_IS_2026_20-2, p. 17. Opinión favorable no implica compra; registro no implica disposición de pago; piloto pagado no implica rentabilidad; uso repetido no implica escalabilidad. La función de la evidencia es permitir la siguiente decisión."}
+{"kind":"slide","id":"sl/gqj292","slide":13,"title":"Ruta de validación · 4 semanas","textShapes":38}
+{"kind":"textbox","id":"sh/32pw3m9o","slide":13,"text":"Ruta de validación · 4 semanas","textPreview":"Ruta de validación · 4 semanas","textChars":30,"textLines":1,"bbox":[64,38,920,50]}
+{"kind":"textbox","id":"sh/43ydwra9","slide":13,"text":"Cada semana termina en una decisión, no solo en una actividad.","textPreview":"Cada semana termina en una decisión, no solo en una actividad.","textChars":62,"textLines":1,"bbox":[66,88,980,28]}
+{"kind":"textbox","id":"sh/p47e5wru","slide":13,"text":"SplitSubs","textPreview":"SplitSubs","textChars":9,"textLines":1,"bbox":[1070,39,112,26]}
+{"kind":"shape","id":"sh/fy5cz29s","slide":13,"bbox":[64,672,1152,0]}
+{"kind":"textbox","id":"sh/gzeds7ad","slide":13,"text":"SplitSubs · CD04 · Diseño de experimentos","textPreview":"SplitSubs · CD04 · Diseño de experimentos","textChars":41,"textLines":1,"bbox":[64,680,420,18]}
+{"kind":"textbox","id":"sh/h0ne1cry","slide":13,"text":"13","textPreview":"13","textChars":2,"textLines":1,"bbox":[1175,680,40,18]}
+{"kind":"shape","id":"sh/69wvmxsv","slide":13,"bbox":[64,154,268,440]}
+{"kind":"shape","id":"sh/7a5cv29g","slide":13,"bbox":[64,154,268,74]}
+{"kind":"textbox","id":"sh/fatsned0","slide":13,"text":"SEMANA 1","textPreview":"SEMANA 1","textChars":8,"textLines":1,"bbox":[82,168,232,18]}
+{"kind":"textbox","id":"sh/e9kre9wf","slide":13,"text":"PROBLEMA","textPreview":"PROBLEMA","textChars":8,"textLines":1,"bbox":[82,188,232,28]}
+{"kind":"textbox","id":"sh/1cbap4v6","slide":13,"text":"PRUEBA","textPreview":"PRUEBA","textChars":6,"textLines":1,"bbox":[84,254,100,18]}
+{"kind":"textbox","id":"sh/0b29gjel","slide":13,"text":"12 entrevistas sobre episodios recientes.","textPreview":"12 entrevistas sobre episodios recientes.","textChars":41,"textLines":1,"bbox":[84,276,228,72]}
+{"kind":"textbox","id":"sh/nedsredc","slide":13,"text":"MEDIR","textPreview":"MEDIR","textChars":5,"textLines":1,"bbox":[84,362,100,18]}
+{"kind":"textbox","id":"sh/2d4bi9wr","slide":13,"text":"Frecuencia, recordatorios y alternativa actual.","textPreview":"Frecuencia, recordatorios y alternativa actual.","textChars":47,"textLines":1,"bbox":[84,384,228,66]}
+{"kind":"shape","id":"sh/p0vadov2","slide":13,"bbox":[82,474,232,94]}
+{"kind":"textbox","id":"sh/ofmtkjeh","slide":13,"text":"DECISIÓN","textPreview":"DECISIÓN","textChars":8,"textLines":1,"bbox":[96,488,204,16]}
+{"kind":"textbox","id":"sh/3i9sfuxs","slide":13,"text":"Precisar segmento y dolor.","textPreview":"Precisar segmento y dolor.","textChars":26,"textLines":1,"bbox":[96,512,204,40]}
+{"kind":"shape","id":"sh/ih0r6pw7","slide":13,"bbox":[336,350,16,28]}
+{"kind":"shape","id":"sh/mx8vexgv","slide":13,"bbox":[356,154,268,440]}
+{"kind":"shape","id":"sh/7yhcn2xg","slide":13,"bbox":[356,154,268,74]}
+{"kind":"textbox","id":"sh/8zqdg7y1","slide":13,"text":"SEMANA 2","textPreview":"SEMANA 2","textChars":8,"textLines":1,"bbox":[374,168,232,18]}
+{"kind":"textbox","id":"sh/90zepsfm","slide":13,"text":"SOLUCIÓN / OCR","textPreview":"SOLUCIÓN / OCR","textChars":14,"textLines":1,"bbox":[374,188,232,28]}
+{"kind":"textbox","id":"sh/y9ovadgz","slide":13,"text":"PRUEBA","textPreview":"PRUEBA","textChars":6,"textLines":1,"bbox":[376,254,100,18]}
+{"kind":"textbox","id":"sh/zuxcjixk","slide":13,"text":"20 boletas + 5 usuarios en celular.","textPreview":"20 boletas + 5 usuarios en celular.","textChars":35,"textLines":1,"bbox":[376,276,228,72]}
+{"kind":"textbox","id":"sh/kv6dcnyp","slide":13,"text":"MEDIR","textPreview":"MEDIR","textChars":5,"textLines":1,"bbox":[376,362,100,18]}
+{"kind":"textbox","id":"sh/lwfulsfa","slide":13,"text":"Precisión, total exacto y tiempo de corrección.","textPreview":"Precisión, total exacto y tiempo de corrección.","textChars":47,"textLines":1,"bbox":[376,384,228,66]}
+{"kind":"shape","id":"sh/a5ov6dgn","slide":13,"bbox":[374,474,232,94]}
+{"kind":"textbox","id":"sh/b6xcfix8","slide":13,"text":"DECISIÓN","textPreview":"DECISIÓN","textChars":8,"textLines":1,"bbox":[388,488,204,16]}
+{"kind":"textbox","id":"sh/tk3ylgzq","slide":13,"text":"Mejorar captura y edición.","textPreview":"Mejorar captura y edición.","textChars":26,"textLines":1,"bbox":[388,512,204,40]}
+{"kind":"shape","id":"sh/sjuxcbi5","slide":13,"bbox":[628,350,16,28]}
+{"kind":"shape","id":"sh/rylgj6hk","slide":13,"bbox":[648,154,268,440]}
+{"kind":"shape","id":"sh/6xcfa10f","slide":13,"bbox":[648,154,268,74]}
+{"kind":"textbox","id":"sh/5w3yhwzu","slide":13,"text":"SEMANA 3","textPreview":"SEMANA 3","textChars":8,"textLines":1,"bbox":[666,168,232,18]}
+{"kind":"textbox","id":"sh/4vax8ri9","slide":13,"text":"INGRESOS","textPreview":"INGRESOS","textChars":8,"textLines":1,"bbox":[666,188,232,28]}
+{"kind":"textbox","id":"sh/ju1gf6ho","slide":13,"text":"PRUEBA","textPreview":"PRUEBA","textChars":6,"textLines":1,"bbox":[668,254,100,18]}
+{"kind":"textbox","id":"sh/itsf6103","slide":13,"text":"Oferta Premium real a 20 organizadores.","textPreview":"Oferta Premium real a 20 organizadores.","textChars":39,"textLines":1,"bbox":[668,276,228,72]}
+{"kind":"textbox","id":"sh/hsjydwzi","slide":13,"text":"MEDIR","textPreview":"MEDIR","textChars":5,"textLines":1,"bbox":[668,362,100,18]}
+{"kind":"textbox","id":"sh/wrax4rix","slide":13,"text":"CTA, reserva y objeciones.","textPreview":"CTA, reserva y objeciones.","textChars":26,"textLines":1,"bbox":[668,384,228,66]}
+{"kind":"shape","id":"sh/wv2pkvi9","slide":13,"bbox":[666,474,232,94]}
+{"kind":"textbox","id":"sh/xwb6d0zu","slide":13,"text":"DECISIÓN","textPreview":"DECISIÓN","textChars":8,"textLines":1,"bbox":[680,488,204,16]}
+{"kind":"textbox","id":"sh/atk7il03","slide":13,"text":"Mantener o ajustar precio.","textPreview":"Mantener o ajustar precio.","textChars":26,"textLines":1,"bbox":[680,512,204,40]}
+{"kind":"shape","id":"sh/vutobqho","slide":13,"bbox":[920,350,16,28]}
+{"kind":"shape","id":"sh/kzmpofi5","slide":13,"bbox":[940,154,268,440]}
+{"kind":"shape","id":"sh/50v6h0zq","slide":13,"bbox":[940,154,268,74]}
+{"kind":"textbox","id":"sh/ixk7m50z","slide":13,"text":"SEMANA 4","textPreview":"SEMANA 4","textChars":8,"textLines":1,"bbox":[958,168,232,18]}
+{"kind":"textbox","id":"sh/jytofahk","slide":13,"text":"USO SOSTENIDO","textPreview":"USO SOSTENIDO","textChars":13,"textLines":1,"bbox":[958,188,232,28]}
+{"kind":"textbox","id":"sh/03i5cbi1","slide":13,"text":"PRUEBA","textPreview":"PRUEBA","textChars":6,"textLines":1,"bbox":[960,254,100,18]}
+{"kind":"textbox","id":"sh/l4r65gzm","slide":13,"text":"Piloto con 3 a 5 grupos.","textPreview":"Piloto con 3 a 5 grupos.","textChars":24,"textLines":1,"bbox":[960,276,228,72]}
+{"kind":"textbox","id":"sh/3ihsbe14","slide":13,"text":"MEDIR","textPreview":"MEDIR","textChars":5,"textLines":1,"bbox":[960,362,100,18]}
+{"kind":"textbox","id":"sh/2hori9kj","slide":13,"text":"Repetición de uso y pagos registrados.","textPreview":"Repetición de uso y pagos registrados.","textChars":38,"textLines":1,"bbox":[960,384,228,66]}
+{"kind":"shape","id":"sh/pkzadoju","slide":13,"bbox":[958,474,232,94]}
+{"kind":"textbox","id":"sh/ojq9kj2p","slide":13,"text":"DECISIÓN","textPreview":"DECISIÓN","textChars":8,"textLines":1,"bbox":[972,488,204,16]}
+{"kind":"textbox","id":"sh/fux8ne1s","slide":13,"text":"Continuar, ajustar o detener.","textPreview":"Continuar, ajustar o detener.","textChars":29,"textLines":1,"bbox":[972,512,204,40]}
+{"kind":"shape","id":"sh/etore9k7","slide":13,"bbox":[310,618,660,30]}
+{"kind":"textbox","id":"sh/1wfa94jy","slide":13,"text":"Primero baja fidelidad y bajo costo; aumentar inversión cuando baje el riesgo","textPreview":"Primero baja fidelidad y bajo costo; aumentar inversión cuando baje el riesgo","textChars":77,"textLines":1,"bbox":[318,622,644,22]}
+{"kind":"image","id":"im/vypwny5o","slide":13,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[1190,32,38,38]}
+{"kind":"notes","id":"nt/gqj292","slide":13,"text":"Fuentes: MT_CD04_IS_2026_20-2, pp. 21–22; MT_CD04_IS_2026_20-1, p. 22. El roadmap recomendado avanza de problema a solución, ingresos y uso sostenido. Las cantidades son planes propuestos y cada semana debe cerrar con una decisión basada en evidencia."}
+{"kind":"slide","id":"sl/y2iv0x","slide":14,"title":"Cómo registraremos la evidencia","textShapes":20}
+{"kind":"textbox","id":"sh/2lk3yhcn","slide":14,"text":"Cómo registraremos la evidencia","textPreview":"Cómo registraremos la evidencia","textChars":31,"textLines":1,"bbox":[64,38,920,50]}
+{"kind":"textbox","id":"sh/p8v29cvy","slide":14,"text":"Separar el dato observado de la interpretación evita conclusiones prematuras.","textPreview":"Separar el dato observado de la interpretación evita conclusiones prematuras.","textChars":77,"textLines":1,"bbox":[66,88,980,28]}
+{"kind":"textbox","id":"sh/o7ml07ud","slide":14,"text":"SplitSubs","textPreview":"SplitSubs","textChars":9,"textLines":1,"bbox":[1070,39,112,26]}
+{"kind":"shape","id":"sh/a9432hcj","slide":14,"bbox":[64,672,1152,0]}
+{"kind":"textbox","id":"sh/xcv2dwva","slide":14,"text":"SplitSubs · CD04 · Diseño de experimentos","textPreview":"SplitSubs · CD04 · Diseño de experimentos","textChars":41,"textLines":1,"bbox":[64,680,420,18]}
+{"kind":"textbox","id":"sh/cbml4rup","slide":14,"text":"14","textPreview":"14","textChars":2,"textLines":1,"bbox":[1175,680,40,18]}
+{"kind":"shape","id":"sh/qd0jqxcf","slide":14,"bbox":[920,164,296,366]}
+{"kind":"textbox","id":"sh/4b2pc3a5","slide":14,"text":"PAQUETE DE EVIDENCIA","textPreview":"PAQUETE DE EVIDENCIA","textChars":20,"textLines":1,"bbox":[944,186,248,24]}
+{"kind":"shape","id":"sh/5cbq58bq","slide":14,"bbox":[944,232,28,28]}
+{"kind":"textbox","id":"sh/i9k7atsz","slide":14,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[944,233,28,24]}
+{"kind":"textbox","id":"sh/3at83ytk","slide":14,"text":"Datos brutos y conteos","textPreview":"Datos brutos y conteos","textChars":22,"textLines":1,"bbox":[984,234,204,24]}
+{"kind":"shape","id":"sh/sfmpgna1","slide":14,"bbox":[944,276,28,28]}
+{"kind":"textbox","id":"sh/d0vq98bm","slide":14,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[944,277,28,24]}
+{"kind":"textbox","id":"sh/qd47edsb","slide":14,"text":"Capturas o boletas anonimizadas","textPreview":"Capturas o boletas anonimizadas","textChars":31,"textLines":1,"bbox":[984,278,204,24]}
+{"kind":"shape","id":"sh/red87itg","slide":14,"bbox":[944,320,28,28]}
+{"kind":"textbox","id":"sh/8jip4jux","slide":14,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[944,321,28,24]}
+{"kind":"textbox","id":"sh/t4r6xobi","slide":14,"text":"Versión exacta probada","textPreview":"Versión exacta probada","textChars":22,"textLines":1,"bbox":[984,322,204,24]}
+{"kind":"shape","id":"sh/90jm1k36","slide":14,"bbox":[944,364,28,28]}
+{"kind":"textbox","id":"sh/8za58fml","slide":14,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[944,365,28,24]}
+{"kind":"textbox","id":"sh/ny14zal0","slide":14,"text":"Fecha, lugar y contexto","textPreview":"Fecha, lugar y contexto","textChars":23,"textLines":1,"bbox":[984,366,204,24]}
+{"kind":"shape","id":"sh/mxsn654v","slide":14,"bbox":[944,408,28,28]}
+{"kind":"textbox","id":"sh/x4365k3i","slide":14,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[944,409,28,24]}
+{"kind":"textbox","id":"sh/w3u5cfmx","slide":14,"text":"Perfil de participantes","textPreview":"Perfil de participantes","textChars":23,"textLines":1,"bbox":[984,410,204,24]}
+{"kind":"shape","id":"sh/v2l43alc","slide":14,"bbox":[944,452,28,28]}
+{"kind":"textbox","id":"sh/a1snap4r","slide":14,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[944,453,28,24]}
+{"kind":"textbox","id":"sh/5836943e","slide":14,"text":"Criterio fijado previamente","textPreview":"Criterio fijado previamente","textChars":27,"textLines":1,"bbox":[984,454,204,24]}
+{"kind":"shape","id":"sh/k7u5gzmt","slide":14,"bbox":[64,556,1152,76]}
+{"kind":"textbox","id":"sh/i14bexgz","slide":14,"text":"REGISTRO CORRECTO","textPreview":"REGISTRO CORRECTO","textChars":17,"textLines":1,"bbox":[90,575,210,22]}
+{"kind":"textbox","id":"sh/32dsn2xk","slide":14,"text":"Observación ≠ interpretación · Una señal inicial ≠ certeza definitiva","textPreview":"Observación ≠ interpretación · Una señal inicial ≠ certeza definitiva","textChars":69,"textLines":1,"bbox":[302,569,860,34]}
+{"kind":"table","id":"tb/e50fahg3","slide":14,"name":"","rows":3,"cols":4,"preview":"OBSERVACIÓN | INTERPRETACIÓN | LIMITACIÓN | DECISIÓN","bbox":[64,164,824,366]}
+{"kind":"image","id":"im/6pcfyx8r","slide":14,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[1190,32,38,38]}
+{"kind":"notes","id":"nt/y2iv0x","slide":14,"text":"Fuente: MT_CD04_IS_2026_20-2, pp. 23–24. Cada resultado debe presentarse como observación, interpretación, limitación y decisión. El cuadro es una plantilla editable: no contiene resultados ficticios."}
+{"kind":"slide","id":"sl/4ri6nz","slide":15,"title":"De la prueba a la decisión","textShapes":20}
+{"kind":"textbox","id":"sh/9kz65sfe","slide":15,"text":"De la prueba a la decisión","textPreview":"De la prueba a la decisión","textChars":26,"textLines":1,"bbox":[64,38,920,50]}
+{"kind":"textbox","id":"sh/mh87udgn","slide":15,"text":"Las reglas se acuerdan antes de ejecutar para proteger el aprendizaje.","textPreview":"Las reglas se acuerdan antes de ejecutar para proteger el aprendizaje.","textChars":70,"textLines":1,"bbox":[66,88,980,28]}
+{"kind":"textbox","id":"sh/7iho3ix8","slide":15,"text":"SplitSubs","textPreview":"SplitSubs","textChars":9,"textLines":1,"bbox":[1070,39,112,26]}
+{"kind":"shape","id":"sh/lgz618f2","slide":15,"bbox":[64,672,1152,0]}
+{"kind":"textbox","id":"sh/ydonqdgr","slide":15,"text":"SplitSubs · CD04 · Diseño de experimentos","textPreview":"SplitSubs · CD04 · Diseño de experimentos","textChars":41,"textLines":1,"bbox":[64,680,420,18]}
+{"kind":"textbox","id":"sh/zexozixc","slide":15,"text":"15","textPreview":"15","textChars":2,"textLines":1,"bbox":[1175,680,40,18]}
+{"kind":"shape","id":"sh/4bap47y1","slide":15,"bbox":[64,156,368,330]}
+{"kind":"shape","id":"sh/5cj6dcfm","slide":15,"bbox":[92,182,52,52]}
+{"kind":"textbox","id":"sh/1sfap8f6","slide":15,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[92,183,52,50]}
+{"kind":"textbox","id":"sh/0r6tg3yl","slide":15,"text":"CONTINUAR","textPreview":"CONTINUAR","textChars":9,"textLines":1,"bbox":[162,187,238,36]}
+{"kind":"shape","id":"sh/fqxsnixg","slide":15,"bbox":[88,250,320,64]}
+{"kind":"textbox","id":"sh/epobedgv","slide":15,"text":"El criterio se alcanza","textPreview":"El criterio se alcanza","textChars":22,"textLines":1,"bbox":[106,267,284,30]}
+{"kind":"textbox","id":"sh/d4fal8fa","slide":15,"text":"Avanzar al piloto integrado y elevar la fidelidad de la siguiente prueba.","textPreview":"Avanzar al piloto integrado y elevar la fidelidad de la siguiente prueba.","textChars":73,"textLines":1,"bbox":[98,346,300,102]}
+{"kind":"shape","id":"sh/s3m9c3yp","slide":15,"bbox":[456,156,368,330]}
+{"kind":"shape","id":"sh/r2dsjyx4","slide":15,"bbox":[484,182,52,52]}
+{"kind":"textbox","id":"sh/q14ratgj","slide":15,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[484,183,52,50]}
+{"kind":"textbox","id":"sh/x0zahsfe","slide":15,"text":"AJUSTAR","textPreview":"AJUSTAR","textChars":7,"textLines":1,"bbox":[554,187,238,36]}
+{"kind":"shape","id":"sh/czqtonyt","slide":15,"bbox":[480,250,320,64]}
+{"kind":"textbox","id":"sh/w3ydkbm5","slide":15,"text":"La señal es parcial","textPreview":"La señal es parcial","textChars":19,"textLines":1,"bbox":[498,267,284,30]}
+{"kind":"textbox","id":"sh/h47utgnq","slide":15,"text":"Modificar una sola variable, corregir la limitación y repetir el experimento.","textPreview":"Modificar una sola variable, corregir la limitación y repetir el experimento.","textChars":77,"textLines":1,"bbox":[490,346,300,102]}
+{"kind":"shape","id":"sh/u1gvi14z","slide":15,"bbox":[848,156,368,330]}
+{"kind":"shape","id":"sh/v2pcr65k","slide":15,"bbox":[876,182,52,52]}
+{"kind":"textbox","id":"sh/8zydgrmt","slide":15,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[876,183,52,50]}
+{"kind":"textbox","id":"sh/907upwne","slide":15,"text":"DETENER / PIVOTAR","textPreview":"DETENER / PIVOTAR","textChars":17,"textLines":1,"bbox":[946,187,238,36]}
+{"kind":"shape","id":"sh/mxwveh43","slide":15,"bbox":[872,250,320,64]}
+{"kind":"textbox","id":"sh/ny5cnm5o","slide":15,"text":"El supuesto crítico falla","textPreview":"El supuesto crítico falla","textChars":25,"textLines":1,"bbox":[890,267,284,30]}
+{"kind":"textbox","id":"sh/0bedcrmx","slide":15,"text":"Revisar segmento, solución, beneficios, precio o modelo antes de invertir más.","textPreview":"Revisar segmento, solución, beneficios, precio o modelo antes de invertir más.","textChars":78,"textLines":1,"bbox":[882,346,300,102]}
+{"kind":"shape","id":"sh/lwnulwni","slide":15,"bbox":[64,516,1152,116]}
+{"kind":"shape","id":"sh/36lwvmp4","slide":15,"bbox":[94,544,174,30]}
+{"kind":"textbox","id":"sh/25cvmh8z","slide":15,"text":"SIGUIENTE PASO","textPreview":"SIGUIENTE PASO","textChars":14,"textLines":1,"bbox":[102,548,158,22]}
+{"kind":"textbox","id":"sh/p8nexc7a","slide":15,"text":"Ejecutar primero D1 y documentar la evidencia.","textPreview":"Ejecutar primero D1 y documentar la evidencia.","textChars":46,"textLines":1,"bbox":[294,538,846,36]}
+{"kind":"textbox","id":"sh/o7udorqp","slide":15,"text":"SplitSubs se valida con conductas observables: cada persona, su monto y su fecha.","textPreview":"SplitSubs se valida con conductas observables: cada persona, su monto y su fecha.","textChars":81,"textLines":1,"bbox":[294,582,846,24]}
+{"kind":"image","id":"im/ho3yhkni","slide":15,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[1190,32,38,38]}
+{"kind":"notes","id":"nt/4ri6nz","slide":15,"text":"Fuentes: MT_CD04_IS_2026_20-2, pp. 23–24; MT_CD04_IS_2026_20-1, p. 22. Reglas específicas: si falla D1, redefinir segmento/problema; si falla F1, mejorar OCR o reforzar edición manual; si falla V1, revisar beneficios, precio o modelo Premium."}

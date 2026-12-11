@@ -1,0 +1,73 @@
+{"kind":"deck","id":"pr/u5mu0u","name":"Deck"}
+{"kind":"layout","layoutId":"30f36c48-f6a2-41ef-b934-bc0c621c8992","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"fe87d700-77b3-40ce-b206-466a4d9057e7","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/uoapv8","slide":1,"title":"Lean Canvas de SplitSubs","textShapes":40}
+{"kind":"textbox","id":"sh/ze18b65c","slide":1,"text":"Lean Canvas de SplitSubs","textPreview":"Lean Canvas de SplitSubs","textChars":24,"textLines":1,"bbox":[56,27,550,46]}
+{"kind":"shape","id":"sh/0fa94bmx","slide":1,"bbox":[56,88,86,6]}
+{"kind":"textbox","id":"sh/lgjadgn2","slide":1,"text":"Suscripciones y salidas, con una fecha de pago para cada persona","textPreview":"Suscripciones y salidas, con una fecha de pago para cada persona","textChars":64,"textLines":1,"bbox":[164,78,510,26]}
+{"kind":"shape","id":"sh/mhsr6l4n","slide":1,"bbox":[699,82,13,13]}
+{"kind":"textbox","id":"sh/ni1sfql8","slide":1,"text":"Deseabilidad","textPreview":"Deseabilidad","textChars":12,"textLines":1,"bbox":[717,77,96,24]}
+{"kind":"shape","id":"sh/8ja98vmt","slide":1,"bbox":[821,82,13,13]}
+{"kind":"textbox","id":"sh/9kjah03e","slide":1,"text":"Factibilidad","textPreview":"Factibilidad","textChars":12,"textLines":1,"bbox":[839,77,96,24]}
+{"kind":"shape","id":"sh/2loru14j","slide":1,"bbox":[931,82,13,13]}
+{"kind":"textbox","id":"sh/3mx83m54","slide":1,"text":"Viabilidad","textPreview":"Viabilidad","textChars":10,"textLines":1,"bbox":[949,77,96,24]}
+{"kind":"textbox","id":"sh/zupkjuhw","slide":1,"text":"SplitSubs","textPreview":"SplitSubs","textChars":9,"textLines":1,"bbox":[1000,26,127,34]}
+{"kind":"textbox","id":"sh/etg3qpgb","slide":1,"text":"GASTOS COMPARTIDOS","textPreview":"GASTOS COMPARTIDOS","textChars":18,"textLines":1,"bbox":[1003,62,126,15]}
+{"kind":"shape","id":"sh/0vylszyh","slide":1,"bbox":[52,126,220,346]}
+{"kind":"shape","id":"sh/rq5kfuh0","slide":1,"bbox":[52,126,220,5]}
+{"kind":"textbox","id":"sh/qpw3mpgf","slide":1,"text":"1. Problema","textPreview":"1. Problema","textChars":11,"textLines":1,"bbox":[70,143,184,26]}
+{"kind":"textbox","id":"sh/dsn2hkz6","slide":1,"text":"• Fechas de pago distintas hacen difícil saber quién debe pagar, cuánto y cuándo.\n• Al dividir consumos de restaurantes o servicios, calcular montos individuales genera errores, demoras y confusión.\n• Los cobros se dispersan entre WhatsApp, transferencias, Excel y notas, dificultando el seguimiento.\n• Los organizadores pierden tiempo recordando y verificando pagos.","textPreview":"• Fechas de pago distintas hacen difícil saber quién debe pagar, cuánto y cuándo. | • Al dividir consumos de restaurantes o servicios, ca...","textChars":367,"textLines":4,"bbox":[70,179,184,224]}
+{"kind":"textbox","id":"sh/crelofyl","slide":1,"text":"Alternativas existentes","textPreview":"Alternativas existentes","textChars":23,"textLines":1,"bbox":[70,405,184,20]}
+{"kind":"textbox","id":"sh/3m5kbaho","slide":1,"text":"WhatsApp, calculadora, recordatorios,\nExcel y notas personales.","textPreview":"WhatsApp, calculadora, recordatorios, | Excel y notas personales.","textChars":63,"textLines":2,"bbox":[70,429,184,39]}
+{"kind":"shape","id":"sh/2lw3i5g3","slide":1,"bbox":[280,126,208,182]}
+{"kind":"shape","id":"sh/6xc3u5kb","slide":1,"bbox":[280,126,208,5]}
+{"kind":"textbox","id":"sh/7yl43a1w","slide":1,"text":"4. Solución","textPreview":"4. Solución","textChars":11,"textLines":1,"bbox":[298,143,172,26]}
+{"kind":"textbox","id":"sh/szulwf21","slide":1,"text":"Calendario individual.\nLectura de boletas.\nReparto igual o por plato.\nPagos y recordatorios.","textPreview":"Calendario individual. | Lectura de boletas. | Reparto igual o por plato. | Pagos y recordatorios.","textChars":92,"textLines":4,"bbox":[298,179,172,117]}
+{"kind":"shape","id":"sh/tk3m5kjm","slide":1,"bbox":[457,137,20,20]}
+{"kind":"textbox","id":"sh/ulc3y5k7","slide":1,"text":"F","textPreview":"F","textChars":1,"textLines":1,"bbox":[457,138,20,18]}
+{"kind":"shape","id":"sh/fm547a1s","slide":1,"bbox":[280,316,208,156]}
+{"kind":"shape","id":"sh/gnel0f2d","slide":1,"bbox":[280,316,208,5]}
+{"kind":"textbox","id":"sh/honm9kjy","slide":1,"text":"8. Métricas","textPreview":"8. Métricas","textChars":11,"textLines":1,"bbox":[298,333,172,26]}
+{"kind":"textbox","id":"sh/2pw32pkj","slide":1,"text":"Grupos activos.\nPagos a tiempo.\nRetención mensual.\nConversión a Premium.","textPreview":"Grupos activos. | Pagos a tiempo. | Retención mensual. | Conversión a Premium.","textChars":72,"textLines":4,"bbox":[298,369,172,91]}
+{"kind":"shape","id":"sh/3q54bu1o","slide":1,"bbox":[457,327,20,20]}
+{"kind":"textbox","id":"sh/dk761o36","slide":1,"text":"V","textPreview":"V","textChars":1,"textLines":1,"bbox":[457,328,20,18]}
+{"kind":"shape","id":"sh/cjypsjml","slide":1,"bbox":[496,126,260,346]}
+{"kind":"shape","id":"sh/ripozel0","slide":1,"bbox":[496,126,260,5]}
+{"kind":"textbox","id":"sh/qhg7q94f","slide":1,"text":"3. Propuesta única de valor","textPreview":"3. Propuesta única de valor","textChars":27,"textLines":1,"bbox":[516,143,220,28]}
+{"kind":"textbox","id":"sh/lor65832","slide":1,"text":"Cada persona,\nsu monto\ny su fecha.","textPreview":"Cada persona, | su monto | y su fecha.","textChars":34,"textLines":3,"bbox":[516,192,210,104]}
+{"kind":"textbox","id":"sh/0nipw3mh","slide":1,"text":"SplitSubs organiza tus\nsuscripciones y salidas\nen un solo lugar.\n\nSabes cuánto te deben,\ncuándo te pagarán y qué\npagos ya recibiste.","textPreview":"SplitSubs organiza tus | suscripciones y salidas | en un solo lugar. |  | Sabes cuánto te deben, | cuándo te pagarán y qué | pagos ya rec...","textChars":132,"textLines":7,"bbox":[516,305,210,140]}
+{"kind":"shape","id":"sh/zm9o3ylw","slide":1,"bbox":[764,126,208,182]}
+{"kind":"shape","id":"sh/yl07ut4r","slide":1,"bbox":[764,126,208,5]}
+{"kind":"textbox","id":"sh/9cb6983e","slide":1,"text":"9. Ventaja especial","textPreview":"9. Ventaja especial","textChars":19,"textLines":1,"bbox":[782,143,172,26]}
+{"kind":"textbox","id":"sh/8bip032t","slide":1,"text":"Experiencia directa de\nquien organiza y paga.\n\nHistorial de cada grupo\npara organizar cobros\nrecurrentes.","textPreview":"Experiencia directa de | quien organiza y paga. |  | Historial de cada grupo | para organizar cobros | recurrentes.","textChars":105,"textLines":6,"bbox":[782,179,172,117]}
+{"kind":"shape","id":"sh/k7m9s761","slide":1,"bbox":[941,137,20,20]}
+{"kind":"textbox","id":"sh/58va1cnm","slide":1,"text":"F","textPreview":"F","textChars":1,"textLines":1,"bbox":[941,138,20,18]}
+{"kind":"shape","id":"sh/i54rqxov","slide":1,"bbox":[764,316,208,156]}
+{"kind":"shape","id":"sh/j6dsz25g","slide":1,"bbox":[764,316,208,5]}
+{"kind":"textbox","id":"sh/w329o76p","slide":1,"text":"5. Canales","textPreview":"5. Canales","textChars":10,"textLines":1,"bbox":[782,333,172,26]}
+{"kind":"textbox","id":"sh/x4vaxsna","slide":1,"text":"Recomendaciones.\nTikTok e Instagram.\nGrupos universitarios.\nEnlace web y tiendas.","textPreview":"Recomendaciones. | TikTok e Instagram. | Grupos universitarios. | Enlace web y tiendas.","textChars":81,"textLines":4,"bbox":[782,369,172,91]}
+{"kind":"shape","id":"sh/ahkrmxoz","slide":1,"bbox":[980,126,218,346]}
+{"kind":"shape","id":"sh/vitsv254","slide":1,"bbox":[980,126,218,5]}
+{"kind":"textbox","id":"sh/gz690rm9","slide":1,"text":"2. Segmentos","textPreview":"2. Segmentos","textChars":12,"textLines":1,"bbox":[1000,143,178,28]}
+{"kind":"textbox","id":"sh/h0fa9wnu","slide":1,"text":"Usuario","textPreview":"Usuario","textChars":7,"textLines":1,"bbox":[1000,190,178,19]}
+{"kind":"textbox","id":"sh/ruhczqpw","slide":1,"text":"Estudiantes y jóvenes\ntrabajadores en Trujillo, Perú\nque comparten gastos.","textPreview":"Estudiantes y jóvenes | trabajadores en Trujillo, Perú | que comparten gastos.","textChars":74,"textLines":3,"bbox":[1000,210,178,47]}
+{"kind":"textbox","id":"sh/qt8v6lob","slide":1,"text":"Cliente","textPreview":"Cliente","textChars":7,"textLines":1,"bbox":[1000,266,178,19]}
+{"kind":"textbox","id":"sh/dwju1072","slide":1,"text":"Organizadores que pagan por\nPremium o usan la versión gratis.","textPreview":"Organizadores que pagan por | Premium o usan la versión gratis.","textChars":61,"textLines":2,"bbox":[1000,286,178,38]}
+{"kind":"textbox","id":"sh/cvad8v6h","slide":1,"text":"Early adopters","textPreview":"Early adopters","textChars":14,"textLines":1,"bbox":[1000,331,178,19]}
+{"kind":"textbox","id":"sh/zy1c3aps","slide":1,"text":"Quienes pagan primero\ny cobran a sus amigos.","textPreview":"Quienes pagan primero | y cobran a sus amigos.","textChars":44,"textLines":2,"bbox":[1000,351,178,34]}
+{"kind":"textbox","id":"sh/exsvu5o7","slide":1,"text":"Tamaño de mercado","textPreview":"Tamaño de mercado","textChars":17,"textLines":1,"bbox":[1000,391,178,19]}
+{"kind":"textbox","id":"sh/10ju507y","slide":1,"text":"Perú: 7,87 M jóvenes\nTrujillo: ≈285 mil jóvenes","textPreview":"Perú: 7,87 M jóvenes | Trujillo: ≈285 mil jóvenes","textChars":47,"textLines":2,"bbox":[1000,412,178,34]}
+{"kind":"shape","id":"sh/0zadwf6d","slide":1,"bbox":[52,490,556,112]}
+{"kind":"shape","id":"sh/f2xcr6po","slide":1,"bbox":[52,490,556,5]}
+{"kind":"textbox","id":"sh/u1oby183","slide":1,"text":"7. Estructura de costos","textPreview":"7. Estructura de costos","textChars":23,"textLines":1,"bbox":[70,507,520,26]}
+{"kind":"textbox","id":"sh/i9g7mdc3","slide":1,"text":"Desarrollo y mantenimiento. Alojamiento y almacenamiento.\nLectura de boletas y avisos. Soporte y captación de usuarios.","textPreview":"Desarrollo y mantenimiento. Alojamiento y almacenamiento. | Lectura de boletas y avisos. Soporte y captación de usuarios.","textChars":119,"textLines":2,"bbox":[70,543,520,47]}
+{"kind":"shape","id":"sh/jupofid8","slide":1,"bbox":[577,501,20,20]}
+{"kind":"textbox","id":"sh/4vypo3ut","slide":1,"text":"V","textPreview":"V","textChars":1,"textLines":1,"bbox":[577,502,20,18]}
+{"kind":"shape","id":"sh/5w76h8ve","slide":1,"bbox":[622,490,576,112]}
+{"kind":"shape","id":"sh/u5w7itcr","slide":1,"bbox":[622,490,576,5]}
+{"kind":"textbox","id":"sh/v65obydc","slide":1,"text":"6. Flujos de ingresos","textPreview":"6. Flujos de ingresos","textChars":21,"textLines":1,"bbox":[640,507,540,26]}
+{"kind":"textbox","id":"sh/w7ypk3ux","slide":1,"text":"Gratis: hasta 3 suscripciones compartidas y 1 escaneo diario.\nPremium: S/ 5.90 al mes con suscripciones y escaneos ilimitados.","textPreview":"Gratis: hasta 3 suscripciones compartidas y 1 escaneo diario. | Premium: S/ 5.90 al mes con suscripciones y escaneos ilimitados.","textChars":126,"textLines":2,"bbox":[640,543,540,47]}
+{"kind":"shape","id":"sh/h876d8vi","slide":1,"bbox":[1167,501,20,20]}
+{"kind":"textbox","id":"sh/m1wnetwv","slide":1,"text":"V","textPreview":"V","textChars":1,"textLines":1,"bbox":[1167,502,20,18]}
+{"kind":"image","id":"im/6do7e5oz","slide":1,"name":"","geometry":"roundRect","alt":"Ícono de SplitSubs","bbox":[1142,13,67,67]}
+{"kind":"notes","id":"nt/uoapv8","slide":1,"text":""}

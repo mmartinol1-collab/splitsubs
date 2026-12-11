@@ -1,15 +1,19 @@
 {
   "expo": {
     "name": "SplitSubs",
-    "slug": "SplitSubs",
+    "slug": "splitsubs",
+    "scheme": "splitsubs",
+    "description": "Organiza suscripciones, divide cuentas de salidas y recuerda los cobros de cada persona.",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.marielsys.splitsubs"
     },
     "android": {
+      "package": "com.marielsys.splitsubs",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -19,7 +23,19 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
+      "output": "single",
+      "bundler": "metro",
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      "expo-notifications",
+      "expo-system-ui",
+      ["expo-image-picker", {
+        "cameraPermission": "SplitSubs necesita la cámara para fotografiar la boleta de tu salida.",
+        "photosPermission": "Elige la foto de una boleta para revisar y repartir sus consumos.",
+        "microphonePermission": false
+      }]
+    ]
   }
 }
