@@ -17,9 +17,10 @@ const WEB_OCR_MESSAGE = 'Leímos la boleta en este navegador. Revisa y corrige c
 export const isReceiptOcrAvailable = () => true;
 
 async function recognizeReceipt(uri: string) {
-  const { createWorker } = await import('tesseract.js');
+  const { createWorker, PSM } = await import('tesseract.js');
   const worker = await createWorker('spa+eng');
   try {
+    await worker.setParameters({ tessedit_pageseg_mode: PSM.SINGLE_BLOCK, preserve_interword_spaces: '1' });
     const result = await worker.recognize(uri);
     const text = result.data.text ?? '';
     return { text, ...parseReceiptText(text) };
@@ -98,6 +99,29 @@ async function prepareReceipt(asset: ImagePicker.ImagePickerAsset): Promise<Capt
   try {
     if (asset.type === 'video' || (asset.fileSize ?? 0) > MAX_SOURCE_BYTES) throw new Error(PHOTO_ERROR);
     const image = await loadLocalImage(asset.uri);
+    // OCR needs more detail than the durable thumbnail stored with the outing.
+    // Build a separate high-resolution, grayscale/contrast-enhanced copy first.
+    const ocrCanvas = document.createElement('canvas');
+    const ocrContext = ocrCanvas.getContext('2d');
+    if (!ocrContext) throw new Error(PHOTO_ERROR);
+    const ocrScale = Math.min(2, 2400 / Math.max(image.naturalWidth, image.naturalHeight));
+    ocrCanvas.width = Math.max(1, Math.round(image.naturalWidth * ocrScale));
+    ocrCanvas.height = Math.max(1, Math.round(image.naturalHeight * ocrScale));
+    ocrContext.fillStyle = '#ffffff';
+    ocrContext.fillRect(0, 0, ocrCanvas.width, ocrCanvas.height);
+    ocrContext.drawImage(image, 0, 0, ocrCanvas.width, ocrCanvas.height);
+    try {
+      const pixels = ocrContext.getImageData(0, 0, ocrCanvas.width, ocrCanvas.height);
+      for (let index = 0; index < pixels.data.length; index += 4) {
+        const gray = pixels.data[index] * .299 + pixels.data[index + 1] * .587 + pixels.data[index + 2] * .114;
+        const contrasted = gray < 150 ? Math.max(0, (gray - 128) * 1.55 + 108) : Math.min(255, (gray - 128) * 1.25 + 158);
+        pixels.data[index] = pixels.data[index + 1] = pixels.data[index + 2] = contrasted;
+      }
+      ocrContext.putImageData(pixels, 0, 0);
+    } catch { /* Canvas pixel access may be unavailable; OCR the rendered copy. */ }
+    let recognized: Awaited<ReturnType<typeof recognizeReceipt>>;
+    try { recognized = await recognizeReceipt(ocrCanvas.toDataURL('image/jpeg', .94)); }
+    catch { recognized = { text: '', items: [], warnings: ['No pudimos leer la boleta. Prueba con más luz, acerca la cámara o añade los consumos manualmente.'] }; }
     const canvas = document.createElement('canvas');
     const context = canvas.getContext('2d');
     if (!context) throw new Error(PHOTO_ERROR);
@@ -112,12 +136,7 @@ async function prepareReceipt(asset: ImagePicker.ImagePickerAsset): Promise<Capt
       for (const quality of [.78, .60, .45, .32]) {
         const uri = canvas.toDataURL('image/jpeg', quality);
         if (uri.startsWith('data:image/jpeg;base64,') && uri.length <= MAX_RECEIPT_DATA_URL_LENGTH) {
-          try {
-            const recognized = await recognizeReceipt(uri);
-            return { uri, ...recognized, ocrAvailable: true, warnings: [...recognized.warnings, WEB_OCR_MESSAGE] };
-          } catch {
-            return { uri, text: '', items: [], ocrAvailable: true, warnings: ['No pudimos leer la boleta. Conservamos la foto: vuelve a intentarlo con buena luz o añade los consumos manualmente.'] };
-          }
+          return { uri, ...recognized, ocrAvailable: true, warnings: [...recognized.warnings, WEB_OCR_MESSAGE] };
         }
       }
     }
