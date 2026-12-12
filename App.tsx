@@ -11,6 +11,18 @@ import { useOutings } from './src/outings/store';
 import { buildOutingReminderCandidates, dateFromISO, todayISO } from './src/outings/model';
 import { reconcileReminders, requestReminderPermission } from './src/reminders';
 import type { Reminder } from './src/reminders/scheduler';
+import Bell from 'lucide-react-native/icons/bell';
+import ChevronRight from 'lucide-react-native/icons/chevron-right';
+import CircleHelp from 'lucide-react-native/icons/circle-help';
+import CreditCard from 'lucide-react-native/icons/credit-card';
+import HomeIcon from 'lucide-react-native/icons/house';
+import Info from 'lucide-react-native/icons/info';
+import Moon from 'lucide-react-native/icons/moon';
+import ReceiptText from 'lucide-react-native/icons/receipt-text';
+import Sun from 'lucide-react-native/icons/sun';
+import User from 'lucide-react-native/icons/user';
+import Utensils from 'lucide-react-native/icons/utensils';
+import WalletCards from 'lucide-react-native/icons/wallet-cards';
 import {
   AppState,
   KeyboardAvoidingView,
@@ -299,10 +311,13 @@ function SubscriptionCard({ item, onPress }: { item: Subscription; onPress: () =
 
 function BottomNav({ screen, go }: { screen: Screen; go: (screen: Screen) => void }) {
   const { C, s, isDark } = useAppTheme();
-  const items: { key: Screen; icon: string; label: string }[] = [
-    { key: 'home', icon: '⌂', label: 'Inicio' }, { key: 'payments', icon: '✓', label: 'Pagos' }, { key: 'outings', icon: '🍽️', label: 'Salidas' }, { key: 'profile', icon: '●', label: 'Perfil' },
+  const items = [
+    { key: 'home' as Screen, Icon: HomeIcon, label: 'Inicio' },
+    { key: 'payments' as Screen, Icon: WalletCards, label: 'Pagos' },
+    { key: 'outings' as Screen, Icon: Utensils, label: 'Salidas' },
+    { key: 'profile' as Screen, Icon: User, label: 'Perfil' },
   ];
-  return <View style={s.bottomNav}>{items.map(item => <Pressable key={item.key} accessibilityRole="tab" accessibilityLabel={item.label} accessibilityState={{ selected: screen === item.key }} onPress={() => go(item.key)} style={s.navItem}><Text style={[s.navIcon, screen === item.key && s.navActive]}>{item.icon}</Text><Text style={[s.navLabel, screen === item.key && s.navActive]}>{item.label}</Text></Pressable>)}</View>;
+  return <View style={s.bottomNav}>{items.map(({ key, Icon, label }) => <Pressable key={key} accessibilityRole="tab" accessibilityLabel={label} accessibilityState={{ selected: screen === key }} onPress={() => go(key)} style={s.navItem}><Icon size={22} strokeWidth={screen === key ? 2.6 : 2} color={screen === key ? C.primary : C.muted} /><Text style={[s.navLabel, screen === key && s.navActive]}>{label}</Text></Pressable>)}</View>;
 }
 
 function Home({ name, avatar, subscriptions, go, open }: { name: string; avatar: string; subscriptions: Subscription[]; go: (screen: Screen) => void; open: (id: string) => void }) {
@@ -311,13 +326,13 @@ function Home({ name, avatar, subscriptions, go, open }: { name: string; avatar:
   return (
     <View style={s.pageWithNav}>
       <ScrollView contentContainerStyle={s.pageContent} showsVerticalScrollIndicator={false}>
-        <Header title={`Hola, ${name.split(' ')[0]} 👋`} subtitle="Aquí tienes el resumen de este mes." action={<View style={s.avatar}><Text style={s.homeAvatarEmoji}>{avatar}</Text></View>} />
+        <Header title={`Hola, ${name.split(' ')[0]}`} subtitle="Aquí tienes el resumen de este mes." action={<View style={s.avatar}><Text style={s.homeAvatarEmoji}>{avatar}</Text></View>} />
         <View style={s.balanceCard}><Text style={s.balanceLabel}>Pagos pendientes</Text><Text style={s.balanceValue}>{money(owed)}</Text><Text style={s.balanceHint}>Entre todas tus suscripciones</Text><View style={s.balanceDecoration} /></View>
         <View style={s.quickRow}>
           <Pressable style={s.quickAction} onPress={() => go('create')}><View style={s.quickIcon}><Text style={s.quickIconText}>＋</Text></View><Text style={s.quickText}>Crear grupo</Text></Pressable>
           <Pressable style={s.quickAction} onPress={() => go('join')}><View style={[s.quickIcon, s.quickIconAlt]}><Text style={[s.quickIconText, { color: C.green }]}>#</Text></View><Text style={s.quickText}>Ingresar código</Text></Pressable>
         </View>
-        <Pressable accessibilityRole="button" onPress={() => go('outings')} style={[s.settingRow, { borderRadius: 18, padding: 18, backgroundColor: C.lilac }]}><View style={{ flex: 1 }}><Text style={s.settingText}>🍽️  Divide la cuenta de una salida</Text><Text style={{ color: C.muted, marginTop: 6, fontSize: 12 }}>Boleta, platos compartidos y cobros por persona</Text></View><Text style={{ color: C.primary, fontSize: 25 }}>›</Text></Pressable>
+        <Pressable accessibilityRole="button" onPress={() => go('outings')} style={[s.settingRow, { borderRadius: 18, padding: 18, backgroundColor: C.lilac }]}><ReceiptText size={24} color={C.primary} /><View style={{ flex: 1, marginLeft: 12 }}><Text style={s.settingText}>Divide la cuenta de una salida</Text><Text style={{ color: C.muted, marginTop: 6, fontSize: 12 }}>Boleta, platos compartidos y cobros por persona</Text></View><ChevronRight size={21} color={C.primary} /></Pressable>
         <View style={s.sectionTitleRow}><Text style={s.sectionTitle}>Mis suscripciones</Text><Text style={s.sectionCount}>{subscriptions.length}</Text></View>
         {subscriptions.map(item => <SubscriptionCard key={item.id} item={item} onPress={() => open(item.id)} />)}
       </ScrollView>
@@ -365,7 +380,7 @@ function CreateGroup({ go, onCreate }: { go: (screen: Screen) => void; onCreate:
     <View style={s.fieldWrap}><Text style={s.fieldLabel}>Fecha inicial de referencia</Text><Pressable onPress={() => setShowCalendar(true)} style={s.dateButton}><Text style={s.dateButtonIcon}>▣</Text><Text style={s.dateButtonText}>{formatDate(date)}</Text><Text style={s.dateButtonArrow}>›</Text></Pressable></View>
     <CalendarModal visible={showCalendar} value={date} title="Fecha inicial de pago" onChange={setDate} onClose={() => setShowCalendar(false)} />
     <Field label="Número de integrantes" value={people} onChangeText={setPeople} placeholder="Ej. 4" keyboardType="numeric" />
-    <View style={s.tip}><Text style={s.tipIcon}>💡</Text><Text style={s.tipText}>Esta es una fecha inicial. Dentro del grupo podrás asignar a cada integrante su propia fecha de pago desde el calendario.</Text></View>
+    <View style={s.tip}><Info size={23} color={C.primary} /><Text style={s.tipText}>Esta es una fecha inicial. Dentro del grupo podrás asignar a cada integrante su propia fecha de pago desde el calendario.</Text></View>
     <Button label="Crear suscripción" onPress={create} />
   </ScrollView></KeyboardAvoidingView>;
 }
@@ -475,12 +490,12 @@ function Profile({ name, email, avatar, go, logout, notificationsEnabled, toggle
     <View style={s.profileCard}><Pressable onPress={() => setShowAvatars(true)} style={s.profileAvatar}><Text style={s.profileAvatarEmoji}>{avatar}</Text><View style={s.profileEditBadge}><Text style={s.profileEditText}>✎</Text></View></Pressable><Text style={s.profileName}>{name}</Text><Text style={s.profileEmail}>{email}</Text><Text style={s.profileAvatarHint}>Toca tu avatar para cambiarlo</Text></View>
     <AvatarPicker visible={showAvatars} selected={avatar} onSelect={selected => changeAvatar(selected.emoji)} onClose={() => setShowAvatars(false)} />
     <Text style={s.settingsLabel}>PREFERENCIAS</Text>
-    <Pressable accessibilityRole="switch" accessibilityLabel="Notificaciones" accessibilityState={{ checked: notificationsEnabled }} onPress={toggleNotifications} style={s.settingRow}><Text style={s.settingText}>🔔  Notificaciones</Text><Text style={[s.settingValue, { color: notificationsEnabled ? C.green : C.muted }]}>{notificationsEnabled ? 'Activadas' : 'Desactivadas'}</Text></Pressable>
+    <Pressable accessibilityRole="switch" accessibilityLabel="Notificaciones" accessibilityState={{ checked: notificationsEnabled }} onPress={toggleNotifications} style={s.settingRow}><Bell size={22} color={C.primary} /><Text style={[s.settingText, { flex: 1, marginLeft: 12 }]}>Notificaciones</Text><Text style={[s.settingValue, { color: notificationsEnabled ? C.green : C.muted }]}>{notificationsEnabled ? 'Activadas' : 'Desactivadas'}</Text></Pressable>
     {notificationsEnabled && reminderIssue && <View style={{ padding: 14, backgroundColor: C.warningBg, borderRadius: 14 }}><Text style={{ color: C.amber, lineHeight: 20 }}>{reminderIssue}</Text><Pressable accessibilityRole="button" onPress={retryReminders} style={{ paddingVertical: 14 }}><Text style={{ color: C.primary, fontWeight: '700' }}>Revisar permisos y reintentar</Text></Pressable></View>}
-    <Pressable onPress={() => Alert.alert('Moneda', 'SplitSubs está configurado para trabajar con soles peruanos (S/).')} style={s.settingRow}><Text style={s.settingText}>💳  Moneda</Text><Text style={s.settingValue}>Soles (S/)</Text></Pressable>
-    <Pressable onPress={() => setShowAppearance(true)} style={s.settingRow} accessibilityRole="button" accessibilityLabel="Cambiar apariencia"><Text style={s.settingText}>{isDark ? '🌙' : '☀️'}  Apariencia</Text><Text style={s.settingValue}>{THEME_OPTIONS.find(option => option.value === mode)?.label}  ›</Text></Pressable>
+    <Pressable onPress={() => Alert.alert('Moneda', 'SplitSubs está configurado para trabajar con soles peruanos (S/).')} style={s.settingRow}><CreditCard size={22} color={C.primary} /><Text style={[s.settingText, { flex: 1, marginLeft: 12 }]}>Moneda</Text><Text style={s.settingValue}>Soles (S/)</Text></Pressable>
+    <Pressable onPress={() => setShowAppearance(true)} style={s.settingRow} accessibilityRole="button" accessibilityLabel="Cambiar apariencia">{isDark ? <Moon size={22} color={C.primary} /> : <Sun size={22} color={C.primary} />}<Text style={[s.settingText, { flex: 1, marginLeft: 12 }]}>Apariencia</Text><Text style={s.settingValue}>{THEME_OPTIONS.find(option => option.value === mode)?.label}  ›</Text></Pressable>
     <AppearancePicker visible={showAppearance} onClose={() => setShowAppearance(false)} />
-    <Pressable onPress={() => Alert.alert('Ayuda', 'Suscripciones: crea un grupo, añade integrantes y elige la fecha de pago de cada persona.\n\nSalidas: fotografía o ingresa la boleta, revisa los importes y elige reparto por igual o por plato. Marca los pagos recibidos o elige “Me pagará otro día”.\n\nTus datos y avisos se guardan en este teléfono; no se sincronizan con otras personas. La lectura automática de fotos requiere una compilación instalada de SplitSubs.')} style={s.settingRow}><Text style={s.settingText}>❓  Ayuda y soporte</Text><Text style={s.settingArrow}>›</Text></Pressable>
+    <Pressable onPress={() => Alert.alert('Ayuda', 'Suscripciones: crea un grupo, añade integrantes y elige la fecha de pago de cada persona.\n\nSalidas: fotografía o ingresa la boleta, revisa los importes y elige reparto por igual o por plato. Marca los pagos recibidos o elige “Me pagará otro día”.\n\nTus datos y avisos se guardan en este teléfono; no se sincronizan con otras personas. La lectura automática de fotos requiere una compilación instalada de SplitSubs.')} style={s.settingRow}><CircleHelp size={22} color={C.primary} /><Text style={[s.settingText, { flex: 1, marginLeft: 12 }]}>Ayuda y soporte</Text><ChevronRight size={20} color={C.muted} /></Pressable>
     <Pressable onPress={logout} style={s.logout}><Text style={s.logoutText}>Cerrar sesión</Text></Pressable>
     <Text style={s.version}>SplitSubs · MVP 1.0</Text>
   </ScrollView><BottomNav screen="profile" go={go} /></View>;
