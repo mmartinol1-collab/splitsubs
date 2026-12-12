@@ -6,7 +6,7 @@ import { captureReceipt, isReceiptOcrAvailable, recoverPendingReceipt, type Capt
 import { calculateSplit, dateFromISO, formatDay, formatMoney, newId, parseMoney, todayISO, type Outing } from './model';
 import { DateSheet } from './DateSheet';
 
-type LineDraft = { id: string; name: string; quantity: string; amount: string; participantIds: string[] };
+type LineDraft = { id: string; name: string; quantity: string; amount: string; participantIds: string[]; sharedByAll?: boolean };
 type Draft = { id: string; title: string; date: string; participants: Outing['participants']; lines: LineDraft[]; mode: Outing['mode']; receiptUri?: string; receiptText?: string; declaredTotal: string; reviewed: boolean; createdAt: string; sourceSnapshot?: string };
 type Props = { name: string; outings: Outing[]; ready: boolean; loadError: string | null; save: (outing: Outing) => Promise<void>; remove: (id: string) => Promise<void>; enableReminders: () => Promise<boolean>; notificationsEnabled: boolean; reminderIssue: string | null; navigation: ReactNode };
 const DRAFT_KEY = '@splitsubs/outing-draft/v1';
@@ -16,7 +16,7 @@ let draftWrites: Promise<unknown> = Promise.resolve();
 const blankLine = (): LineDraft => ({ id: newId('line'), name: '', quantity: '1', amount: '', participantIds: [] });
 const amountText = (cents: number) => (cents / 100).toFixed(2);
 const createDraft = (name: string): Draft => ({ id: newId('outing'), title: '', date: todayISO(), participants: [{ id: newId('person'), name }, { id: newId('person'), name: '' }], lines: [blankLine()], mode: 'equal', declaredTotal: '', reviewed: false, createdAt: new Date().toISOString() });
-const toOuting = (draft: Draft): Outing => ({ id: draft.id, title: draft.title.trim(), date: draft.date, mode: draft.mode, participants: draft.participants.map(person => ({ ...person, name: person.name.trim() })), items: draft.lines.map(line => ({ id: line.id, name: line.name.trim(), quantity: Number(line.quantity), totalCents: parseMoney(line.amount) ?? 0, participantIds: line.participantIds })), receiptUri: draft.receiptUri, receiptText: draft.receiptText, createdAt: draft.createdAt });
+const toOuting = (draft: Draft): Outing => ({ id: draft.id, title: draft.title.trim(), date: draft.date, mode: draft.mode, participants: draft.participants.map(person => ({ ...person, name: person.name.trim() })), items: draft.lines.map(line => ({ id: line.id, name: line.name.trim(), quantity: Number(line.quantity), totalCents: parseMoney(line.amount) ?? 0, participantIds: line.sharedByAll ? draft.participants.map(person => person.id) : line.participantIds, sharedByAll: line.sharedByAll })), receiptUri: draft.receiptUri, receiptText: draft.receiptText, createdAt: draft.createdAt });
 const fromOuting = (outing: Outing): Draft => ({ ...outing, lines: outing.items.map(item => ({ ...item, quantity: String(item.quantity), amount: amountText(item.totalCents) })), declaredTotal: amountText(calculateSplit(outing).totalCents), reviewed: true, sourceSnapshot: JSON.stringify(outing) });
 
 // Drafts may be incomplete, but their shape must be safe to render and edit.
@@ -32,6 +32,7 @@ function isDraft(value: unknown): value is Draft {
     && Array.isArray(draft.participants) && draft.participants.every(person => person && typeof person.id === 'string' && typeof person.name === 'string'
       && (person.dueDate === undefined || !!dateFromISO(person.dueDate)) && (person.paidAt === undefined || (typeof person.paidAt === 'string' && Number.isFinite(Date.parse(person.paidAt)))))
     && Array.isArray(draft.lines) && draft.lines.every(line => line && typeof line.id === 'string' && typeof line.name === 'string'
+      && (line.sharedByAll === undefined || typeof line.sharedByAll === 'boolean')
       && typeof line.amount === 'string' && typeof line.quantity === 'string' && Array.isArray(line.participantIds) && line.participantIds.every(id => typeof id === 'string'));
 }
 
@@ -162,7 +163,10 @@ export function OutingsScreen(props: Props) {
       if (names.length < 2 || names.some(item => !item) || new Set(names).size !== names.length) { setMessage('Escribe al menos dos nombres distintos. Si se llaman igual, añade un apellido.'); return; }
       move(2); return;
     }
-    if (step === 2) { setLineIndex(0); move(draft.mode === 'equal' ? 4 : 3); return; }
+    if (step === 2) {
+      if (draft.mode === 'items') change({ lines: draft.lines.map(item => item.sharedByAll ? { ...item, participantIds: draft.participants.map(person => person.id) } : item) });
+      setLineIndex(0); move(draft.mode === 'equal' ? 4 : 3); return;
+    }
     if (step === 3) {
       if (!draft.lines[lineIndex]?.participantIds.length) { setMessage('Elige quién consumió este plato o bebida.'); return; }
       if (lineIndex < draft.lines.length - 1) { setLineIndex(lineIndex + 1); setMessage(null); scroll.current?.scrollTo({ y: 0, animated: false }); } else move(4);
@@ -213,7 +217,11 @@ export function OutingsScreen(props: Props) {
     try { await Share.share({ message }); } catch { setMessage('No pudimos abrir el menú para compartir.'); }
   };
   const startNew = () => { setDraft(createDraft(name)); setWarnings([]); setMessage(null); setStep(0); setView('edit'); };
-  const discard = () => Alert.alert('Descartar borrador', 'Se quitarán los cambios del borrador. Tus salidas guardadas se conservarán.', [{ text: 'Cancelar', style: 'cancel' }, { text: 'Descartar', style: 'destructive', onPress: () => { setDraft(null); setDraftError(null); setMessage(null); setWarnings([]); setView('list'); } }]);
+  const performDiscard = () => {
+    draftWrites = draftWrites.then(() => AsyncStorage.removeItem(DRAFT_KEY));
+    setDraft(null); setDraftError(null); setMessage(null); setWarnings([]); setView('list');
+  };
+  const discard = () => Platform.OS === 'web' ? performDiscard() : Alert.alert('Descartar borrador', 'Se quitarán los cambios del borrador. Tus salidas guardadas se conservarán.', [{ text: 'Cancelar', style: 'cancel' }, { text: 'Descartar', style: 'destructive', onPress: performDiscard }]);
   const selectedSplit = selected ? calculateSplit(selected) : null;
   const draftSplit = draft ? calculateSplit(toOuting(draft)) : null;
   const line = draft?.lines[lineIndex];
@@ -258,7 +266,7 @@ export function OutingsScreen(props: Props) {
         {step === 1 && <><Text style={s.description}>Inclúyete si también consumiste. Usaremos estos nombres para repartir y registrar pagos.</Text>{draft.participants.map((person, index) => <View key={person.id} style={s.personInput}><View style={{ flex: 1 }}><Input label={`Persona ${index + 1}`} value={person.name} onChange={name => change({ participants: draft.participants.map(item => item.id === person.id ? { ...item, name } : item) })} placeholder="Nombre o apodo" /></View><Pressable accessibilityRole="button" accessibilityLabel={`Quitar persona ${index + 1}`} onPress={() => change({ participants: draft.participants.filter(item => item.id !== person.id), lines: draft.lines.map(item => ({ ...item, participantIds: item.participantIds.filter(id => id !== person.id) })) })} style={s.smallButton}><Text style={{ color: c.red }}>Quitar</Text></Pressable></View>)}<Action secondary disabled={draft.participants.length >= 30} onPress={() => change({ participants: [...draft.participants, { id: newId('person'), name: '' }] })}>＋ Añadir persona</Action><Text style={s.note}>Entre 2 y 30 personas. Para nombres iguales, agrega un apellido.</Text></>}
         {step === 2 && <><Text style={s.section}>¿Cada uno paga lo suyo o todos por igual?</Text>{(['equal', 'items'] as const).map(mode => <Pressable key={mode} accessibilityRole="radio" accessibilityState={{ checked: draft.mode === mode }} onPress={() => change({ mode })} style={[s.modeCard, draft.mode === mode && s.modeCardSelected]}><Text style={s.modeEmoji}>{mode === 'equal' ? '⚖️' : '🍜'}</Text><View style={{ flex: 1 }}><Text style={s.title}>{mode === 'equal' ? 'Por igual' : 'Por plato'}</Text><Text style={s.description}>{mode === 'equal' ? `Dividir el total entre ${draft.participants.length} personas.` : 'Elegir quién pidió cada consumo. Las bebidas se pueden compartir.'}</Text></View><Text style={s.link}>{draft.mode === mode ? '●' : '○'}</Text></Pressable>)}<Text style={s.note}>Los céntimos sobrantes se reparten de forma estable. Nadie queda debiendo una diferencia de redondeo.</Text></>}
         {step === 3 && line && <>
-          <View style={s.questionCard}><Text style={s.emptyEmoji}>{/jarra|botella|bebida|gaseosa|vino|cerveza|chicha|limonada/i.test(line.name) ? '🥤' : '🍽️'}</Text><Text style={s.question}>¿Quién pidió {line.name}?</Text><Text style={s.amount}>{formatMoney(parseMoney(line.amount) || 0)}</Text><Text style={s.description}>Selecciona una o varias personas. Si se compartió, dividiremos este importe entre las seleccionadas.</Text></View>
+          <View style={s.questionCard}><Text style={s.emptyEmoji}>{line.sharedByAll ? '🧾' : /jarra|botella|bebida|gaseosa|vino|cerveza|chicha|limonada/i.test(line.name) ? '🥤' : '🍽️'}</Text><Text style={s.question}>{line.sharedByAll ? `${line.name}: entre todos` : `¿Quién pidió ${line.name}?`}</Text><Text style={s.amount}>{formatMoney(parseMoney(line.amount) || 0)}</Text><Text style={s.description}>{line.sharedByAll ? 'Este cargo general se divide automáticamente entre todas las personas.' : 'Selecciona una o varias personas. Si se compartió, dividiremos este importe entre las seleccionadas.'}</Text></View>
           <Action secondary onPress={() => changeLine(line.id, { participantIds: draft.participants.map(person => person.id) })}>Compartido entre todos, por igual</Action>
           {draft.participants.map(person => { const checked = line.participantIds.includes(person.id); return <Pressable accessibilityRole="checkbox" accessibilityState={{ checked }} key={person.id} onPress={() => changeLine(line.id, { participantIds: checked ? line.participantIds.filter(id => id !== person.id) : [...line.participantIds, person.id] })} style={[s.assignPerson, checked && s.modeCardSelected]}><Text style={s.title}>{person.name}</Text><Text style={[s.checkbox, { color: checked ? c.primary : c.muted }]}>{checked ? '☑' : '☐'}</Text></Pressable>; })}
           <Text style={s.note}>{line.participantIds.length} {line.participantIds.length === 1 ? 'persona seleccionada' : 'personas seleccionadas'} · también puedes compartir solo entre algunas personas.</Text>

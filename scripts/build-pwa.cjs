@@ -75,13 +75,20 @@ self.addEventListener('fetch', event => {
   const request = event.request;
   if (request.method !== 'GET' || request.headers.has('range')) return;
   const url = new URL(request.url);
-  if (url.origin !== SCOPE.origin || url.search || url.hash) return;
-  const isAppNavigation = request.mode === 'navigate' && (url.pathname === SCOPE.pathname || url.href === INDEX);
+  if (url.origin !== SCOPE.origin) return;
+  const isAppNavigation = request.mode === 'navigate' && (url.pathname === SCOPE.pathname || url.pathname === new URL('index.html', SCOPE).pathname);
+  if (!isAppNavigation && (url.search || url.hash)) return;
   if (!isAppNavigation && !ASSETS.has(url.href)) return;
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
-    const saved = await cache.match(isAppNavigation ? INDEX : url.href);
-    // Cache-first only for this immutable build. Update checks retrieve sw.js independently.
+    if (isAppNavigation) {
+      try {
+        const fresh = await fetch(request);
+        if (fresh && fresh.ok) return fresh;
+      } catch { /* Use the installed shell while offline. */ }
+      return (await cache.match(INDEX)) || Response.error();
+    }
+    const saved = await cache.match(url.href);
     return saved || fetch(request);
   })());
 });

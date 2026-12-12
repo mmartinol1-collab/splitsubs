@@ -12,6 +12,7 @@ export type OutingItem = {
   quantity: number;
   totalCents: number;
   participantIds: string[];
+  sharedByAll?: boolean;
 };
 
 export type Outing = {
@@ -122,6 +123,7 @@ export function validateOuting(outing: Outing): string[] {
     if (!Number.isSafeInteger(item.quantity) || item.quantity < 1 || item.quantity > 999) errors.push(`Revisa la cantidad de ${item.name || 'un consumo'} (entre 1 y 999).`);
     if (!validMoney(item.totalCents)) errors.push(`Revisa el total de ${item.name || 'un consumo'}: debe ser un monto positivo de hasta S/ 1 000 000.`);
     else total += item.totalCents;
+    if (item.sharedByAll !== undefined && typeof item.sharedByAll !== 'boolean') errors.push(`El tipo de reparto de ${item.name || 'un consumo'} no es válido.`);
     if (!Array.isArray(item.participantIds)) { errors.push(`Revisa a quién corresponde ${item.name || 'un consumo'}.`); continue; }
     if (outing.mode === 'items' && item.participantIds.length === 0) errors.push(`Elige quién pidió ${item.name || 'este consumo'}.`);
     if (new Set(item.participantIds).size !== item.participantIds.length) errors.push(`Hay personas repetidas en ${item.name || 'un consumo'}.`);
@@ -144,7 +146,7 @@ export function calculateSplit(outing: Outing): SplitResult {
   let totalCents = 0;
   let remainderCursor = 0;
   for (const item of outing.items) {
-    const assignees = outing.mode === 'equal' ? shares : shares.filter(share => item.participantIds.includes(share.personId));
+    const assignees = outing.mode === 'equal' || item.sharedByAll ? shares : shares.filter(share => item.participantIds.includes(share.personId));
     const base = Math.floor(item.totalCents / assignees.length);
     const remainder = item.totalCents % assignees.length;
     const cursor = outing.mode === 'equal' ? remainderCursor : 0;

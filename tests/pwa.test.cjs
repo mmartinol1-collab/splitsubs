@@ -118,7 +118,7 @@ test('installed app root and exact assets are available without the network', as
   const asset = await worker.fetch('https://splitsubs.test/_expo/static/js/web/app-hash.js');
   assert.equal(asset.intercepted, true);
   assert.match(asset.response, /^cached:/);
-  assert.equal(worker.networkCalls(), 0);
+  assert.equal(worker.networkCalls(), 2);
 });
 
 test('worker ignores private/dynamic requests, parameters, ranges and other origins', async () => {
@@ -127,7 +127,6 @@ test('worker ignores private/dynamic requests, parameters, ranges and other orig
     ['https://splitsubs.test/api/groups', {}],
     ['https://splitsubs.test/backup.json', {}],
     ['https://splitsubs.test/receipts/photo.png', {}],
-    ['https://splitsubs.test/index.html?token=secret', { mode: 'navigate' }],
     ['https://splitsubs.test/account', { mode: 'navigate' }],
     ['https://other.test/index.html', { mode: 'navigate' }],
     ['https://splitsubs.test/index.html', { method: 'POST' }],

@@ -5,6 +5,8 @@ export type ReceiptItem = {
   /** Price for the complete receipt row, never a unit price. */
   totalCents: number;
   participantIds: string[];
+  /** Taxes and service charges are divided among every participant. */
+  sharedByAll?: boolean;
 };
 
 export type RecognizedLine = { text: string; x: number; y: number; width: number; height: number };
@@ -12,7 +14,8 @@ export type ParsedReceipt = { items: ReceiptItem[]; warnings: string[]; detected
 
 const normalized = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase();
 const decimalPattern = /(?:S\s*\/\.?\s*|PEN\s*|\$\s*)?-?\d+(?:[.,]\d{3})*[.,]\d{2}(?!\d)/gi;
-const excluded = /^(?:SUB[\s-]*TOTAL|TOTAL|IMPORTE\s+TOTAL|MONTO\s+TOTAL|A\s+PAGAR|IGV|I\.G\.V|IVA|ISC|IMPUESTO|OP(?:E)?\.?\s*(?:GRAV\w*|EXON\w*|INA\w*)|OPERACIONES?|VALOR\s+(?:DE\s+)?VENTA|BASE\s+IMPONIBLE|PROPINA|SERVICIO|RECARGO|DESCUENTO|DCTO|DSCTO|VUELTO|CAMBIO|EFECTIVO|TARJETA|VISA|MASTERCARD|YAPE|PLIN|PAGO|SON\s*:|RUC|R\.U\.C|DNI|R\.S\.|RAZON\s+SOCIAL|BOLETA|FACTURA|TICKET|COMPROBANTE|SERIE|NUMERO|NRO|FECHA|HORA|CAJERO|CAJA|MOZO|MESA|CLIENTE|DIRECCION|AV\.?\s|JR\.?\s|CALLE\s|TEL|TELEFONO|GRACIAS|WWW\.|HTTPS?:|CANT\.?\s|CANTIDAD|DESCRIPCION|P\.?\s*UNIT|PRECIO\s+UNIT|CODIGO|R\.?\s*C\.?)\b/;
+const sharedCharge = /^(?:IGV|I\.G\.V|IVA|ISC|IMPUESTO|PROPINA|SERVICIO|RECARGO)\b/;
+const excluded = /^(?:SUB[\s-]*TOTAL|TOTAL|IMPORTE\s+TOTAL|MONTO\s+TOTAL|A\s+PAGAR|OP(?:E)?\.?\s*(?:GRAV\w*|EXON\w*|INA\w*)|OPERACIONES?|VALOR\s+(?:DE\s+)?VENTA|BASE\s+IMPONIBLE|DESCUENTO|DCTO|DSCTO|VUELTO|CAMBIO|EFECTIVO|TARJETA|VISA|MASTERCARD|YAPE|PLIN|PAGO|SON\s*:|RUC|R\.U\.C|DNI|R\.S\.|RAZON\s+SOCIAL|BOLETA|FACTURA|TICKET|COMPROBANTE|SERIE|NUMERO|NRO|FECHA|HORA|CAJERO|CAJA|MOZO|MESA|CLIENTE|DIRECCION|AV\.?\s|JR\.?\s|CALLE\s|TEL|TELEFONO|GRACIAS|WWW\.|HTTPS?:|CANT\.?\s|CANTIDAD|DESCRIPCION|P\.?\s*UNIT|PRECIO\s+UNIT|CODIGO|R\.?\s*C\.?)\b/;
 const totalLabel = /^(?:TOTAL(?:\s+A\s+PAGAR)?|IMPORTE\s+TOTAL|MONTO\s+TOTAL|A\s+PAGAR)\b/;
 
 /** Receipts use both 1,234.56 and 1.234,56. Reject malformed amounts. */
@@ -46,13 +49,16 @@ export function receiptLinesToText(lines: RecognizedLine[], fallback = ''): stri
 /** Proposes editable rows. OCR is never trusted as a final financial record. */
 export function parseReceiptText(text: string): ParsedReceipt {
   const items: ReceiptItem[] = [];
+  const pendingSharedCharges: ReceiptItem[] = [];
   const warnings: string[] = [];
   let detectedTotalCents: number | undefined;
   let totalReached = false;
   let skippedAmounts = 0;
   const lines = text.replace(/\r/g, '').split('\n').map(line => line.replace(/[\t\u00a0]/g, ' ').trim()).filter(Boolean);
   for (let index = 0; index < lines.length; index++) {
-    let line = lines[index];
+    let line = lines[index]
+      .replace(/(S\s*\/\.?\s*\d{1,7})\s+([0-9O]{2})\s*$/i, (_, whole, decimals) => `${whole}.${decimals.replace(/O/gi, '0')}`)
+      .replace(/([.,])([0-9])O\b/g, '$1$10');
     const norm = normalized(line);
     let matches = [...line.matchAll(decimalPattern)];
     if (totalLabel.test(norm)) {
@@ -67,9 +73,17 @@ export function parseReceiptText(text: string): ParsedReceipt {
       }
       continue;
     }
+    if (sharedCharge.test(norm)) {
+      const amount = matches.length ? receiptAmountToCents(matches[matches.length - 1][0]) : null;
+      if (amount !== null && amount > 0 && amount <= 100_000_000) {
+        const label = /^(?:IGV|I\.G\.V)/.test(norm) ? 'IGV' : /^(?:IVA|ISC|IMPUESTO)/.test(norm) ? 'Impuesto' : /PROPINA/.test(norm) ? 'Propina' : /SERVICIO/.test(norm) ? 'Servicio' : 'Recargo';
+        pendingSharedCharges.push({ id: `receipt-${index}-charge`, name: label, quantity: 1, totalCents: amount, participantIds: [], sharedByAll: true });
+      } else skippedAmounts++;
+      continue;
+    }
     if (excluded.test(norm) || /^[-_=*\s]+$/.test(line)) {
-      if (/^(?:PROPINA|SERVICIO|RECARGO|DESCUENTO|DCTO|DSCTO)/.test(norm) && matches.length) {
-        warnings.push('Hay propina, recargo o descuento: añade los cargos como otro consumo. Si hay descuento, reduce los importes de los platos hasta coincidir con el total.');
+      if (/^(?:DESCUENTO|DCTO|DSCTO)/.test(norm) && matches.length) {
+        warnings.push('Hay un descuento: reduce los importes de los consumos hasta que la suma coincida con el total.');
       }
       continue;
     }
@@ -113,6 +127,16 @@ export function parseReceiptText(text: string): ParsedReceipt {
       if (unit !== null && unit * quantity !== cents) warnings.push(`La cantidad y el precio de «${description}» no coinciden: revisa esa fila.`);
     }
     items.push({ id: `receipt-${index}-${items.length}`, name: description, quantity, totalCents: cents, participantIds: [] });
+  }
+  const consumptionSum = items.reduce((total, item) => total + item.totalCents, 0);
+  const sharedSum = pendingSharedCharges.reduce((total, item) => total + item.totalCents, 0);
+  if (items.length && pendingSharedCharges.length && (detectedTotalCents === undefined || consumptionSum + sharedSum === detectedTotalCents)) {
+    items.push(...pendingSharedCharges);
+    warnings.push('El IGV y los cargos generales se muestran aparte y se repartirán entre todas las personas de la salida.');
+  } else if (items.length && pendingSharedCharges.length && consumptionSum === detectedTotalCents) {
+    warnings.push('El IGV ya está incluido en los importes de los consumos; no se sumará nuevamente.');
+  } else if (items.length && pendingSharedCharges.length) {
+    warnings.push('Detectamos IGV o cargos generales, pero no los añadimos porque los importes no permiten saber si ya están incluidos. Revisa el total.');
   }
   if (!items.length) warnings.push('No pudimos identificar platos con sus importes. Puedes volver a fotografiar la boleta o añadirlos manualmente.');
   else warnings.unshift('Revisa los platos, las cantidades y los importes antes de continuar. La lectura de la boleta puede equivocarse.');

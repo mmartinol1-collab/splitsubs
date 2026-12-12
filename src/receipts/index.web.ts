@@ -21,9 +21,17 @@ async function recognizeReceipt(uri: string) {
   const worker = await createWorker('spa+eng');
   try {
     await worker.setParameters({ tessedit_pageseg_mode: PSM.SINGLE_BLOCK, preserve_interword_spaces: '1' });
-    const result = await worker.recognize(uri);
-    const text = result.data.text ?? '';
-    return { text, ...parseReceiptText(text) };
+    const first = await worker.recognize(uri);
+    let text = first.data.text ?? '';
+    let parsed = parseReceiptText(text);
+    if (!parsed.items.length) {
+      await worker.setParameters({ tessedit_pageseg_mode: PSM.SPARSE_TEXT, preserve_interword_spaces: '1' });
+      const second = await worker.recognize(uri);
+      const secondText = second.data.text ?? '';
+      const secondParsed = parseReceiptText(secondText);
+      if (secondParsed.items.length > parsed.items.length) { text = secondText; parsed = secondParsed; }
+    }
+    return { text, ...parsed };
   } finally {
     await worker.terminate();
   }

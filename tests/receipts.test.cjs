@@ -54,8 +54,9 @@ test('Peruvian receipt: keeps quantity and row total, excludes fiscal and paymen
     { name: 'JARRA CHICHA', quantity: 1, totalCents: 1500 },
   ]);
   assert.equal(result.detectedTotalCents, 6500);
-  assert.equal(result.warnings.length, 1);
+  assert.equal(result.warnings.length, 2);
   assert.match(result.warnings[0], /Revisa/);
+  assert.ok(result.warnings.some(warning => warning.includes('ya está incluido')));
   assert.deepEqual(result.items[0].participantIds, []);
 });
 
@@ -70,12 +71,12 @@ test('money uses cents with either decimal style and rejects invalid precision',
   assert.equal(receiptAmountToCents('12.34.56'), null);
 });
 
-test('grand total differs: user must review tax, discount or missing lines', () => {
+test('a separate service charge is shared when it completes the grand total', () => {
   const result = parseReceiptText('1 ARROZ CON POLLO 25,00\n1 LIMONADA 10,00\nPROPINA 3,50\nTOTAL 38,50');
-  assert.equal(result.items.length, 2);
+  assert.equal(result.items.length, 3);
+  assert.deepEqual(result.items[2], { id: 'receipt-2-charge', name: 'Propina', quantity: 1, totalCents: 350, participantIds: [], sharedByAll: true });
   assert.equal(result.detectedTotalCents, 3850);
-  assert.ok(result.warnings.some(warning => warning.includes('reduce los importes')));
-  assert.ok(result.warnings.some(warning => warning.includes('Corrige la diferencia')));
+  assert.ok(result.warnings.some(warning => warning.includes('todas las personas')));
 });
 
 test('explicit and implicit quantities are preserved without multiplying a row total twice', () => {
@@ -133,7 +134,14 @@ test('tax-summary variations on Peruvian receipts do not inflate the food total'
   const result = parseReceiptText('1 CEVICHE 59.00\nOP. GRAVADAS S/ 50.00\nOP EXONERADAS S/ 0.00\nOPE. INAFECTAS S/ 0.00\nSUB-TOTAL 50.00\nI.G.V. 9.00\nTOTAL 59.00');
   assert.equal(result.items.length, 1);
   assert.equal(result.items[0].totalCents, 5900);
-  assert.equal(result.warnings.length, 1);
+  assert.equal(result.warnings.length, 2);
+  assert.ok(result.warnings.some(warning => warning.includes('ya está incluido')));
+});
+
+test('IGV becomes a shared line only when it is not already included in item prices', () => {
+  const result = parseReceiptText('1 CEVICHE 50.00\nIGV 9.00\nTOTAL 59.00');
+  assert.equal(result.items.length, 2);
+  assert.deepEqual(result.items[1], { id: 'receipt-1-charge', name: 'IGV', quantity: 1, totalCents: 900, participantIds: [], sharedByAll: true });
 });
 
 test('decimal-formatted quantities are not misread as a unit-price column', () => {
