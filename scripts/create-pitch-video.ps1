@@ -44,16 +44,16 @@ for ($i = 1; $i -le 7; $i++) {
   $segment = Join-Path $segments ('segment-{0:d2}.mp4' -f $i)
   $fadeOut = [math]::Max(0.1, $sceneDuration - 0.6).ToString('0.00', [cultureinfo]::InvariantCulture)
   $seconds = $sceneDuration.ToString('0.00', [cultureinfo]::InvariantCulture)
-  & $ffmpeg -y -loop 1 -i $frame -t $seconds -vf "scale=1920:1080,fade=t=in:st=0:d=0.45,fade=t=out:st=${fadeOut}:d=0.55" -r 30 -c:v libx264 -preset medium -crf 19 -pix_fmt yuv420p $segment | Out-Null
+  & $ffmpeg -loglevel error -y -loop 1 -i $frame -t $seconds -vf "scale=1920:1080,fade=t=in:st=0:d=0.45,fade=t=out:st=${fadeOut}:d=0.55" -r 30 -c:v libx264 -preset medium -crf 19 -pix_fmt yuv420p $segment | Out-Null
   if ($LASTEXITCODE -ne 0) { throw "No se pudo renderizar la escena $i." }
   $segmentFiles += $segment
 }
 
 $concat = Join-Path $segments 'concat.txt'
 $segmentFiles | ForEach-Object { "file '$($_.Replace("'", "''"))'" } | Set-Content -Encoding utf8 $concat
-& $ffmpeg -y -f concat -safe 0 -i $concat -c copy $silent | Out-Null
+& $ffmpeg -loglevel error -y -f concat -safe 0 -i $concat -c copy $silent | Out-Null
 if ($LASTEXITCODE -ne 0) { throw 'No se pudieron unir las escenas.' }
-& $ffmpeg -y -i $silent -i $voice -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart $final | Out-Null
+& $ffmpeg -loglevel error -y -i $silent -i $voice -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart $final | Out-Null
 if ($LASTEXITCODE -ne 0) { throw 'No se pudo añadir la narración.' }
 
 Write-Output $final

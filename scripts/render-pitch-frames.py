@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "Entregables" / "Video Pitch SplitSubs" / "frames"
 CAPTURES = ROOT / "Entregables" / "Capturas app"
-LOGO = ROOT / "assets" / "brand" / "SplitSubs-logo.png"
+LOGO = ROOT / "Entregables" / "CD04" / "assets" / "splitsubs-icon.png"
 OUT.mkdir(parents=True, exist_ok=True)
 
 W, H = 1920, 1080
@@ -80,11 +80,17 @@ def save(canvas, index):
     canvas.convert("RGB").save(OUT / f"scene-{index:02d}.png", quality=95)
 
 
+def brand_lockup(canvas, draw, x, y, icon_size=240, text_size=78):
+    logo = Image.open(LOGO).convert("RGBA")
+    logo = logo.resize((icon_size, icon_size), Image.Resampling.LANCZOS)
+    canvas.alpha_composite(logo, (x, y))
+    draw.text((x + icon_size + 35, y + icon_size * 0.27), "SplitSubs", font=font(text_size, True), fill=PURPLE)
+    draw.text((x + icon_size + 40, y + icon_size * 0.66), "GASTOS COMPARTIDOS", font=font(20, True), fill=MUTED)
+
+
 # 1. Portada
 canvas, draw = base("Video pitch", "SplitSubs", "Gastos compartidos claros, desde una salida hasta una suscripción.")
-logo = Image.open(LOGO).convert("RGBA")
-logo.thumbnail((520, 300), Image.Resampling.LANCZOS)
-canvas.alpha_composite(logo, (W - logo.width - 150, 350))
+brand_lockup(canvas, draw, 1120, 370, 260, 80)
 rounded(draw, (90, 680, 980, 840), 30, "#EEEAFE")
 draw.text((135, 718), "Cada persona, su monto y su fecha.", font=font(39, True), fill=PURPLE)
 draw.text((135, 780), "Trujillo, Perú", font=font(27), fill=MUTED)
@@ -151,9 +157,7 @@ canvas, draw = base("SplitSubs", "Compartir gastos no debería significar perseg
 rounded(draw, (90, 620, 1040, 820), 32, PURPLE)
 draw.text((140, 665), "Cada persona,", font=font(43, True), fill="white")
 draw.text((140, 725), "su monto y su fecha.", font=font(43, True), fill="white")
-logo = Image.open(LOGO).convert("RGBA")
-logo.thumbnail((520, 330), Image.Resampling.LANCZOS)
-canvas.alpha_composite(logo, (W - logo.width - 190, 390))
+brand_lockup(canvas, draw, 1110, 420, 270, 82)
 draw.text((90, 900), "splitsubs.pages.dev", font=font(32, True), fill=PURPLE)
 save(canvas, 7)
 
