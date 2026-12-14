@@ -136,7 +136,8 @@ for i, (value, label, color) in enumerate(metrics):
     rounded(draw, (x, 570, x + 520, 810), 32, "#FFFFFF", "#E5E6EF", 2)
     draw.text((x + 40, 615), value, font=font(54, True), fill=color)
     fit_text(draw, label, (x + 40, 700), 430, 27, INK, True)
-draw.text((90, 870), "Early adopters: quienes pagan primero y cobran a sus amigos.", font=font(31, True), fill=NAVY)
+draw.text((90, 850), "EARLY ADOPTER", font=font(23, True), fill=PURPLE)
+fit_text(draw, "Estudiante de 18 a 25 años de la UPAO Trujillo que organiza salidas, adelanta el pago y cobra a los demás.", (90, 892), 1650, 29, NAVY, True, 9)
 save(canvas, 5)
 
 # 6. Modelo

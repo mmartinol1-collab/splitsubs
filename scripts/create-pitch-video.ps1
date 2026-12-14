@@ -16,7 +16,7 @@ SplitSubs nace de un problema cotidiano: en una salida o suscripción compartida
 
 Nuestra solución reúne suscripciones y salidas en una sola aplicación. El usuario puede fotografiar una boleta, revisar los consumos detectados, repartir por igual o por plato y controlar los pagos de cada integrante.
 
-Empezamos en Trujillo, con estudiantes y jóvenes trabajadores. Nuestro mercado disponible estimado es de doscientos ochenta y cinco mil jóvenes, y el mercado inicial considera cuatrocientos setenta estudiantes de la UPAO. Los primeros usuarios son quienes pagan primero y cobran después.
+Empezamos en Trujillo, con estudiantes y jóvenes trabajadores. Nuestro mercado disponible estimado es de doscientos ochenta y cinco mil jóvenes, y el mercado inicial considera cuatrocientos setenta estudiantes de la UPAO. Nuestro early adopter es el estudiante de dieciocho a veinticinco años de la UPAO Trujillo que organiza salidas, adelanta el pago y cobra a los demás.
 
 SplitSubs funciona con un modelo freemium. El plan Premium cuesta cinco soles con noventa al mes e incluye suscripciones y escaneos ilimitados.
 
